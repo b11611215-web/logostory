@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#14141c">
+  <!-- 아이폰 "홈 화면에 추가"로 앱처럼 꽉 찬 화면에서 하기 -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="로고스토리">
+  <title>로고스토리</title>
+  <link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+  <div id="game"></div>
+  <div id="loading">로고스토리 불러오는 중…</div>
+
+  <!-- 이름 입력창 (이름 입력 화면에서만 보임) -->
+  <div id="name-overlay" hidden>
+    <form id="name-form" autocomplete="off">
+      <input id="name-input" type="text" maxlength="6" placeholder="이름 (6글자까지)" enterkeyhint="done">
+      <button type="submit">확인</button>
+      <p id="name-msg"></p>
+    </form>
+  </div>
+
+  <noscript>이 게임은 자바스크립트가 켜져 있어야 실행돼요.</noscript>
+  <script src="lib/phaser.min.js"></script>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>

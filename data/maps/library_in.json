@@ -1,0 +1,100 @@
+{
+  "id": "library_in",
+  "name": "국립세종도서관 열람실",
+  "music": "church",
+  "start": {
+    "x": 7,
+    "y": 9,
+    "dir": "up"
+  },
+  "ground": [
+    "WWWWWWWWWWWWWWW",
+    "WbbbbbbbbbbbbbW",
+    "WoooooooooooooW",
+    "WoooottottooooW",
+    "WoooooorooooooW",
+    "WbbbooorooobbbW",
+    "WooootorotooooW",
+    "WbbbooorooobbbW",
+    "WooootorotooooW",
+    "WgooooorooooogW",
+    "WWWWWWWmWWWWWWW"
+  ],
+  "buildings": [],
+  "signs": [],
+  "npcs": [
+    {
+      "id": "haram",
+      "look": "haram",
+      "x": 7,
+      "y": 3,
+      "dir": "down",
+      "lines": [
+        "쉿, 여기는 열람실이에요. 나는 사서 하람이에요.",
+        "책 중의 책, 성경! 그중에서도 예수님 이야기가 담긴 복음서와 사도행전을 좋아해요.",
+        "조용히, 하지만 뜨겁게 겨뤄 볼까요?"
+      ],
+      "battle": {
+        "flag": "beat_haram",
+        "name": "하람",
+        "title": "리더",
+        "scope": "gospel",
+        "bg": "indoor",
+        "qBoost": 3,
+        "team": [
+          {
+            "id": "lamp1",
+            "level": 20
+          },
+          {
+            "id": "fish2",
+            "level": 20
+          },
+          {
+            "id": "lamp2",
+            "level": 21
+          }
+        ],
+        "badge": "gospel",
+        "reward": {
+          "card": 3,
+          "lamp": 1,
+          "oil": 1
+        },
+        "lastWords": "등불지기, 끝까지 빛을 비춰 줘!",
+        "retry": [
+          "다시 왔군요. 복음서를 한 번 더 펼쳐 봤나요?"
+        ],
+        "win": [
+          "놀라워요. 말씀이 정말 마음에 새겨져 있네요.",
+          "예수님은 세상의 빛이라고 하셨어요. (요한복음 8:12)"
+        ],
+        "beaten": [
+          "이제 다섯 배지가 다 모였나요?",
+          "도서관 앞 버스 정류장에서 이응다리로 가는 특별 버스를 탈 수 있어요."
+        ]
+      }
+    },
+    {
+      "id": "student3",
+      "look": "jia",
+      "x": 10,
+      "y": 6,
+      "dir": "left",
+      "lines": [
+        "(속삭이며) 나 사도행전 읽는 중이야.",
+        "바울이 배를 타고 로마까지 간 이야기, 정말 대단해."
+      ]
+    }
+  ],
+  "warps": [
+    {
+      "x": 7,
+      "y": 10,
+      "to": "library",
+      "tx": 15,
+      "ty": 10,
+      "dir": "down"
+    }
+  ]
+}

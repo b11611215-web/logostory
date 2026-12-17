@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>로고스토리 · 퀴즈 검사 도구</title>
+<style>
+  @font-face { font-family: 'Galmuri11'; src: url('../assets/fonts/Galmuri11.woff2') format('woff2'); }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; background: #f4f2ec; color: #2a2a3a; line-height: 1.55; }
+  header { background: #2a2350; color: #fff3c4; padding: 16px 20px; }
+  header h1 { margin: 0; font-family: 'Galmuri11', sans-serif; font-size: 22px; font-weight: normal; }
+  header p { margin: 4px 0 0; color: #c8d4ff; font-size: 14px; }
+  main { max-width: 860px; margin: 0 auto; padding: 16px; }
+  .tabs { display: flex; gap: 6px; margin-bottom: 12px; flex-wrap: wrap; }
+  .tabs button { border: 2px solid #2a2a3a; background: #fff; padding: 8px 14px; border-radius: 6px; font-size: 15px; cursor: pointer; }
+  .tabs button.on { background: #2a2350; color: #fff3c4; }
+  section { display: none; } section.on { display: block; }
+  .card { background: #fff; border: 2px solid #d8d4c8; border-radius: 8px; padding: 14px 16px; margin: 10px 0; }
+  .ok { border-color: #58b068; background: #f0fbf0; }
+  .bad { border-color: #e06060; background: #fff2f2; }
+  .warn { border-color: #e8b040; background: #fffaf0; }
+  .big { font-size: 18px; font-weight: bold; }
+  .msg { margin: 6px 0; padding-left: 10px; border-left: 4px solid #ccc; }
+  .msg.e { border-color: #e06060; } .msg.w { border-color: #e8b040; }
+  code, pre { background: #f0eee6; border-radius: 4px; padding: 1px 5px; font-family: Menlo, Consolas, monospace; font-size: 13px; }
+  pre { padding: 8px 10px; overflow-x: auto; white-space: pre-wrap; }
+  .q { font-size: 15px; }
+  .q .tag { font-size: 12px; color: #7a80a0; }
+  .q ol { margin: 6px 0; padding-left: 22px; }
+  .q li.ans { color: #1f8a3a; font-weight: bold; }
+  .q .ref { font-size: 13px; color: #6a6f8a; }
+  textarea { width: 100%; min-height: 220px; font-family: Menlo, Consolas, monospace; font-size: 13px; padding: 8px; }
+  input[type=text], select { font-size: 15px; padding: 5px 7px; border: 1px solid #aaa; border-radius: 4px; width: 100%; }
+  label { display: block; font-size: 13px; color: #555; margin-top: 8px; }
+  .row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .row4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+  .btn { border: 0; background: #2a2350; color: #fff; padding: 9px 16px; border-radius: 6px; font-size: 15px; cursor: pointer; margin: 6px 6px 0 0; }
+  .btn.sub { background: #888; }
+  .btn.del { background: #c05050; padding: 5px 10px; font-size: 13px; float: right; }
+  .filters { display: flex; gap: 6px; flex-wrap: wrap; margin: 6px 0; }
+  .filters button { border: 1px solid #aaa; background: #fff; border-radius: 14px; padding: 3px 10px; cursor: pointer; }
+  .filters button.on { background: #2a2350; color: #fff; }
+  .small { font-size: 13px; color: #666; }
+</style>
+</head>
+<body>
+<header>
+  <h1>로고스토리 · 퀴즈 검사 도구</h1>
+  <p>퀴즈 파일을 고친 뒤 여기서 실수가 없는지 확인하고, 문제를 미리 볼 수 있어요.</p>
+</header>
+<main>
+  <div class="tabs">
+    <button data-tab="bible" class="on">성경 퀴즈 (bible.json)</button>
+    <button data-tab="book">문제집 퀴즈 (book.json)</button>
+    <button data-tab="paste">붙여넣어 검사</button>
+  </div>
+
+  <section id="tab-bible" class="on">
+    <p class="small"><code>data/quiz/bible.json</code> 파일을 읽어서 검사해요. 파일을 고쳤다면 <button class="btn sub" id="reload-bible">다시 검사</button></p>
+    <div id="out-bible"></div>
+  </section>
+
+  <section id="tab-book">
+    <p class="small"><code>data/quiz/book.json</code> 파일을 읽어서 검사해요. <button class="btn sub" id="reload-book">다시 검사</button></p>
+    <div id="out-book"></div>
+  </section>
+
+  <section id="tab-paste">
+    <p class="small">GitHub 웹 편집기 등에서 고친 퀴즈 파일 내용을 통째로 복사해 붙여넣고 검사할 수 있어요.</p>
+    <textarea id="paste-text" placeholder="여기에 파일 내용 전체를 붙여넣으세요"></textarea>
+    <button class="btn" id="paste-check">검사하기</button>
+    <div id="out-paste"></div>
+  </section>
+</main>
+
+<script type="module">
+import { parseJSONK } from '../src/systems/jsonk.js';
+import { checkBibleFile, SCOPES, TYPE_NAMES, LIMITS } from '../src/systems/quizcheck.js';
+
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const STARS = { 1: '★', 2: '★★', 3: '★★★' };
+
+document.querySelectorAll('.tabs button').forEach((b) => b.onclick = () => {
+  document.querySelectorAll('.tabs button').forEach((x) => x.classList.toggle('on', x === b));
+  document.querySelectorAll('section').forEach((s) => s.classList.toggle('on', s.id === 'tab-' + b.dataset.tab));
+});
+
+async function fetchText(path) {
+  const res = await fetch(path + '?v=' + Date.now(), { cache: 'no-store' });
+  if (!res.ok) throw new Error('파일을 찾지 못했어요: ' + path);
+  return res.text();
+}
+
+// 검사 결과 그리기
+function report(text, kind, out) {
+  const p = parseJSONK(text);
+  let html = '';
+  if (!p.ok) {
+    const e = p.error;
+    html += `<div class="card bad"><div class="big">✗ 파일 모양에 실수가 있어요 — 게임에서 이 파일을 못 읽어요</div>
+      <p><b>${e.line}째 줄</b> (${e.col}번째 글자 근처): ${esc(e.message)}</p>
+      <pre>${esc(e.lineText)}\n${' '.repeat(Math.max(0, e.col - 1))}↑ 여기</pre>
+      <p class="small">텍스트 편집기에서 줄 번호를 보려면: VS Code나 메모장(보기 → 상태 표시줄)에서 오른쪽 아래에 줄 번호가 나와요.</p></div>`;
+    out.innerHTML = html;
+    return;
+  }
+  const r = checkBibleFile(p.value);
+  const warns = [...p.warnings.map((w) => ({ where: `${w.line}째 줄`, message: w.message })), ...r.warnings];
+  const cls = r.errors.length ? 'bad' : warns.length ? 'warn' : 'ok';
+  html += `<div class="card ${cls}"><div class="big">${r.errors.length ? '✗ 고쳐야 할 문항이 있어요' : '✓ 게임에서 쓸 수 있어요!'}</div>
+    <p>쓸 수 있는 문항 <b>${r.questions.length}개</b>${r.errors.length ? ` · 빠지는 문항 <b>${r.errors.length}개</b>` : ''}${warns.length ? ` · 확인하면 좋은 점 ${warns.length}개` : ''}</p>`;
+  for (const e of r.errors) html += `<div class="msg e"><b>${esc(e.where)}</b>: ${esc(e.message)}</div>`;
+  for (const w of warns) html += `<div class="msg w"><b>${esc(w.where)}</b>: ${esc(w.message)}</div>`;
+  html += '</div>';
+
+  // 통계 + 미리보기
+  const scopes = [...new Set(r.questions.map((q) => q.scope))];
+  if (scopes.length > 1) {
+    html += '<div class="card"><b>범위별 문항 수</b><br>' + scopes.map((s) => {
+      const qs = r.questions.filter((q) => q.scope === s);
+      const d = [1, 2, 3].map((n) => qs.filter((q) => q.difficulty === n).length).join(' / ');
+      return `${SCOPES[s]}: ${qs.length}문항 (★/★★/★★★ = ${d})`;
+    }).join('<br>') + '</div>';
+    html += '<div class="filters" data-f>' + ['전체', ...scopes].map((s, i) =>
+      `<button data-scope="${i ? s : ''}" class="${i ? '' : 'on'}">${i ? SCOPES[s] : '전체'}</button>`).join('') + '</div>';
+  }
+  html += '<div data-list>' + r.questions.map((q) => `<div class="card q" data-scope="${q.scope}">
+      <div class="tag">${esc(q.id)} · ${SCOPES[q.scope]} · ${STARS[q.difficulty]} · ${TYPE_NAMES[q.type]}</div>
+      <div><b>${esc(q.question)}</b></div>
+      ${q.type === 'ox'
+        ? `<div>정답: <b style="color:#1f8a3a">${q.answer ? 'O' : 'X'}</b></div>`
+        : `<ol>${q.choices.map((c, i) => `<li class="${i === q.answer ? 'ans' : ''}">${esc(c)}${i === q.answer ? ' ← 정답' : ''}</li>`).join('')}</ol>`}
+      <div class="ref">근거: ${esc(q.ref) || '(없음)'}${q.explain ? ' · 해설: ' + esc(q.explain) : ''}</div>
+    </div>`).join('') + '</div>';
+  out.innerHTML = html;
+  out.querySelectorAll('[data-f] button').forEach((b) => b.onclick = () => {
+    out.querySelectorAll('[data-f] button').forEach((x) => x.classList.toggle('on', x === b));
+    out.querySelectorAll('[data-list] .q').forEach((c) => { c.style.display = !b.dataset.scope || c.dataset.scope === b.dataset.scope ? '' : 'none'; });
+  });
+}
+
+async function checkFile(kind) {
+  const out = $('#out-' + kind);
+  out.innerHTML = '<p>읽는 중…</p>';
+  try { report(await fetchText(`../data/quiz/${kind}.json`), kind, out); }
+  catch (e) {
+    out.innerHTML = `<div class="card bad">${esc(e.message)}<br><span class="small">'시작하기' 파일로 서버를 켠 뒤 http://localhost:8000/tools/quiz-check.html 로 열어 주세요.</span></div>`;
+  }
+}
+$('#reload-book').onclick = () => checkFile('book');
+$('#reload-bible').onclick = () => checkFile('bible');
+$('#paste-check').onclick = () => report($('#paste-text').value, 'paste', $('#out-paste'));
+checkFile('book');
+checkFile('bible');
+</script>
+</body>
+</html>

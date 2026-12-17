@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>로고스토리 · 그림 모아 보기</title>
+<style>
+  @font-face { font-family: 'Galmuri11'; src: url('../assets/fonts/Galmuri11.woff2') format('woff2'); }
+  body { margin: 0; padding: 16px 20px 60px; background: #1c1f2e; color: #eef; font-family: 'Galmuri11', sans-serif; }
+  h1 { font-size: 22px; margin: 4px 0 6px; }
+  h2 { font-size: 16px; margin: 28px 0 10px; color: #ffd36a; border-bottom: 1px solid #3a3f5c; padding-bottom: 6px; }
+  p.help { color: #a8b0d8; font-size: 13px; line-height: 1.6; margin: 0; }
+  .grid { display: flex; flex-wrap: wrap; gap: 10px; }
+  .card { background: #f4f1e6; color: #2a2a3a; border-radius: 6px; padding: 8px; text-align: center; font-size: 12px; cursor: pointer; }
+  .card:hover { outline: 2px solid #ffd36a; }
+  .card canvas { display: block; margin: 0 auto 6px; image-rendering: pixelated; background:
+    repeating-conic-gradient(#e2ded0 0 25%, #f4f1e6 0 50%) 0 0 / 12px 12px; }
+  .card small { color: #7a7f9a; }
+  label { font-size: 13px; color: #c8d0f0; }
+</style>
+</head>
+<body>
+<h1>로고스토리 · 그림 모아 보기</h1>
+<p class="help">게임 안의 모든 그림은 코드로 그려져요 (src/art 폴더). 그림을 <b>누르면 PNG 파일로 저장</b>돼요. 교회 소식지나 PPT에 쓸 때 편해요.<br>
+이 페이지는 <b>시작하기</b>로 게임을 켠 상태에서 주소 끝을 <code>/tools/art-preview.html</code>로 바꿔 열어요.</p>
+<p style="margin-top:10px"><label>크기 <select id="scale"><option>2</option><option selected>3</option><option>4</option><option>6</option></select> 배</label></p>
+<div id="out"></div>
+<script type="module">
+import { buildTileset, TILE_COUNT } from '../src/art/tiles.js';
+import { buildDecor, buildBuildings } from '../src/art/structures.js';
+import { buildCharacterSheet, LOOKS } from '../src/art/characters.js';
+import { buildPetSheet, PET_IDS } from '../src/art/pets.js';
+import { buildTitleBg } from '../src/art/title.js';
+
+const out = document.getElementById('out');
+const mons = (await (await fetch('../data/monsters.json')).json()).monsters;
+let scale = 3;
+
+// 원본 캔버스의 일부(sx,sy,w,h)를 크게 보여 주는 카드
+function card(parent, src, label, sub, sx = 0, sy = 0, w = src.width, h = src.height, file = label) {
+  const cv = document.createElement('canvas');
+  cv.width = w * scale; cv.height = h * scale;
+  const x = cv.getContext('2d');
+  x.imageSmoothingEnabled = false;
+  x.drawImage(src, sx, sy, w, h, 0, 0, w * scale, h * scale);
+  const d = document.createElement('div');
+  d.className = 'card';
+  d.title = '눌러서 PNG로 저장';
+  d.append(cv, label);
+  if (sub) { d.append(document.createElement('br')); const s = document.createElement('small'); s.textContent = sub; d.append(s); }
+  d.onclick = () => { const a = document.createElement('a'); a.download = file + '.png'; a.href = cv.toDataURL('image/png'); a.click(); };
+  parent.append(d);
+}
+function section(title) {
+  const h = document.createElement('h2'); h.textContent = title;
+  const g = document.createElement('div'); g.className = 'grid';
+  out.append(h, g);
+  return g;
+}
+
+function render() {
+  out.innerHTML = '';
+  let g = section(`로고스 (${PET_IDS.length}종) — 앞 · 뒤 · 옆`);
+  const order = Object.keys(mons).filter((id) => PET_IDS.includes(id));
+  for (const id of order) card(g, buildPetSheet(id), mons[id].name, `${id} · 정면`, 0, 0, 16, 16, mons[id].name);
+  g = section('로고스 움직임 (한 장에 6칸)');
+  for (const id of order) card(g, buildPetSheet(id), mons[id].name, id);
+
+  g = section('사람들');
+  for (const id of Object.keys(LOOKS)) {
+    const sheet = buildCharacterSheet(id);
+    card(g, sheet, id, '정면', 0, 0, 16, 16, 'chr_' + id);
+  }
+  g = section('사람 움직임 (한 장에 모든 방향)');
+  for (const id of Object.keys(LOOKS)) card(g, buildCharacterSheet(id), id);
+
+  g = section(`바닥 타일 (${TILE_COUNT}개)`);
+  const ts = buildTileset();
+  for (let i = 0; i < TILE_COUNT; i++) card(g, ts, '#' + i, '', i * 16, 0, 16, 16, 'tile_' + i);
+
+  g = section('장식');
+  for (const [k, cv] of Object.entries(buildDecor())) card(g, cv, k);
+  g = section('건물');
+  for (const [k, cv] of Object.entries(buildBuildings())) card(g, cv, k);
+  g = section('타이틀 배경');
+  card(g, buildTitleBg(), '타이틀 배경', '320×240');
+}
+
+document.getElementById('scale').onchange = (e) => { scale = +e.target.value; render(); };
+render();
+</script>
+</body>
+</html>

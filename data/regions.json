@@ -1,0 +1,178 @@
+{
+  "_안내": "지역(맵)마다 수풀에서 나오는 로고스와 출제 범위(scope, all = 성경 전체). 로고스 레벨(min~max)이 높을수록 어려운 문제가 나와요. rate는 수풀 한 칸을 밟을 때 로고스를 만날 확률(0.12 = 12%).",
+  "dajeong": {
+    "scope": "all",
+    "fallback": "genesis",
+    "rate": 0.12,
+    "battleBg": "town",
+    "wild": [
+      {
+        "id": "sheep1",
+        "min": 2,
+        "max": 4,
+        "weight": 3
+      },
+      {
+        "id": "sparrow1",
+        "min": 2,
+        "max": 4,
+        "weight": 3
+      }
+    ]
+  },
+  "lakepark": {
+    "scope": "genesis",
+    "rate": 0.12,
+    "battleBg": "lake",
+    "wild": [
+      {
+        "id": "ark1",
+        "min": 3,
+        "max": 6,
+        "weight": 3
+      },
+      {
+        "id": "star1",
+        "min": 3,
+        "max": 6,
+        "weight": 2
+      },
+      {
+        "id": "fig1",
+        "min": 3,
+        "max": 6,
+        "weight": 3
+      }
+    ]
+  },
+  "geumgang": {
+    "scope": "exodus",
+    "rate": 0.12,
+    "battleBg": "river",
+    "wild": [
+      {
+        "id": "manna1",
+        "min": 7,
+        "max": 10,
+        "weight": 3
+      },
+      {
+        "id": "bush1",
+        "min": 7,
+        "max": 10,
+        "weight": 3
+      },
+      {
+        "id": "wave1",
+        "min": 7,
+        "max": 10,
+        "weight": 2
+      },
+      {
+        "id": "sheep1",
+        "min": 7,
+        "max": 9,
+        "weight": 1
+      }
+    ]
+  },
+  "govcomplex": {
+    "scope": "history",
+    "rate": 0.12,
+    "battleBg": "city",
+    "wild": [
+      {
+        "id": "horn1",
+        "min": 10,
+        "max": 13,
+        "weight": 4
+      },
+      {
+        "id": "sparrow1",
+        "min": 10,
+        "max": 13,
+        "weight": 2
+      },
+      {
+        "id": "crow1",
+        "min": 10,
+        "max": 13,
+        "weight": 2
+      },
+      {
+        "id": "ark2",
+        "min": 12,
+        "max": 13,
+        "weight": 1
+      }
+    ]
+  },
+  "arboretum": {
+    "scope": "wisdom",
+    "rate": 0.12,
+    "battleBg": "garden",
+    "wild": [
+      {
+        "id": "lion1",
+        "min": 13,
+        "max": 16,
+        "weight": 2
+      },
+      {
+        "id": "whale1",
+        "min": 13,
+        "max": 16,
+        "weight": 2
+      },
+      {
+        "id": "lily1",
+        "min": 13,
+        "max": 16,
+        "weight": 3
+      },
+      {
+        "id": "star2",
+        "min": 14,
+        "max": 16,
+        "weight": 1
+      }
+    ]
+  },
+  "library": {
+    "scope": "gospel",
+    "rate": 0.12,
+    "battleBg": "city",
+    "wild": [
+      {
+        "id": "fish1",
+        "min": 16,
+        "max": 19,
+        "weight": 3
+      },
+      {
+        "id": "lamp1",
+        "min": 16,
+        "max": 19,
+        "weight": 3
+      },
+      {
+        "id": "sheep2",
+        "min": 17,
+        "max": 19,
+        "weight": 1
+      },
+      {
+        "id": "manna2",
+        "min": 17,
+        "max": 19,
+        "weight": 1
+      }
+    ]
+  },
+  "library_in": {
+    "scope": "gospel",
+    "rate": 0,
+    "battleBg": "indoor",
+    "wild": []
+  }
+}

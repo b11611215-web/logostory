@@ -1,0 +1,160 @@
+@font-face {
+  font-family: 'Galmuri11';
+  src: url('../assets/fonts/Galmuri11.woff2') format('woff2');
+  font-display: block;
+}
+
+html, body {
+  margin: 0;
+  height: 100%;
+  background: #14141c;
+  overflow: hidden;
+  font-family: 'Galmuri11', sans-serif;
+  touch-action: manipulation;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+#game {
+  position: fixed;
+  inset: 0;
+}
+
+#game canvas {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+#loading {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #c8d4ff;
+  font-size: 16px;
+  white-space: pre-line;
+  text-align: center;
+  padding: 24px;
+}
+#loading.error { color: #ff9a9a; }
+
+#name-overlay {
+  position: fixed;
+  left: 0; right: 0;
+  top: 62%;
+  display: flex;
+  justify-content: center;
+  z-index: 10;
+}
+#name-overlay[hidden] { display: none; }
+#name-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+  width: min(90vw, 420px);
+}
+#name-input, #name-form button {
+  font-family: 'Galmuri11', sans-serif;
+  font-size: 20px;
+  padding: 10px 12px;
+  border: 3px solid #2a2a3a;
+  border-radius: 4px;
+  -webkit-user-select: text;
+  user-select: text;
+}
+#name-input { flex: 1; min-width: 0; background: #fcfaf4; color: #2a2a3a; }
+#name-form button { background: #ffd36a; color: #2a2a3a; cursor: pointer; }
+#name-msg { width: 100%; margin: 0; text-align: center; color: #ffb0b0; font-size: 14px; min-height: 1em; }
+
+/* ================= 스마트폰 터치 버튼 ================= */
+#vpad { display: none; }
+body.touch #vpad {
+  display: block;
+  position: fixed;
+  inset: 0;
+  pointer-events: none;            /* 버튼 말고 빈 곳은 게임 화면 터치가 되도록 */
+  z-index: 5;
+  -webkit-touch-callout: none;
+}
+body.touch #vpad > * { pointer-events: auto; touch-action: none; position: absolute; }
+
+/* --- 세로 화면: 위에 게임, 아래에 버튼 --- */
+body.touch {
+  --gh: min(75vw, 58vh);           /* 게임 화면 높이 (가로:세로 = 4:3) */
+  --top: env(safe-area-inset-top, 0px);
+  --bot: env(safe-area-inset-bottom, 0px);
+  --pad: min(46vw, calc(100vh - var(--gh) - var(--top) - var(--bot) - 70px), 220px);
+  --btn: calc(var(--pad) * 0.42);
+}
+body.touch #game { top: var(--top); bottom: auto; height: var(--gh); }
+body.touch {
+  /* 버튼을 남는 공간의 가운데쯤(조금 아래)에 놓기 */
+  --padY: max(16px, calc((100vh - var(--gh) - var(--top) - var(--bot) - 50px - var(--pad)) * 0.45));
+}
+body.touch #vp-dpad { left: 5vw; bottom: calc(var(--bot) + var(--padY)); }
+body.touch #vp-ab   { right: 4vw; bottom: calc(var(--bot) + var(--padY) + var(--pad) * 0.05); }
+body.touch #vp-menu {
+  left: 50%; transform: translateX(-50%);
+  top: calc(var(--top) + var(--gh) + 14px);
+}
+body.touch #name-overlay { top: calc(var(--top) + var(--gh) * 0.6); }
+
+/* --- 가로 화면: 가운데 게임, 왼쪽 십자 버튼, 오른쪽 A/B --- */
+@media (orientation: landscape) {
+  body.touch {
+    --gh: calc(100vh - var(--top) - var(--bot));
+    --side: max(env(safe-area-inset-left, 0px), env(safe-area-inset-right, 0px));
+    --pad: clamp(120px, calc((100vw - var(--gh) * 4 / 3) / 2 - 16px), min(46vh, 190px));
+    --btn: calc(var(--pad) * 0.48);
+  }
+  body.touch #game { top: var(--top); height: var(--gh); }
+  body.touch #vp-dpad { left: calc(var(--side) + 10px); bottom: calc(var(--bot) + 10vh); }
+  body.touch #vp-ab   { right: calc(var(--side) + 6px); bottom: calc(var(--bot) + 10vh); }
+  body.touch #vp-menu { left: auto; transform: none; right: calc(var(--side) + 14px); top: calc(var(--top) + 12px); }
+  body.touch #name-overlay { top: 55%; }
+}
+
+/* 십자 버튼 */
+#vp-dpad { width: var(--pad); height: var(--pad); }
+#vp-dpad .arm, #vp-dpad .hub {
+  position: absolute;
+  background: #3a3d52;
+  border: 3px solid #23253a;
+  box-shadow: inset 0 -4px 0 #2b2d40;
+}
+#vp-dpad .hub  { left: 33%; top: 33%; width: 34%; height: 34%; border: 0; box-shadow: none; }
+#vp-dpad .up   { left: 33%; top: 0;   width: 34%; height: 36%; border-radius: 8px 8px 0 0; border-bottom: 0; }
+#vp-dpad .down { left: 33%; bottom: 0; width: 34%; height: 36%; border-radius: 0 0 8px 8px; border-top: 0; }
+#vp-dpad .left { top: 33%; left: 0;   width: 36%; height: 34%; border-radius: 8px 0 0 8px; border-right: 0; }
+#vp-dpad .right{ top: 33%; right: 0;  width: 36%; height: 34%; border-radius: 0 8px 8px 0; border-left: 0; }
+#vp-dpad .arm::after {             /* 화살표 세모 */
+  content: ''; position: absolute; left: 50%; top: 50%;
+  border: 7px solid transparent; transform: translate(-50%, -50%);
+}
+#vp-dpad .up::after    { border-bottom-color: #9aa0c8; margin-top: -4px; }
+#vp-dpad .down::after  { border-top-color: #9aa0c8;    margin-top: 4px; }
+#vp-dpad .left::after  { border-right-color: #9aa0c8;  margin-left: -4px; }
+#vp-dpad .right::after { border-left-color: #9aa0c8;   margin-left: 4px; }
+#vp-dpad[data-dir="up"] .up, #vp-dpad[data-dir="down"] .down,
+#vp-dpad[data-dir="left"] .left, #vp-dpad[data-dir="right"] .right { background: #5a6090; box-shadow: none; }
+
+/* A · B 버튼 */
+#vp-ab { width: calc(var(--btn) * 2.3); height: calc(var(--btn) * 1.7); }
+.vp-btn {
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  color: #fff; font-family: 'Galmuri11', sans-serif;
+  border: 3px solid #23253a;
+  box-shadow: inset 0 -5px 0 rgba(0, 0, 0, 0.25);
+}
+.vp-btn.on { box-shadow: none; filter: brightness(1.25); transform: translateY(2px); }
+.vp-btn b { font-size: calc(var(--btn) * 0.38); font-weight: normal; line-height: 1; }
+.vp-btn small { font-size: 10px; opacity: 0.85; margin-top: 3px; white-space: nowrap; }
+#vp-ab .vp-btn { position: absolute; width: var(--btn); height: var(--btn); border-radius: 50%; }
+#vp-ab [data-k="a"] { right: 0; top: 0; background: #d0603a; }
+#vp-ab [data-k="b"] { left: 0; bottom: 0; background: #4a7ab8; }
+#vp-menu {
+  padding: 7px 18px; border-radius: 14px; background: #55586e;
+}
+#vp-menu b { font-size: 13px; }
