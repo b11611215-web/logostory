@@ -1,0 +1,131 @@
+{
+  "id": "ark3",
+  "name": "방주 전시관 3층 · 꼭대기",
+  "music": "church",
+  "start": {
+    "x": 2,
+    "y": 8,
+    "dir": "right"
+  },
+  "ground": [
+    "HHHVHHHHHVHHH",
+    "HjGjiiMiijGjH",
+    "HjjjiiiiijjjH",
+    "HjjjiiiiijjjH",
+    "HjGjiiiiijGjH",
+    "HjjjiiiiijjjH",
+    "HiiiiiiiiiiiH",
+    "HiiiiiiiiiiiH",
+    "HDiiiiiiiiiiH",
+    "HHHHHHHHHHHHH"
+  ],
+  "buildings": [],
+  "warps": [
+    {
+      "x": 1,
+      "y": 8,
+      "to": "ark2",
+      "tx": 2,
+      "ty": 12,
+      "dir": "right"
+    }
+  ],
+  "signs": [
+    {
+      "x": 6,
+      "y": 1,
+      "lines": [
+        "(비둘기 조각상) 올리브 잎을 문 비둘기.",
+        "노아가 내보낸 비둘기가 새 올리브 잎을 물고 돌아왔대. (창세기 8:11)"
+      ]
+    }
+  ],
+  "npcs": [
+    {
+      "id": "tr_ark_jiho",
+      "look": "student",
+      "x": 4,
+      "y": 5,
+      "dir": "right",
+      "sight": 4,
+      "lines": [
+        "한별 누나한테 가려면 해설단 대장인 나를 넘어야 해!"
+      ],
+      "battle": {
+        "flag": "beat_tr_ark_jiho",
+        "name": "지호",
+        "title": "해설단 대장",
+        "minor": true,
+        "scope": "genesis",
+        "bg": "indoor",
+        "qBoost": 1,
+        "team": [
+          {
+            "id": "crow1",
+            "level": 7
+          },
+          {
+            "id": "ark1",
+            "level": 7
+          }
+        ],
+        "win": [
+          "졌다… 한별 누나는 진짜 세. 창세기 꼼꼼히 기억해!"
+        ],
+        "reward": {
+          "bread": 1
+        },
+        "beaten": [
+          "무지개는 하나님이 다시는 홍수로 땅을 멸하지 않겠다고 하신 약속의 표시래. (창세기 9:13)"
+        ]
+      }
+    },
+    {
+      "id": "hanbyeol",
+      "look": "hanbyeol",
+      "x": 6,
+      "y": 2,
+      "dir": "down",
+      "lines": [
+        "드디어 꼭대기까지 왔구나! 나는 호숫가 생태 해설가 한별이야.",
+        "노아는 비가 오기 전부터 하나님 말씀을 믿고 방주를 지었어.",
+        "너도 말씀을 얼마나 믿고 기억하는지 볼까? 내 로고스들과 겨뤄 보자!"
+      ],
+      "battle": {
+        "flag": "beat_hanbyeol",
+        "name": "한별",
+        "title": "리더",
+        "scope": "genesis",
+        "bg": "indoor",
+        "qBoost": 3,
+        "team": [
+          {
+            "id": "star1",
+            "level": 7
+          },
+          {
+            "id": "ark1",
+            "level": 8
+          }
+        ],
+        "badge": "creation",
+        "reward": {
+          "card": 3,
+          "lamp": 1
+        },
+        "lastWords": "방주콩, 끝까지 힘내!",
+        "retry": [
+          "다시 왔구나! 창세기는 다시 읽어 봤어?"
+        ],
+        "win": [
+          "와, 대단해! 창세기를 정말 잘 아는구나.",
+          "하나님이 지으신 세상은 참 좋았다고 하셨지. (창세기 1:31)"
+        ],
+        "beaten": [
+          "호수공원 동쪽 출입구가 열렸을 거야.",
+          "금강변의 도윤 코치는 출애굽기 박사란다. 힘내!"
+        ]
+      }
+    }
+  ]
+}

@@ -6,6 +6,12 @@ import { checkBibleFile, SCOPES } from './quizcheck.js';
 export const QUIZ_FILES = [
   { file: 'bible.json', label: '성경 퀴즈' },
   { file: 'book.json', label: '문제집 퀴즈' },
+  // 3편 준비 때 더한 범위별 문제 (data/quiz/src/*.txt → tools/quiz-build.py 로 만듦)
+  { file: 'genesis.json', label: '창세기 문제' },
+  { file: 'exodus.json', label: '출애굽기 문제' },
+  { file: 'history.json', label: '역사서 문제' },
+  { file: 'wisdom.json', label: '시편·잠언·요나·다니엘 문제' },
+  { file: 'gospel.json', label: '복음서·사도행전 문제' },
 ];
 
 export const QUIZ = {
@@ -46,13 +52,19 @@ export function countScope(scope) {
   return QUIZ.questions.filter((q) => scope === 'all' || q.scope === scope).length;
 }
 
-// 상대 로고스 레벨이 높을수록 어려운 문제가 자주 나옴 (★, ★★, ★★★ 나올 비율)
-export function difficultyWeights(level) {
-  if (level <= 3) return { 1: 70, 2: 25, 3: 5 };
-  if (level <= 6) return { 1: 40, 2: 45, 3: 15 };
-  if (level <= 10) return { 1: 20, 2: 50, 3: 30 };
-  if (level <= 15) return { 1: 10, 2: 40, 3: 50 };
-  return { 1: 5, 2: 30, 3: 65 };
+// 난이도 ★1~5. 섞지 않고 상대에 따라 딱 정해서 냄
+//   ★     아주 쉬움   야생 로고스 Lv.1~6
+//   ★★    쉬움        야생 로고스 Lv.7~12
+//   ★★★   보통        야생 로고스 Lv.13 이상, 말씀 문
+//   ★★★★  어려움      길 위의 상대·라이벌·관장 도우미
+//   ★★★★★ 아주 어려움 관장(리더)·마지막 대결
+export const DIFF_MAX = 5;
+export const DIFF = { veryEasy: 1, easy: 2, normal: 3, hard: 4, veryHard: 5 };
+export const STARS = (d) => '★'.repeat(d);
+export const DIFF_NAMES = { 1: '아주 쉬움', 2: '쉬움', 3: '보통', 4: '어려움', 5: '아주 어려움' };
+export const QUIZ_SECONDS = 10;   // 문제마다 제한 시간 (검색·AI로 찾아볼 틈 없이)
+export function wildDifficulty(level) {
+  return level <= 6 ? DIFF.veryEasy : level <= 12 ? DIFF.easy : DIFF.normal;
 }
 
 // 최근에 낸 문제는 되도록 다시 내지 않음 (전투가 바뀌어도)
@@ -67,16 +79,9 @@ function shuffle(a) {
   return a;
 }
 
-function rollDifficulty(level) {
-  const w = difficultyWeights(level);
-  let r = Math.random() * (w[1] + w[2] + w[3]);
-  for (const d of [1, 2, 3]) { r -= w[d]; if (r < 0) return d; }
-  return 1;
-}
-
 // scope 범위('all'이면 전체)에서 한 문제 뽑기. used: 이번 전투에서 낸 문제 id 모음
-//   level: 상대 로고스 레벨 → 난이도를 정함. 보기 순서는 섞어서 돌려줌
-export function pickQuestion(scope, used, level = 1, fallback = 'genesis') {
+//   diff: 난이도(1~5). 그 난이도 문제만 냄 (다 써서 없을 때만 가까운 난이도). 보기 순서는 섞어서 돌려줌
+export function pickQuestion(scope, used, diff = 1, fallback = 'genesis') {
   const inScope = (q) => scope === 'all' || q.scope === scope;
   let pool = QUIZ.questions.filter(inScope);
   if (!pool.length) pool = QUIZ.questions.filter((q) => q.scope === fallback);
@@ -88,8 +93,9 @@ export function pickQuestion(scope, used, level = 1, fallback = 'genesis') {
   if (!fresh.length) { used.clear(); fresh = pool; }
 
   // 정한 난이도에 문제가 없으면 가까운 난이도에서
-  const want = rollDifficulty(level);
-  const order = [want, want + 1, want - 1, want + 2, want - 2].filter((d) => d >= 1 && d <= 3);
+  const want = Math.min(DIFF_MAX, Math.max(1, diff));
+  const order = [want, want + 1, want - 1, want + 2, want - 2, want + 3, want - 3, want + 4, want - 4]
+    .filter((d) => d >= 1 && d <= DIFF_MAX);
   let cand = [];
   for (const d of order) { cand = fresh.filter((q) => q.difficulty === d); if (cand.length) break; }
 

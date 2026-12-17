@@ -1,0 +1,1651 @@
+{
+  "_안내": "wisdom 범위 문제 모음. data/quiz/src 안의 글 파일에서 tools/quiz-build.py 로 만들었어요. 고칠 때는 글 파일을 고치고 다시 만들거나, 이 파일을 직접 고쳐도 돼요.",
+  "_난이도": "difficulty: 1=★ 아주 쉬움 · 2=★★ 쉬움 · 3=★★★ 보통 · 4=★★★★ 어려움 · 5=★★★★★ 아주 어려움",
+  "questions": [
+    {
+      "id": "WIS2-001",
+      "scope": "wisdom",
+      "type": "ox",
+      "difficulty": 1,
+      "question": "다니엘의 세 친구는 금 신상에 절하지 않았다.",
+      "answer": "O",
+      "ref": "다니엘 3:18"
+    },
+    {
+      "id": "WIS2-002",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "다니엘이 사자 굴에 던져진 까닭은?",
+      "choices": [
+        "하나님께 기도해서",
+        "왕을 해치려 해서",
+        "도망쳐서",
+        "거짓말해서"
+      ],
+      "answer": "하나님께 기도해서",
+      "ref": "다니엘 6:10-16"
+    },
+    {
+      "id": "WIS2-003",
+      "scope": "wisdom",
+      "type": "ox",
+      "difficulty": 1,
+      "question": "요나는 하나님 말씀을 피해 다른 곳으로 가는 배를 탔다.",
+      "answer": "O",
+      "ref": "요나 1:3"
+    },
+    {
+      "id": "WIS2-004",
+      "scope": "wisdom",
+      "type": "ox",
+      "difficulty": 1,
+      "question": "큰 물고기는 요나를 육지에 토해 냈다.",
+      "answer": "O",
+      "ref": "요나 2:10"
+    },
+    {
+      "id": "WIS2-005",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "요나를 바다에 던지자 바다는 어떻게 되었나요?",
+      "choices": [
+        "갈라짐",
+        "얼어붙음",
+        "잔잔해짐",
+        "더 사나워짐"
+      ],
+      "answer": "잔잔해짐",
+      "ref": "요나 1:15"
+    },
+    {
+      "id": "WIS2-006",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "니느웨 사람들이 회개하자 하나님은 어떻게 하셨나요?",
+      "choices": [
+        "성을 무너뜨리심",
+        "홍수를 내리심",
+        "불을 내리심",
+        "재앙을 거두심"
+      ],
+      "answer": "재앙을 거두심",
+      "ref": "요나 3:10"
+    },
+    {
+      "id": "WIS2-007",
+      "scope": "wisdom",
+      "type": "ox",
+      "difficulty": 1,
+      "question": "시편 1편은 복 있는 사람은 여호와의 율법을 즐거워한다고 말한다.",
+      "answer": "O",
+      "ref": "시편 1:2"
+    },
+    {
+      "id": "WIS2-008",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "시편은 주로 무엇을 모아 놓은 책인가요?",
+      "choices": [
+        "노래와 기도",
+        "편지",
+        "왕들의 역사",
+        "율법"
+      ],
+      "answer": "노래와 기도",
+      "ref": "시편 1-150편"
+    },
+    {
+      "id": "WIS2-009",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "시편을 많이 지은 왕은?",
+      "choices": [
+        "사울",
+        "다윗",
+        "솔로몬",
+        "아합"
+      ],
+      "answer": "다윗",
+      "ref": "시편 3편 등 표제"
+    },
+    {
+      "id": "WIS2-010",
+      "scope": "wisdom",
+      "type": "ox",
+      "difficulty": 1,
+      "question": "시편에는 기쁜 노래뿐 아니라 힘들 때 부르짖는 기도도 있다.",
+      "answer": "O",
+      "ref": "시편 13:1-6"
+    },
+    {
+      "id": "WIS2-011",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "시편 150편에서 찬양할 때 쓰라고 한 악기가 아닌 것은?",
+      "choices": [
+        "나팔",
+        "비파",
+        "피아노",
+        "소고"
+      ],
+      "answer": "피아노",
+      "ref": "시편 150:3-5"
+    },
+    {
+      "id": "WIS2-012",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "\"여호와는 나의 목자시니\"로 시작하는 시편은?",
+      "choices": [
+        "150편",
+        "23편",
+        "1편",
+        "100편"
+      ],
+      "answer": "23편",
+      "ref": "시편 23:1"
+    },
+    {
+      "id": "WIS2-013",
+      "scope": "wisdom",
+      "type": "ox",
+      "difficulty": 1,
+      "question": "잠언은 거짓말하는 입술을 여호와께서 미워하신다고 말한다.",
+      "answer": "O",
+      "ref": "잠언 12:22"
+    },
+    {
+      "id": "WIS2-014",
+      "scope": "wisdom",
+      "type": "ox",
+      "difficulty": 1,
+      "question": "잠언은 친구는 사랑이 끊이지 않는다고 말한다.",
+      "answer": "O",
+      "ref": "잠언 17:17"
+    },
+    {
+      "id": "WIS2-015",
+      "scope": "wisdom",
+      "type": "ox",
+      "difficulty": 2,
+      "question": "풀무불에 던져진 세 친구는 머리털 하나도 그을리지 않았다.",
+      "answer": "O",
+      "ref": "다니엘 3:27"
+    },
+    {
+      "id": "WIS2-016",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "금 신상을 만들고 절하라고 명령한 왕은?",
+      "choices": [
+        "다리오",
+        "고레스",
+        "느부갓네살",
+        "벨사살"
+      ],
+      "answer": "느부갓네살",
+      "ref": "다니엘 3:1-6"
+    },
+    {
+      "id": "WIS2-017",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "왕의 꿈을 풀기 전 다니엘이 친구들과 함께 한 일은?",
+      "choices": [
+        "잔치",
+        "기도",
+        "여행",
+        "잠"
+      ],
+      "answer": "기도",
+      "ref": "다니엘 2:17-18"
+    },
+    {
+      "id": "WIS2-018",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "채소와 물만 먹은 열흘 뒤 다니엘과 친구들은 어떻게 보였나요?",
+      "choices": [
+        "야윔",
+        "잠만 잠",
+        "병이 남",
+        "더 건강해 보임"
+      ],
+      "answer": "더 건강해 보임",
+      "ref": "다니엘 1:15"
+    },
+    {
+      "id": "WIS2-019",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "금령이 내려진 것을 알고도 다니엘은 어떻게 했나요?",
+      "choices": [
+        "도망감",
+        "전처럼 기도함",
+        "기도를 멈춤",
+        "숨어 지냄"
+      ],
+      "answer": "전처럼 기도함",
+      "ref": "다니엘 6:10"
+    },
+    {
+      "id": "WIS2-020",
+      "scope": "wisdom",
+      "type": "ox",
+      "difficulty": 2,
+      "question": "다니엘은 왕의 음식으로 자기를 더럽히지 않겠다고 뜻을 정했다.",
+      "answer": "O",
+      "ref": "다니엘 1:8"
+    },
+    {
+      "id": "WIS2-021",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "폭풍이 일어났을 때 요나는 무엇을 하고 있었나요?",
+      "choices": [
+        "노를 저음",
+        "낚시함",
+        "배 밑에서 잠",
+        "기도함"
+      ],
+      "answer": "배 밑에서 잠",
+      "ref": "요나 1:5"
+    },
+    {
+      "id": "WIS2-022",
+      "scope": "wisdom",
+      "type": "ox",
+      "difficulty": 2,
+      "question": "하나님은 요나에게 두 번째로 니느웨에 가라고 말씀하셨다.",
+      "answer": "O",
+      "ref": "요나 3:1-2"
+    },
+    {
+      "id": "WIS2-023",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "니느웨가 멸망하지 않자 요나는 어떤 마음이었나요?",
+      "choices": [
+        "싫어하고 화냄",
+        "기뻐함",
+        "감사함",
+        "무서워함"
+      ],
+      "answer": "싫어하고 화냄",
+      "ref": "요나 4:1"
+    },
+    {
+      "id": "WIS2-024",
+      "scope": "wisdom",
+      "type": "ox",
+      "difficulty": 2,
+      "question": "요나는 처음부터 니느웨 사람들이 회개하기를 바랐다.",
+      "answer": "X",
+      "ref": "요나 4:1-2",
+      "explain": "요나는 니느웨가 용서받는 것을 싫어했어요."
+    },
+    {
+      "id": "WIS2-025",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "요나서 끝에서 하나님은 니느웨 사람들을 어떻게 여기셨나요?",
+      "choices": [
+        "미워하심",
+        "벌하심",
+        "잊으심",
+        "아끼심"
+      ],
+      "answer": "아끼심",
+      "ref": "요나 4:11"
+    },
+    {
+      "id": "WIS2-026",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "'할렐루야'의 뜻은?",
+      "choices": [
+        "여호와를 찬양하라",
+        "감사하라",
+        "평안하라",
+        "아멘"
+      ],
+      "answer": "여호와를 찬양하라",
+      "ref": "시편 150:1"
+    },
+    {
+      "id": "WIS2-027",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "사망의 음침한 골짜기를 다녀도 해를 두려워하지 않는 까닭은?",
+      "choices": [
+        "주께서 함께하심",
+        "칼이 있음",
+        "빛이 있음",
+        "친구가 있음"
+      ],
+      "answer": "주께서 함께하심",
+      "ref": "시편 23:4"
+    },
+    {
+      "id": "WIS2-028",
+      "scope": "wisdom",
+      "type": "blank",
+      "difficulty": 2,
+      "question": "\"너희는 가만히 있어 내가 ____ 됨을 알지어다\"",
+      "choices": [
+        "왕",
+        "목자",
+        "하나님",
+        "친구"
+      ],
+      "answer": "하나님",
+      "ref": "시편 46:10"
+    },
+    {
+      "id": "WIS2-029",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "시편 121편에서 나의 도움은 어디에서 온다고 했나요?",
+      "choices": [
+        "군대에서",
+        "산에서",
+        "왕에게서",
+        "여호와께로부터"
+      ],
+      "answer": "여호와께로부터",
+      "ref": "시편 121:2"
+    },
+    {
+      "id": "WIS2-030",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "\"사람이 마음으로 길을 계획할지라도 그 걸음을 인도하시는 이\"는?",
+      "choices": [
+        "친구",
+        "왕",
+        "여호와",
+        "자기 자신"
+      ],
+      "answer": "여호와",
+      "ref": "잠언 16:9"
+    },
+    {
+      "id": "WIS2-031",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "잠언은 원수가 배고파하면 어떻게 하라고 하나요?",
+      "choices": [
+        "음식을 먹이라",
+        "비웃으라",
+        "쫓아내라",
+        "모른 척하라"
+      ],
+      "answer": "음식을 먹이라",
+      "ref": "잠언 25:21"
+    },
+    {
+      "id": "WIS2-032",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "시편 24편에서 땅과 거기 가득한 것은 누구의 것이라고 했나요?",
+      "choices": [
+        "사람",
+        "왕",
+        "바다",
+        "여호와"
+      ],
+      "answer": "여호와",
+      "ref": "시편 24:1"
+    },
+    {
+      "id": "WIS2-033",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "다니엘이 하루 세 번 기도할 때 창문을 연 쪽은?",
+      "choices": [
+        "바벨론 쪽",
+        "예루살렘 쪽",
+        "사막 쪽",
+        "바다 쪽"
+      ],
+      "answer": "예루살렘 쪽",
+      "ref": "다니엘 6:10"
+    },
+    {
+      "id": "WIS2-034",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "사자 굴에서 나온 다니엘을 본 다리오 왕은 어떻게 했나요?",
+      "choices": [
+        "잔치를 엶",
+        "사자를 풀어 줌",
+        "다니엘을 쫓아냄",
+        "하나님을 높임"
+      ],
+      "answer": "하나님을 높임",
+      "ref": "다니엘 6:25-27"
+    },
+    {
+      "id": "WIS2-035",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "다니엘이 사자 굴에 있던 밤 왕은 어떻게 지냈나요?",
+      "choices": [
+        "잠을 못 이룸",
+        "사냥을 감",
+        "잔치를 엶",
+        "노래를 들음"
+      ],
+      "answer": "잠을 못 이룸",
+      "ref": "다니엘 6:18"
+    },
+    {
+      "id": "WIS2-036",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "하나님이 다니엘에게 특별히 주신 능력은?",
+      "choices": [
+        "노래 솜씨",
+        "큰 힘",
+        "환상과 꿈을 깨달음",
+        "그림 솜씨"
+      ],
+      "answer": "환상과 꿈을 깨달음",
+      "ref": "다니엘 1:17"
+    },
+    {
+      "id": "WIS2-037",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "회개한 니느웨 왕이 입은 옷은?",
+      "choices": [
+        "왕복",
+        "금옷",
+        "굵은 베옷",
+        "갑옷"
+      ],
+      "answer": "굵은 베옷",
+      "ref": "요나 3:6"
+    },
+    {
+      "id": "WIS2-038",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "요나에게 그늘이 되어 준 박넝쿨을 갉아 시들게 한 것은?",
+      "choices": [
+        "메뚜기",
+        "양",
+        "새",
+        "벌레"
+      ],
+      "answer": "벌레",
+      "ref": "요나 4:7"
+    },
+    {
+      "id": "WIS2-039",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "시편 1편에서 악인은 무엇과 같다고 했나요?",
+      "choices": [
+        "반석",
+        "별",
+        "시냇가 나무",
+        "바람에 나는 겨"
+      ],
+      "answer": "바람에 나는 겨",
+      "ref": "시편 1:4"
+    },
+    {
+      "id": "WIS2-040",
+      "scope": "wisdom",
+      "type": "blank",
+      "difficulty": 3,
+      "question": "\"하늘이 하나님의 ____을 선포하고 궁창이 그의 손으로 하신 일을 나타내는도다\"",
+      "choices": [
+        "사랑",
+        "능력",
+        "이름",
+        "영광"
+      ],
+      "answer": "영광",
+      "ref": "시편 19:1"
+    },
+    {
+      "id": "WIS2-041",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "시편 23편에서 나를 안위하는 것은 주의 지팡이와 무엇?",
+      "choices": [
+        "방패",
+        "등불",
+        "칼",
+        "막대기"
+      ],
+      "answer": "막대기",
+      "ref": "시편 23:4"
+    },
+    {
+      "id": "WIS2-042",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "시편 23편에서 내 잔은 어떻게 된다고 했나요?",
+      "choices": [
+        "깨짐",
+        "비었음",
+        "작아짐",
+        "넘침"
+      ],
+      "answer": "넘침",
+      "ref": "시편 23:5"
+    },
+    {
+      "id": "WIS2-043",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "\"사슴이 시냇물을 찾기에 갈급함 같이\" 내 영혼이 갈급하게 찾는 것은?",
+      "choices": [
+        "물",
+        "친구",
+        "주",
+        "떡"
+      ],
+      "answer": "주",
+      "ref": "시편 42:1"
+    },
+    {
+      "id": "WIS2-044",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "시편 46편에서 하나님은 우리의 피난처요 무엇이라고 했나요?",
+      "choices": [
+        "노래",
+        "성벽",
+        "집",
+        "힘"
+      ],
+      "answer": "힘",
+      "ref": "시편 46:1"
+    },
+    {
+      "id": "WIS2-045",
+      "scope": "wisdom",
+      "type": "ox",
+      "difficulty": 3,
+      "question": "시편 133편은 형제가 연합하여 함께 사는 것이 선하고 아름답다고 노래한다.",
+      "answer": "O",
+      "ref": "시편 133:1"
+    },
+    {
+      "id": "WIS2-046",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "시편 100편은 온 땅이 여호와께 무엇을 하라고 하나요?",
+      "choices": [
+        "즐거운 찬송",
+        "슬피 울기",
+        "금식",
+        "조용한 기도"
+      ],
+      "answer": "즐거운 찬송",
+      "ref": "시편 100:1"
+    },
+    {
+      "id": "WIS2-047",
+      "scope": "wisdom",
+      "type": "ox",
+      "difficulty": 3,
+      "question": "시편 139편은 내가 어디로 가든 하나님이 거기 계신다고 노래한다.",
+      "answer": "O",
+      "ref": "시편 139:7-10"
+    },
+    {
+      "id": "WIS2-048",
+      "scope": "wisdom",
+      "type": "blank",
+      "difficulty": 3,
+      "question": "\"너희는 여호와의 ____을 맛보아 알지어다\"",
+      "choices": [
+        "선하심",
+        "지혜",
+        "힘",
+        "노하심"
+      ],
+      "answer": "선하심",
+      "ref": "시편 34:8"
+    },
+    {
+      "id": "WIS2-049",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "\"이 날은 여호와께서 정하신 것이라\" 이 날에 우리는 어떻게 하리라고 했나요?",
+      "choices": [
+        "울리로다",
+        "쉬리로다",
+        "잠잠하리로다",
+        "기뻐하리로다"
+      ],
+      "answer": "기뻐하리로다",
+      "ref": "시편 118:24"
+    },
+    {
+      "id": "WIS2-050",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "시편 19편은 하나님의 말씀이 꿀보다 어떻다고 하나요?",
+      "choices": [
+        "싱겁다",
+        "똑같다",
+        "더 쓰다",
+        "더 달다"
+      ],
+      "answer": "더 달다",
+      "ref": "시편 19:10"
+    },
+    {
+      "id": "WIS2-051",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "시편 136편에서 계속 반복되는 말은?",
+      "choices": [
+        "인자하심이 영원함",
+        "할렐루야",
+        "아멘 아멘",
+        "셀라"
+      ],
+      "answer": "인자하심이 영원함",
+      "ref": "시편 136:1-26"
+    },
+    {
+      "id": "WIS2-052",
+      "scope": "wisdom",
+      "type": "blank",
+      "difficulty": 3,
+      "question": "\"____ 행할 길을 아이에게 가르치라 그리하면 늙어도 떠나지 아니하리라\"",
+      "choices": [
+        "마땅히",
+        "가끔",
+        "빨리",
+        "몰래"
+      ],
+      "answer": "마땅히",
+      "ref": "잠언 22:6"
+    },
+    {
+      "id": "WIS2-053",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "잠언은 마음의 즐거움이 무엇이라고 하나요?",
+      "choices": [
+        "짐",
+        "그림자",
+        "독",
+        "양약"
+      ],
+      "answer": "양약",
+      "ref": "잠언 17:22"
+    },
+    {
+      "id": "WIS2-054",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "\"무릇 지킬 만한 것보다 더욱 네 ____을 지키라\" 빈칸은?",
+      "choices": [
+        "재산",
+        "마음",
+        "입",
+        "집"
+      ],
+      "answer": "마음",
+      "ref": "잠언 4:23"
+    },
+    {
+      "id": "WIS2-055",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "잠언 31장에서 칭찬하는 사람은?",
+      "choices": [
+        "부자 상인",
+        "지혜로운 왕",
+        "현숙한 여인",
+        "용감한 군인"
+      ],
+      "answer": "현숙한 여인",
+      "ref": "잠언 31:10"
+    },
+    {
+      "id": "WIS2-056",
+      "scope": "wisdom",
+      "type": "blank",
+      "difficulty": 3,
+      "question": "\"아들아 네 ____의 훈계를 들으며 네 어머니의 법을 떠나지 말라\"",
+      "choices": [
+        "선생",
+        "형",
+        "왕",
+        "아비"
+      ],
+      "answer": "아비",
+      "ref": "잠언 1:8"
+    },
+    {
+      "id": "WIS2-057",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "느부갓네살의 꿈속 신상에서 가슴과 팔은 무엇이었나요?",
+      "choices": [
+        "놋",
+        "쇠",
+        "은",
+        "금"
+      ],
+      "answer": "은",
+      "ref": "다니엘 2:32"
+    },
+    {
+      "id": "WIS2-058",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "꿈속에서 신상을 쳐서 부순 것은?",
+      "choices": [
+        "큰 칼",
+        "물",
+        "번개",
+        "손대지 않은 돌"
+      ],
+      "answer": "손대지 않은 돌",
+      "ref": "다니엘 2:34"
+    },
+    {
+      "id": "WIS2-059",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "풀무불 속 넷째 사람의 모습은 누구와 같다고 했나요?",
+      "choices": [
+        "어린아이",
+        "신들의 아들",
+        "병사",
+        "늙은 왕"
+      ],
+      "answer": "신들의 아들",
+      "ref": "다니엘 3:25"
+    },
+    {
+      "id": "WIS2-060",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "교만했던 느부갓네살은 일곱 때 동안 어떻게 지냈나요?",
+      "choices": [
+        "바다에 삶",
+        "소처럼 풀을 먹음",
+        "감옥에 갇힘",
+        "잠만 잠"
+      ],
+      "answer": "소처럼 풀을 먹음",
+      "ref": "다니엘 4:33"
+    },
+    {
+      "id": "WIS2-061",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "느부갓네살의 두 번째 꿈에 나온 것은?",
+      "choices": [
+        "무지개",
+        "사다리",
+        "큰 신상",
+        "큰 나무"
+      ],
+      "answer": "큰 나무",
+      "ref": "다니엘 4:10"
+    },
+    {
+      "id": "WIS2-062",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "벨사살이 잔치에서 쓴 금은 그릇은 어디서 가져온 것이었나요?",
+      "choices": [
+        "애굽 왕궁",
+        "바닷가",
+        "예루살렘 성전",
+        "시장"
+      ],
+      "answer": "예루살렘 성전",
+      "ref": "다니엘 5:2-3"
+    },
+    {
+      "id": "WIS2-063",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "다니엘서에 나오는 천사로 다니엘에게 환상을 깨닫게 한 이는?",
+      "choices": [
+        "가브리엘",
+        "엘리야",
+        "우리엘",
+        "라파엘"
+      ],
+      "answer": "가브리엘",
+      "ref": "다니엘 8:16"
+    },
+    {
+      "id": "WIS2-064",
+      "scope": "wisdom",
+      "type": "ox",
+      "difficulty": 4,
+      "question": "환관장은 다니엘이 채소만 먹다 얼굴이 초췌해질까 걱정했다.",
+      "answer": "O",
+      "ref": "다니엘 1:10"
+    },
+    {
+      "id": "WIS2-065",
+      "scope": "wisdom",
+      "type": "ox",
+      "difficulty": 4,
+      "question": "니느웨 사람들뿐 아니라 짐승들도 금식했다.",
+      "answer": "O",
+      "ref": "요나 3:7"
+    },
+    {
+      "id": "WIS2-066",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "요나를 바다에 던지기 전 선원들은 어떻게 했나요?",
+      "choices": [
+        "잠을 잠",
+        "힘써 노를 저음",
+        "요나를 묶음",
+        "배를 버림"
+      ],
+      "answer": "힘써 노를 저음",
+      "ref": "요나 1:13"
+    },
+    {
+      "id": "WIS2-067",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "\"내가 산을 향하여 눈을 들리라\"로 시작하는 시편은?",
+      "choices": [
+        "1편",
+        "23편",
+        "150편",
+        "121편"
+      ],
+      "answer": "121편",
+      "ref": "시편 121:1"
+    },
+    {
+      "id": "WIS2-068",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "시편 가운데 가장 긴 시편은?",
+      "choices": [
+        "119편",
+        "150편",
+        "23편",
+        "1편"
+      ],
+      "answer": "119편",
+      "ref": "시편 119편"
+    },
+    {
+      "id": "WIS2-069",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "시편 51편은 누가 지은 회개의 시인가요?",
+      "choices": [
+        "다윗",
+        "모세",
+        "아삽",
+        "솔로몬"
+      ],
+      "answer": "다윗",
+      "ref": "시편 51편 표제"
+    },
+    {
+      "id": "WIS2-070",
+      "scope": "wisdom",
+      "type": "blank",
+      "difficulty": 4,
+      "question": "\"내 영혼아 여호와를 송축하며 그의 모든 ____을 잊지 말지어다\"",
+      "choices": [
+        "은택",
+        "계명",
+        "노래",
+        "이름"
+      ],
+      "answer": "은택",
+      "ref": "시편 103:2"
+    },
+    {
+      "id": "WIS2-071",
+      "scope": "wisdom",
+      "type": "ox",
+      "difficulty": 4,
+      "question": "시편 103편은 동이 서에서 먼 것같이 우리 죄를 멀리 옮기셨다고 노래한다.",
+      "answer": "O",
+      "ref": "시편 103:12"
+    },
+    {
+      "id": "WIS2-072",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "여호와께서 무엇을 세우지 않으시면 세우는 자의 수고가 헛되다고 했나요?",
+      "choices": [
+        "나라",
+        "제단",
+        "탑",
+        "집"
+      ],
+      "answer": "집",
+      "ref": "시편 127:1"
+    },
+    {
+      "id": "WIS2-073",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "시편 139편에서 하나님은 나를 어디에서 지으셨다고 했나요?",
+      "choices": [
+        "바다",
+        "모태",
+        "하늘",
+        "흙"
+      ],
+      "answer": "모태",
+      "ref": "시편 139:13"
+    },
+    {
+      "id": "WIS2-074",
+      "scope": "wisdom",
+      "type": "blank",
+      "difficulty": 4,
+      "question": "\"네 길을 여호와께 ____ 그를 의지하면 그가 이루시고\"",
+      "choices": [
+        "묻지 말라",
+        "숨기라",
+        "맡기라",
+        "미루라"
+      ],
+      "answer": "맡기라",
+      "ref": "시편 37:5"
+    },
+    {
+      "id": "WIS2-075",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "시편 8편에서 하나님은 사람에게 무엇을 씌우셨다고 했나요?",
+      "choices": [
+        "흙",
+        "영화와 존귀의 관",
+        "가시관",
+        "투구"
+      ],
+      "answer": "영화와 존귀의 관",
+      "ref": "시편 8:5"
+    },
+    {
+      "id": "WIS2-076",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "시편 19편에서 여호와의 율법은 완전하여 무엇을 소성시킨다고 했나요?",
+      "choices": [
+        "나라",
+        "영혼",
+        "몸",
+        "땅"
+      ],
+      "answer": "영혼",
+      "ref": "시편 19:7"
+    },
+    {
+      "id": "WIS2-077",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "시편 32편에서 복이 있다고 한 사람은 무엇을 용서받은 사람인가요?",
+      "choices": [
+        "빚",
+        "허물",
+        "병",
+        "잘못된 이름"
+      ],
+      "answer": "허물",
+      "ref": "시편 32:1"
+    },
+    {
+      "id": "WIS2-078",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "시편 91편에서 하나님은 우리를 무엇으로 덮으신다고 했나요?",
+      "choices": [
+        "물",
+        "깃",
+        "구름",
+        "돌"
+      ],
+      "answer": "깃",
+      "ref": "시편 91:4"
+    },
+    {
+      "id": "WIS2-079",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "시편 16편에서 주의 앞에는 충만한 무엇이 있다고 했나요?",
+      "choices": [
+        "어둠",
+        "눈물",
+        "기쁨",
+        "불"
+      ],
+      "answer": "기쁨",
+      "ref": "시편 16:11"
+    },
+    {
+      "id": "WIS2-080",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "잠언 31장에서 현숙한 여인의 값은 무엇보다 더하다고 했나요?",
+      "choices": [
+        "은",
+        "땅",
+        "진주",
+        "금"
+      ],
+      "answer": "진주",
+      "ref": "잠언 31:10"
+    },
+    {
+      "id": "WIS2-081",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "잠언에서 미련한 자도 잠잠하면 어떻게 여겨진다고 했나요?",
+      "choices": [
+        "어린아이",
+        "왕",
+        "부자",
+        "지혜로운 자"
+      ],
+      "answer": "지혜로운 자",
+      "ref": "잠언 17:28"
+    },
+    {
+      "id": "WIS2-082",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "잠언에서 좋은 이름은 무엇보다 택할 것이라고 했나요?",
+      "choices": [
+        "친구",
+        "많은 재물",
+        "건강",
+        "지혜"
+      ],
+      "answer": "많은 재물",
+      "ref": "잠언 22:1"
+    },
+    {
+      "id": "WIS2-083",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "\"쇠가 쇠를 날카롭게 하는 것같이\" 사람은 무엇을 빛나게 한다고?",
+      "choices": [
+        "마음",
+        "칼",
+        "눈",
+        "친구의 얼굴"
+      ],
+      "answer": "친구의 얼굴",
+      "ref": "잠언 27:17"
+    },
+    {
+      "id": "WIS2-084",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "잠언에서 노하기를 더디 하는 자는 누구보다 낫다고 했나요?",
+      "choices": [
+        "선생",
+        "용사",
+        "왕",
+        "부자"
+      ],
+      "answer": "용사",
+      "ref": "잠언 16:32"
+    },
+    {
+      "id": "WIS2-085",
+      "scope": "wisdom",
+      "type": "blank",
+      "difficulty": 4,
+      "question": "\"너는 범사에 그를 ____ 그리하면 네 길을 지도하시리라\"",
+      "choices": [
+        "인정하라",
+        "잊으라",
+        "미루라",
+        "숨기라"
+      ],
+      "answer": "인정하라",
+      "ref": "잠언 3:6"
+    },
+    {
+      "id": "WIS2-086",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "잠언 1장에서 미련한 자가 멸시한다고 한 것은?",
+      "choices": [
+        "돈",
+        "잠",
+        "친구",
+        "지혜와 훈계"
+      ],
+      "answer": "지혜와 훈계",
+      "ref": "잠언 1:7"
+    },
+    {
+      "id": "WIS2-087",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "잠언 6장에서 여호와께서 미워하시는 것이 아닌 것은?",
+      "choices": [
+        "악한 계교",
+        "교만한 눈",
+        "겸손한 마음",
+        "거짓된 혀"
+      ],
+      "answer": "겸손한 마음",
+      "ref": "잠언 6:16-19"
+    },
+    {
+      "id": "WIS2-088",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "잠언에서 부지런한 자의 손은 사람을 어떻게 한다고 했나요?",
+      "choices": [
+        "지치게 함",
+        "부하게 함",
+        "아프게 함",
+        "슬프게 함"
+      ],
+      "answer": "부하게 함",
+      "ref": "잠언 10:4"
+    },
+    {
+      "id": "WIS2-089",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "느부갓네살이 금 신상을 세운 곳은?",
+      "choices": [
+        "갈멜 산",
+        "요단 들",
+        "시날 평지",
+        "두라 평지"
+      ],
+      "answer": "두라 평지",
+      "ref": "다니엘 3:1"
+    },
+    {
+      "id": "WIS2-090",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "꿈속 신상의 배와 넓적다리는 무엇이었나요?",
+      "choices": [
+        "은",
+        "쇠",
+        "금",
+        "놋"
+      ],
+      "answer": "놋",
+      "ref": "다니엘 2:32"
+    },
+    {
+      "id": "WIS2-091",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "벽에 쓰인 '데겔'은 어떤 뜻이었나요?",
+      "choices": [
+        "숫자를 셈",
+        "저울에 달아 봄",
+        "불로 태움",
+        "나누어 줌"
+      ],
+      "answer": "저울에 달아 봄",
+      "ref": "다니엘 5:27"
+    },
+    {
+      "id": "WIS2-092",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "글씨를 풀어 준 다니엘에게 벨사살이 입혀 준 옷 색깔은?",
+      "choices": [
+        "흰색",
+        "자주색",
+        "초록색",
+        "검은색"
+      ],
+      "answer": "자주색",
+      "ref": "다니엘 5:29"
+    },
+    {
+      "id": "WIS2-093",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "벽의 글씨를 아무도 풀지 못하자 다니엘을 알려 준 사람은?",
+      "choices": [
+        "왕비",
+        "장군",
+        "술사",
+        "왕자"
+      ],
+      "answer": "왕비",
+      "ref": "다니엘 5:10-12"
+    },
+    {
+      "id": "WIS2-094",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "다리오 왕이 나라 위에 세운 총리는 몇 명이었나요?",
+      "choices": [
+        "한 명",
+        "세 명",
+        "열두 명",
+        "일곱 명"
+      ],
+      "answer": "세 명",
+      "ref": "다니엘 6:2"
+    },
+    {
+      "id": "WIS2-095",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "하나냐의 바벨론 이름은?",
+      "choices": [
+        "메삭",
+        "사드락",
+        "아벳느고",
+        "벨드사살"
+      ],
+      "answer": "사드락",
+      "ref": "다니엘 1:7"
+    },
+    {
+      "id": "WIS2-096",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "미사엘의 바벨론 이름은?",
+      "choices": [
+        "메삭",
+        "사드락",
+        "아벳느고",
+        "벨사살"
+      ],
+      "answer": "메삭",
+      "ref": "다니엘 1:7"
+    },
+    {
+      "id": "WIS2-097",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "아사랴의 바벨론 이름은?",
+      "choices": [
+        "메삭",
+        "사드락",
+        "아벳느고",
+        "벨드사살"
+      ],
+      "answer": "아벳느고",
+      "ref": "다니엘 1:7"
+    },
+    {
+      "id": "WIS2-098",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "왕은 다니엘과 친구들이 다른 박수와 술객보다 몇 배 낫다고 했나요?",
+      "choices": [
+        "백 배",
+        "열 배",
+        "두 배",
+        "세 배"
+      ],
+      "answer": "열 배",
+      "ref": "다니엘 1:20"
+    },
+    {
+      "id": "WIS2-099",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "다니엘이 바벨론으로 끌려갈 때 유다 왕은?",
+      "choices": [
+        "히스기야",
+        "요시야",
+        "여호야김",
+        "시드기야"
+      ],
+      "answer": "여호야김",
+      "ref": "다니엘 1:1"
+    },
+    {
+      "id": "WIS2-100",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "다니엘과 친구들이 바벨론에서 배운 학문과 언어는 어느 사람들의 것?",
+      "choices": [
+        "애굽 사람",
+        "갈대아 사람",
+        "로마 사람",
+        "헬라 사람"
+      ],
+      "answer": "갈대아 사람",
+      "ref": "다니엘 1:4"
+    },
+    {
+      "id": "WIS2-101",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "다니엘이 환상에서 본, 바다에서 올라온 큰 짐승은 몇 마리?",
+      "choices": [
+        "열둘",
+        "일곱",
+        "셋",
+        "넷"
+      ],
+      "answer": "넷",
+      "ref": "다니엘 7:3"
+    },
+    {
+      "id": "WIS2-102",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "다니엘서에서 '큰 군주'라고 불린 천사는?",
+      "choices": [
+        "가브리엘",
+        "미가엘",
+        "라파엘",
+        "엘리야"
+      ],
+      "answer": "미가엘",
+      "ref": "다니엘 12:1"
+    },
+    {
+      "id": "WIS2-103",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "요나의 아버지 이름은?",
+      "choices": [
+        "아므람",
+        "이새",
+        "아밋대",
+        "엘가나"
+      ],
+      "answer": "아밋대",
+      "ref": "요나 1:1"
+    },
+    {
+      "id": "WIS2-104",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "하나님은 니느웨에 사람뿐 아니라 무엇도 많다고 하시며 아끼셨나요?",
+      "choices": [
+        "배",
+        "금",
+        "성벽",
+        "가축"
+      ],
+      "answer": "가축",
+      "ref": "요나 4:11"
+    },
+    {
+      "id": "WIS2-105",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "박넝쿨이 시든 날 해가 뜰 때 하나님이 보내신 바람은?",
+      "choices": [
+        "시원한 북풍",
+        "뜨거운 동풍",
+        "서풍",
+        "남풍"
+      ],
+      "answer": "뜨거운 동풍",
+      "ref": "요나 4:8"
+    },
+    {
+      "id": "WIS2-106",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "요나는 니느웨 성의 어느 쪽에 초막을 짓고 앉았나요?",
+      "choices": [
+        "남쪽",
+        "북쪽",
+        "동쪽",
+        "서쪽"
+      ],
+      "answer": "동쪽",
+      "ref": "요나 4:5"
+    },
+    {
+      "id": "WIS2-107",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "시편 가운데 가장 짧은 시편은?",
+      "choices": [
+        "23편",
+        "1편",
+        "117편",
+        "150편"
+      ],
+      "answer": "117편",
+      "ref": "시편 117편"
+    },
+    {
+      "id": "WIS2-108",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "시편 90편 표제에서 '하나님의 사람'이라고 소개된 지은이는?",
+      "choices": [
+        "솔로몬",
+        "아삽",
+        "다윗",
+        "모세"
+      ],
+      "answer": "모세",
+      "ref": "시편 90편 표제"
+    },
+    {
+      "id": "WIS2-109",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "시편 72편과 127편 표제에 나오는 사람은?",
+      "choices": [
+        "모세",
+        "고라",
+        "솔로몬",
+        "다윗"
+      ],
+      "answer": "솔로몬",
+      "ref": "시편 72편, 127편 표제"
+    },
+    {
+      "id": "WIS2-110",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "시편 90편에서 우리의 연수는 얼마라고 했나요?",
+      "choices": [
+        "오십 년",
+        "백 년",
+        "칠십이나 팔십",
+        "천 년"
+      ],
+      "answer": "칠십이나 팔십",
+      "ref": "시편 90:10"
+    },
+    {
+      "id": "WIS2-111",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "시편 90편에서 주의 목전에는 천 년이 무엇 같다고 했나요?",
+      "choices": [
+        "영원",
+        "한 해",
+        "지나간 어제",
+        "내일"
+      ],
+      "answer": "지나간 어제",
+      "ref": "시편 90:4"
+    },
+    {
+      "id": "WIS2-112",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "시편 127편에서 자식은 여호와의 무엇이라고 했나요?",
+      "choices": [
+        "종",
+        "그림자",
+        "기업",
+        "짐"
+      ],
+      "answer": "기업",
+      "ref": "시편 127:3"
+    },
+    {
+      "id": "WIS2-113",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "잠언에서 '온량한 혀'는 무엇이라고 했나요?",
+      "choices": [
+        "바람",
+        "칼",
+        "생명나무",
+        "불"
+      ],
+      "answer": "생명나무",
+      "ref": "잠언 15:4"
+    },
+    {
+      "id": "WIS2-114",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "잠언에서 무엇으로 여호와를 공경하라고 했나요?",
+      "choices": [
+        "처음 익은 열매",
+        "금식",
+        "침묵",
+        "노래만"
+      ],
+      "answer": "처음 익은 열매",
+      "ref": "잠언 3:9"
+    },
+    {
+      "id": "WIS2-115",
+      "scope": "wisdom",
+      "type": "blank",
+      "difficulty": 5,
+      "question": "\"미련한 자는 자기 행위를 바른 줄로 여기나 지혜로운 자는 ____을 듣느니라\"",
+      "choices": [
+        "칭찬",
+        "권고",
+        "소문",
+        "노래"
+      ],
+      "answer": "권고",
+      "ref": "잠언 12:15"
+    },
+    {
+      "id": "WIS2-116",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "잠언에서 말이 많으면 무엇을 면하기 어렵다고 했나요?",
+      "choices": [
+        "허물",
+        "잠",
+        "가난",
+        "병"
+      ],
+      "answer": "허물",
+      "ref": "잠언 10:19"
+    }
+  ]
+}

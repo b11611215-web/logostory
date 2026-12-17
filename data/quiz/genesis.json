@@ -1,0 +1,2368 @@
+{
+  "_안내": "genesis 범위 문제 모음. data/quiz/src 안의 글 파일에서 tools/quiz-build.py 로 만들었어요. 고칠 때는 글 파일을 고치고 다시 만들거나, 이 파일을 직접 고쳐도 돼요.",
+  "_난이도": "difficulty: 1=★ 아주 쉬움 · 2=★★ 쉬움 · 3=★★★ 보통 · 4=★★★★ 어려움 · 5=★★★★★ 아주 어려움",
+  "questions": [
+    {
+      "id": "GEN2-001",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "하나님이 셋째 날 땅에서 자라게 하신 것은?",
+      "choices": [
+        "땅의 짐승",
+        "해와 달",
+        "풀과 나무",
+        "새와 물고기"
+      ],
+      "answer": "풀과 나무",
+      "ref": "창세기 1:11-13",
+      "explain": "셋째 날 뭍이 드러나고 풀과 열매 맺는 나무가 났어요."
+    },
+    {
+      "id": "GEN2-002",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "하나님이 다섯째 날 만드신 것은?",
+      "choices": [
+        "해와 달",
+        "풀과 나무",
+        "물고기와 새",
+        "땅의 짐승"
+      ],
+      "answer": "물고기와 새",
+      "ref": "창세기 1:20-23",
+      "explain": "다섯째 날 바다의 생물과 하늘의 새를 만드셨어요."
+    },
+    {
+      "id": "GEN2-003",
+      "scope": "genesis",
+      "type": "ox",
+      "difficulty": 1,
+      "question": "하나님은 지으신 모든 것을 보시고 심히 좋았다고 하셨다.",
+      "answer": "O",
+      "ref": "창세기 1:31"
+    },
+    {
+      "id": "GEN2-004",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "하나님은 사람을 누구의 형상대로 만드셨나요?",
+      "choices": [
+        "짐승의 모양",
+        "별의 모양",
+        "천사의 모양",
+        "하나님의 형상"
+      ],
+      "answer": "하나님의 형상",
+      "ref": "창세기 1:27"
+    },
+    {
+      "id": "GEN2-005",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "하나님이 만드신 첫 사람은?",
+      "choices": [
+        "노아",
+        "아담",
+        "에녹",
+        "아브라함"
+      ],
+      "answer": "아담",
+      "ref": "창세기 2:7, 20"
+    },
+    {
+      "id": "GEN2-006",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "아담의 아내 이름은?",
+      "choices": [
+        "사라",
+        "리브가",
+        "하와",
+        "라헬"
+      ],
+      "answer": "하와",
+      "ref": "창세기 3:20"
+    },
+    {
+      "id": "GEN2-007",
+      "scope": "genesis",
+      "type": "ox",
+      "difficulty": 1,
+      "question": "아담은 여러 동물에게 이름을 지어 주었다.",
+      "answer": "O",
+      "ref": "창세기 2:19-20"
+    },
+    {
+      "id": "GEN2-008",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "하와에게 먹지 말라 하신 열매를 먹으라고 꾄 것은?",
+      "choices": [
+        "사자",
+        "뱀",
+        "까마귀",
+        "여우"
+      ],
+      "answer": "뱀",
+      "ref": "창세기 3:1-5"
+    },
+    {
+      "id": "GEN2-009",
+      "scope": "genesis",
+      "type": "ox",
+      "difficulty": 1,
+      "question": "열매를 먹은 아담과 하와는 하나님을 피해 나무 사이에 숨었다.",
+      "answer": "O",
+      "ref": "창세기 3:8"
+    },
+    {
+      "id": "GEN2-010",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "열매를 먹은 아담과 하와가 무화과나무 잎으로 만든 것은?",
+      "choices": [
+        "신발",
+        "모자",
+        "바구니",
+        "치마"
+      ],
+      "answer": "치마",
+      "ref": "창세기 3:7"
+    },
+    {
+      "id": "GEN2-011",
+      "scope": "genesis",
+      "type": "ox",
+      "difficulty": 1,
+      "question": "하나님은 아담을 깊이 잠들게 하시고 하와를 만드셨다.",
+      "answer": "O",
+      "ref": "창세기 2:21-22"
+    },
+    {
+      "id": "GEN2-012",
+      "scope": "genesis",
+      "type": "ox",
+      "difficulty": 1,
+      "question": "가인과 아벨은 아담과 하와의 아들이다.",
+      "answer": "O",
+      "ref": "창세기 4:1-2"
+    },
+    {
+      "id": "GEN2-013",
+      "scope": "genesis",
+      "type": "ox",
+      "difficulty": 1,
+      "question": "노아는 방주에 동물들을 암수 짝지어 들여보냈다.",
+      "answer": "O",
+      "ref": "창세기 7:8-9"
+    },
+    {
+      "id": "GEN2-014",
+      "scope": "genesis",
+      "type": "ox",
+      "difficulty": 1,
+      "question": "하나님은 노아와 그 가족을 홍수에서 구원하셨다.",
+      "answer": "O",
+      "ref": "창세기 7:1, 23"
+    },
+    {
+      "id": "GEN2-015",
+      "scope": "genesis",
+      "type": "ox",
+      "difficulty": 1,
+      "question": "하나님은 다시는 물로 온 땅을 멸하지 않겠다고 약속하셨다.",
+      "answer": "O",
+      "ref": "창세기 9:11"
+    },
+    {
+      "id": "GEN2-016",
+      "scope": "genesis",
+      "type": "ox",
+      "difficulty": 1,
+      "question": "바벨탑을 쌓던 사람들은 말이 달라진 뒤 온 땅으로 흩어졌다.",
+      "answer": "O",
+      "ref": "창세기 11:8-9"
+    },
+    {
+      "id": "GEN2-017",
+      "scope": "genesis",
+      "type": "ox",
+      "difficulty": 1,
+      "question": "아브람은 하나님 말씀을 따라 고향을 떠났다.",
+      "answer": "O",
+      "ref": "창세기 12:1-4"
+    },
+    {
+      "id": "GEN2-018",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "아브라함의 아내 이름은?",
+      "choices": [
+        "레아",
+        "라헬",
+        "리브가",
+        "사라"
+      ],
+      "answer": "사라",
+      "ref": "창세기 17:15"
+    },
+    {
+      "id": "GEN2-019",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "이삭의 아버지는?",
+      "choices": [
+        "야곱",
+        "아브라함",
+        "롯",
+        "노아"
+      ],
+      "answer": "아브라함",
+      "ref": "창세기 21:3"
+    },
+    {
+      "id": "GEN2-020",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "하나님 말씀대로 아브라함이 모리아 산에 데려간 아들은?",
+      "choices": [
+        "이스마엘",
+        "이삭",
+        "요셉",
+        "야곱"
+      ],
+      "answer": "이삭",
+      "ref": "창세기 22:2"
+    },
+    {
+      "id": "GEN2-021",
+      "scope": "genesis",
+      "type": "ox",
+      "difficulty": 1,
+      "question": "롯의 아내는 뒤를 돌아보지 않아서 살았다.",
+      "answer": "X",
+      "ref": "창세기 19:26",
+      "explain": "뒤를 돌아보아 소금 기둥이 되었어요."
+    },
+    {
+      "id": "GEN2-022",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "요셉의 아버지는?",
+      "choices": [
+        "라반",
+        "야곱",
+        "아브라함",
+        "이삭"
+      ],
+      "answer": "야곱",
+      "ref": "창세기 37:3"
+    },
+    {
+      "id": "GEN2-023",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "아버지 야곱이 요셉에게 지어 준 옷은?",
+      "choices": [
+        "채색옷",
+        "가죽옷",
+        "낙타털 옷",
+        "갑옷"
+      ],
+      "answer": "채색옷",
+      "ref": "창세기 37:3"
+    },
+    {
+      "id": "GEN2-024",
+      "scope": "genesis",
+      "type": "ox",
+      "difficulty": 1,
+      "question": "요셉은 형들의 곡식 단이 자기 단에 절하는 꿈을 꾸었다.",
+      "answer": "O",
+      "ref": "창세기 37:5-7"
+    },
+    {
+      "id": "GEN2-025",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "형들이 요셉을 처음에 던져 넣은 곳은?",
+      "choices": [
+        "강물",
+        "감옥",
+        "구덩이",
+        "사자 굴"
+      ],
+      "answer": "구덩이",
+      "ref": "창세기 37:24"
+    },
+    {
+      "id": "GEN2-026",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "애굽에서 요셉이 오른 자리는?",
+      "choices": [
+        "군대 장관",
+        "왕",
+        "총리",
+        "제사장"
+      ],
+      "answer": "총리",
+      "ref": "창세기 41:40-43",
+      "explain": "바로는 요셉에게 애굽 온 땅을 다스리게 했어요."
+    },
+    {
+      "id": "GEN2-027",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "흉년 때 요셉이 곡식을 팔던 나라는?",
+      "choices": [
+        "애굽",
+        "바벨론",
+        "블레셋",
+        "가나안"
+      ],
+      "answer": "애굽",
+      "ref": "창세기 41:56"
+    },
+    {
+      "id": "GEN2-028",
+      "scope": "genesis",
+      "type": "ox",
+      "difficulty": 1,
+      "question": "야곱은 죽은 줄 알았던 아들 요셉을 애굽에서 다시 만났다.",
+      "answer": "O",
+      "ref": "창세기 46:29-30"
+    },
+    {
+      "id": "GEN2-029",
+      "scope": "genesis",
+      "type": "ox",
+      "difficulty": 1,
+      "question": "요셉은 형들을 다시 만났을 때 처음부터 자기가 요셉이라고 밝혔다.",
+      "answer": "X",
+      "ref": "창세기 42:7-8",
+      "explain": "처음에는 모르는 척하다가 나중에 밝혔어요."
+    },
+    {
+      "id": "GEN2-030",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "아담과 하와가 에덴동산에서 쫓겨난 까닭은?",
+      "choices": [
+        "말씀을 어겨서",
+        "뱀을 죽여서",
+        "일하기 싫어서",
+        "동산이 좁아서"
+      ],
+      "answer": "말씀을 어겨서",
+      "ref": "창세기 3:17, 23"
+    },
+    {
+      "id": "GEN2-031",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "하나님이 둘째 날 만드신 것은?",
+      "choices": [
+        "해와 달",
+        "하늘(궁창)",
+        "사람",
+        "물고기"
+      ],
+      "answer": "하늘(궁창)",
+      "ref": "창세기 1:6-8"
+    },
+    {
+      "id": "GEN2-032",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "하나님이 흙으로 지은 사람의 어디에 생기를 불어넣으셨나요?",
+      "choices": [
+        "코",
+        "귀",
+        "입",
+        "눈"
+      ],
+      "answer": "코",
+      "ref": "창세기 2:7"
+    },
+    {
+      "id": "GEN2-033",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "하나님이 에덴동산에서 아담에게 맡기신 일은?",
+      "choices": [
+        "동산 돌보기",
+        "사냥하기",
+        "탑 쌓기",
+        "집 짓기"
+      ],
+      "answer": "동산 돌보기",
+      "ref": "창세기 2:15"
+    },
+    {
+      "id": "GEN2-034",
+      "scope": "genesis",
+      "type": "ox",
+      "difficulty": 2,
+      "question": "하나님은 사람이 혼자 사는 것이 좋지 않다고 하셨다.",
+      "answer": "O",
+      "ref": "창세기 2:18"
+    },
+    {
+      "id": "GEN2-035",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "죄를 지은 아담과 하와에게 하나님이 지어 입히신 옷은?",
+      "choices": [
+        "무화과 잎 옷",
+        "털옷",
+        "세마포 옷",
+        "가죽옷"
+      ],
+      "answer": "가죽옷",
+      "ref": "창세기 3:21"
+    },
+    {
+      "id": "GEN2-036",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "하나님이 뱀에게 평생 무엇을 먹으리라고 하셨나요?",
+      "choices": [
+        "고기",
+        "열매",
+        "흙",
+        "풀"
+      ],
+      "answer": "흙",
+      "ref": "창세기 3:14"
+    },
+    {
+      "id": "GEN2-037",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "아벨이 하나님께 드린 제물은?",
+      "choices": [
+        "곡식",
+        "포도주",
+        "양의 첫 새끼",
+        "비둘기"
+      ],
+      "answer": "양의 첫 새끼",
+      "ref": "창세기 4:4"
+    },
+    {
+      "id": "GEN2-038",
+      "scope": "genesis",
+      "type": "blank",
+      "difficulty": 2,
+      "question": "하나님이 가인에게 \"네 아우 ____이 어디 있느냐\"고 물으셨다.",
+      "choices": [
+        "에녹",
+        "노아",
+        "셋",
+        "아벨"
+      ],
+      "answer": "아벨",
+      "ref": "창세기 4:9"
+    },
+    {
+      "id": "GEN2-039",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "하나님이 홍수를 보내신 까닭은?",
+      "choices": [
+        "땅이 좁아서",
+        "사람의 죄악",
+        "비가 부족해서",
+        "바다가 말라서"
+      ],
+      "answer": "사람의 죄악",
+      "ref": "창세기 6:5-7"
+    },
+    {
+      "id": "GEN2-040",
+      "scope": "genesis",
+      "type": "ox",
+      "difficulty": 2,
+      "question": "노아는 그 시대에 의인이며 하나님과 동행한 사람이었다.",
+      "answer": "O",
+      "ref": "창세기 6:9"
+    },
+    {
+      "id": "GEN2-041",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "노아가 홍수 뒤 방주에서 나와 가장 먼저 한 일은?",
+      "choices": [
+        "탑을 쌓음",
+        "집을 지음",
+        "제단을 쌓음",
+        "포도를 심음"
+      ],
+      "answer": "제단을 쌓음",
+      "ref": "창세기 8:20"
+    },
+    {
+      "id": "GEN2-042",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "무지개 약속은 누구와 맺으신 언약인가요?",
+      "choices": [
+        "아브라함",
+        "다윗",
+        "노아와 모든 생물",
+        "모세"
+      ],
+      "answer": "노아와 모든 생물",
+      "ref": "창세기 9:12-16"
+    },
+    {
+      "id": "GEN2-043",
+      "scope": "genesis",
+      "type": "ox",
+      "difficulty": 2,
+      "question": "바벨탑을 쌓은 사람들은 하나님을 높이려고 탑을 쌓았다.",
+      "answer": "X",
+      "ref": "창세기 11:4",
+      "explain": "자기 이름을 내려고 쌓았어요."
+    },
+    {
+      "id": "GEN2-044",
+      "scope": "genesis",
+      "type": "ox",
+      "difficulty": 2,
+      "question": "아브람은 조카 롯에게 먼저 땅을 고르게 양보했다.",
+      "answer": "O",
+      "ref": "창세기 13:8-9"
+    },
+    {
+      "id": "GEN2-045",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "하나님이 불과 유황으로 멸하신 두 성은?",
+      "choices": [
+        "소돔과 고모라",
+        "니느웨와 다시스",
+        "바벨과 우르",
+        "여리고와 아이"
+      ],
+      "answer": "소돔과 고모라",
+      "ref": "창세기 19:24"
+    },
+    {
+      "id": "GEN2-046",
+      "scope": "genesis",
+      "type": "ox",
+      "difficulty": 2,
+      "question": "아브라함은 장막 앞에 찾아온 세 나그네를 정성껏 대접했다.",
+      "answer": "O",
+      "ref": "창세기 18:1-8"
+    },
+    {
+      "id": "GEN2-047",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "아들을 낳으리라는 말을 듣고 사라는 어떻게 했나요?",
+      "choices": [
+        "노래함",
+        "크게 울음",
+        "속으로 웃음",
+        "화를 냄"
+      ],
+      "answer": "속으로 웃음",
+      "ref": "창세기 18:12"
+    },
+    {
+      "id": "GEN2-048",
+      "scope": "genesis",
+      "type": "ox",
+      "difficulty": 2,
+      "question": "이삭은 아버지에게 \"번제할 어린 양은 어디 있나이까\" 하고 물었다.",
+      "answer": "O",
+      "ref": "창세기 22:7"
+    },
+    {
+      "id": "GEN2-049",
+      "scope": "genesis",
+      "type": "ox",
+      "difficulty": 2,
+      "question": "리브가는 아브라함의 종뿐 아니라 그의 낙타들에게도 물을 길어 주었다.",
+      "answer": "O",
+      "ref": "창세기 24:19-20"
+    },
+    {
+      "id": "GEN2-050",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "쌍둥이 형 에서는 무엇을 잘했나요?",
+      "choices": [
+        "노래",
+        "사냥",
+        "고기잡이",
+        "배 만들기"
+      ],
+      "answer": "사냥",
+      "ref": "창세기 25:27"
+    },
+    {
+      "id": "GEN2-051",
+      "scope": "genesis",
+      "type": "ox",
+      "difficulty": 2,
+      "question": "에서는 팥죽 한 그릇에 장자의 명분을 가볍게 여겼다.",
+      "answer": "O",
+      "ref": "창세기 25:34"
+    },
+    {
+      "id": "GEN2-052",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "이삭이 야곱을 에서로 알고 축복한 까닭은?",
+      "choices": [
+        "밤이라서",
+        "멀리 있어서",
+        "잠들어서",
+        "눈이 어두워서"
+      ],
+      "answer": "눈이 어두워서",
+      "ref": "창세기 27:1"
+    },
+    {
+      "id": "GEN2-053",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "야곱이 벧엘에서 베개로 삼았다가 기둥으로 세운 것은?",
+      "choices": [
+        "지팡이",
+        "제단",
+        "돌",
+        "나무"
+      ],
+      "answer": "돌",
+      "ref": "창세기 28:11, 18"
+    },
+    {
+      "id": "GEN2-054",
+      "scope": "genesis",
+      "type": "ox",
+      "difficulty": 2,
+      "question": "하나님은 벧엘에서 야곱에게 \"내가 너와 함께 있어 너를 지키리라\"고 하셨다.",
+      "answer": "O",
+      "ref": "창세기 28:15"
+    },
+    {
+      "id": "GEN2-055",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "야곱이 사랑해서 결혼하고 싶어 한 라반의 딸은?",
+      "choices": [
+        "라헬",
+        "밀가",
+        "레아",
+        "디나"
+      ],
+      "answer": "라헬",
+      "ref": "창세기 29:18"
+    },
+    {
+      "id": "GEN2-056",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "형들이 요셉의 옷에 묻혀 아버지에게 보인 것은?",
+      "choices": [
+        "양의 털",
+        "염소의 피",
+        "포도즙",
+        "진흙"
+      ],
+      "answer": "염소의 피",
+      "ref": "창세기 37:31"
+    },
+    {
+      "id": "GEN2-057",
+      "scope": "genesis",
+      "type": "ox",
+      "difficulty": 2,
+      "question": "요셉이 보디발의 집에 있을 때 여호와께서 함께하셔서 형통했다.",
+      "answer": "O",
+      "ref": "창세기 39:2"
+    },
+    {
+      "id": "GEN2-058",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "요셉이 감옥에 갇힌 것은 누구의 거짓말 때문이었나요?",
+      "choices": [
+        "형 유다",
+        "관원장",
+        "바로",
+        "보디발의 아내"
+      ],
+      "answer": "보디발의 아내",
+      "ref": "창세기 39:17-20"
+    },
+    {
+      "id": "GEN2-059",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "바로의 꿈에서 살진 소 일곱을 먹어 버린 것은?",
+      "choices": [
+        "흉한 소 일곱",
+        "독수리",
+        "사자 일곱",
+        "늑대 떼"
+      ],
+      "answer": "흉한 소 일곱",
+      "ref": "창세기 41:2-4"
+    },
+    {
+      "id": "GEN2-060",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "요셉은 풍년 동안 무엇을 하자고 했나요?",
+      "choices": [
+        "성을 쌓음",
+        "곡식을 모아 둠",
+        "잔치를 엶",
+        "군대를 모음"
+      ],
+      "answer": "곡식을 모아 둠",
+      "ref": "창세기 41:34-36"
+    },
+    {
+      "id": "GEN2-061",
+      "scope": "genesis",
+      "type": "ox",
+      "difficulty": 2,
+      "question": "흉년이 들자 요셉의 형들은 곡식을 사러 애굽에 왔다.",
+      "answer": "O",
+      "ref": "창세기 42:1-3"
+    },
+    {
+      "id": "GEN2-062",
+      "scope": "genesis",
+      "type": "ox",
+      "difficulty": 2,
+      "question": "요셉은 형들 앞에서 자기를 밝히며 소리 내어 울었다.",
+      "answer": "O",
+      "ref": "창세기 45:1-2"
+    },
+    {
+      "id": "GEN2-063",
+      "scope": "genesis",
+      "type": "blank",
+      "difficulty": 2,
+      "question": "요셉은 \"당신들은 나를 해하려 하였으나 하나님은 그것을 ____으로 바꾸셨다\"고 했다.",
+      "choices": [
+        "벌",
+        "시험",
+        "선",
+        "복수"
+      ],
+      "answer": "선",
+      "ref": "창세기 50:20",
+      "explain": "하나님은 나쁜 일도 좋은 일로 바꾸세요."
+    },
+    {
+      "id": "GEN2-064",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "애굽으로 내려가는 야곱에게 하나님이 하신 말씀은?",
+      "choices": [
+        "두려워하지 말라",
+        "멈추라",
+        "돌아가라",
+        "서두르라"
+      ],
+      "answer": "두려워하지 말라",
+      "ref": "창세기 46:3"
+    },
+    {
+      "id": "GEN2-065",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "노아가 방주의 창문을 열고 처음 내보낸 새는?",
+      "choices": [
+        "비둘기",
+        "독수리",
+        "까마귀",
+        "참새"
+      ],
+      "answer": "까마귀",
+      "ref": "창세기 8:6-7"
+    },
+    {
+      "id": "GEN2-066",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "바벨탑을 쌓을 때 돌 대신 쓴 것은?",
+      "choices": [
+        "나무",
+        "금",
+        "조개껍데기",
+        "벽돌"
+      ],
+      "answer": "벽돌",
+      "ref": "창세기 11:3"
+    },
+    {
+      "id": "GEN2-067",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "홍수 뒤 노아가 심은 것은?",
+      "choices": [
+        "종려나무",
+        "포도나무",
+        "감람나무",
+        "무화과나무"
+      ],
+      "answer": "포도나무",
+      "ref": "창세기 9:20"
+    },
+    {
+      "id": "GEN2-068",
+      "scope": "genesis",
+      "type": "ox",
+      "difficulty": 3,
+      "question": "아브람은 기근이 들자 애굽으로 내려갔다.",
+      "answer": "O",
+      "ref": "창세기 12:10"
+    },
+    {
+      "id": "GEN2-069",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "롯이 아브람과 헤어질 때 고른 땅은?",
+      "choices": [
+        "가나안 산지",
+        "애굽",
+        "요단 들판",
+        "하란"
+      ],
+      "answer": "요단 들판",
+      "ref": "창세기 13:10-11"
+    },
+    {
+      "id": "GEN2-070",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "아브람이 하나님 말씀을 믿자 하나님이 이것을 무엇으로 여기셨나요?",
+      "choices": [
+        "지혜",
+        "복",
+        "의",
+        "힘"
+      ],
+      "answer": "의",
+      "ref": "창세기 15:6"
+    },
+    {
+      "id": "GEN2-071",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "사래의 여종으로 이스마엘을 낳은 사람은?",
+      "choices": [
+        "실바",
+        "드보라",
+        "빌하",
+        "하갈"
+      ],
+      "answer": "하갈",
+      "ref": "창세기 16:15"
+    },
+    {
+      "id": "GEN2-072",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "'많은 무리의 아버지'라는 뜻의 이름은?",
+      "choices": [
+        "아브라함",
+        "이스라엘",
+        "야곱",
+        "이삭"
+      ],
+      "answer": "아브라함",
+      "ref": "창세기 17:5"
+    },
+    {
+      "id": "GEN2-073",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "\"여호와께 능하지 못한 일이 있겠느냐\"는 누구의 탄생 약속에서 나온 말씀?",
+      "choices": [
+        "요셉",
+        "이스마엘",
+        "이삭",
+        "야곱"
+      ],
+      "answer": "이삭",
+      "ref": "창세기 18:14"
+    },
+    {
+      "id": "GEN2-074",
+      "scope": "genesis",
+      "type": "ox",
+      "difficulty": 3,
+      "question": "롯과 두 딸은 천사들이 손을 잡아 이끌어서 소돔 밖으로 나왔다.",
+      "answer": "O",
+      "ref": "창세기 19:16"
+    },
+    {
+      "id": "GEN2-075",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "이삭이 태어날 때 아브라함은 몇 살이었나요?",
+      "choices": [
+        "75세",
+        "99세",
+        "100세",
+        "120세"
+      ],
+      "answer": "100세",
+      "ref": "창세기 21:5"
+    },
+    {
+      "id": "GEN2-076",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "광야에서 물이 떨어진 하갈에게 하나님이 보여 주신 것은?",
+      "choices": [
+        "만나",
+        "메추라기",
+        "샘물",
+        "열매 나무"
+      ],
+      "answer": "샘물",
+      "ref": "창세기 21:19"
+    },
+    {
+      "id": "GEN2-077",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "이삭을 바치러 산에 오를 때 이삭이 짊어진 것은?",
+      "choices": [
+        "돌",
+        "불씨",
+        "번제 나무",
+        "칼"
+      ],
+      "answer": "번제 나무",
+      "ref": "창세기 22:6"
+    },
+    {
+      "id": "GEN2-078",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "'여호와 이레'의 뜻은?",
+      "choices": [
+        "여호와는 나의 깃발",
+        "여호와는 평강",
+        "여호와께서 준비하심",
+        "여호와는 목자"
+      ],
+      "answer": "여호와께서 준비하심",
+      "ref": "창세기 22:14"
+    },
+    {
+      "id": "GEN2-079",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "리브가의 오빠 이름은?",
+      "choices": [
+        "브두엘",
+        "나홀",
+        "라반",
+        "엘리에셀"
+      ],
+      "answer": "라반",
+      "ref": "창세기 24:29"
+    },
+    {
+      "id": "GEN2-080",
+      "scope": "genesis",
+      "type": "ox",
+      "difficulty": 3,
+      "question": "야곱은 장막에 머물기를 좋아하는 조용한 사람이었다.",
+      "answer": "O",
+      "ref": "창세기 25:27"
+    },
+    {
+      "id": "GEN2-081",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "이삭이 축복하기 전에 에서에게 만들어 오라고 한 것은?",
+      "choices": [
+        "별미",
+        "포도주",
+        "떡",
+        "팥죽"
+      ],
+      "answer": "별미",
+      "ref": "창세기 27:3-4"
+    },
+    {
+      "id": "GEN2-082",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "야곱이 사닥다리 꿈을 꾼 곳에 붙인 이름은?",
+      "choices": [
+        "세겜",
+        "브엘세바",
+        "헤브론",
+        "벧엘"
+      ],
+      "answer": "벧엘",
+      "ref": "창세기 28:19"
+    },
+    {
+      "id": "GEN2-083",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "라반이 라헬 대신 먼저 야곱의 아내로 준 딸은?",
+      "choices": [
+        "실바",
+        "빌하",
+        "레아",
+        "라헬"
+      ],
+      "answer": "레아",
+      "ref": "창세기 29:23-25"
+    },
+    {
+      "id": "GEN2-084",
+      "scope": "genesis",
+      "type": "ox",
+      "difficulty": 3,
+      "question": "야곱은 얍복 나루에서 밤새도록 어떤 사람과 씨름했다.",
+      "answer": "O",
+      "ref": "창세기 32:22-24"
+    },
+    {
+      "id": "GEN2-085",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "야곱은 에서를 만나기 전에 무엇을 먼저 보냈나요?",
+      "choices": [
+        "칼",
+        "편지",
+        "가축 예물",
+        "군대"
+      ],
+      "answer": "가축 예물",
+      "ref": "창세기 32:13-16"
+    },
+    {
+      "id": "GEN2-086",
+      "scope": "genesis",
+      "type": "ox",
+      "difficulty": 3,
+      "question": "에서는 20년 만에 만난 야곱을 달려와 안고 울었다.",
+      "answer": "O",
+      "ref": "창세기 33:4"
+    },
+    {
+      "id": "GEN2-087",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "요셉이 꿈에서 본, 자기에게 절한 별은 몇 개였나요?",
+      "choices": [
+        "열두 개",
+        "일곱 개",
+        "열한 개",
+        "세 개"
+      ],
+      "answer": "열한 개",
+      "ref": "창세기 37:9"
+    },
+    {
+      "id": "GEN2-088",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "형들에게서 요셉을 사서 애굽으로 데려간 사람들은?",
+      "choices": [
+        "블레셋 사람들",
+        "모압 사람들",
+        "이스마엘 사람들",
+        "애굽 군인들"
+      ],
+      "answer": "이스마엘 사람들",
+      "ref": "창세기 37:25-28"
+    },
+    {
+      "id": "GEN2-089",
+      "scope": "genesis",
+      "type": "ox",
+      "difficulty": 3,
+      "question": "야곱은 요셉이 사나운 짐승에게 잡아먹힌 줄 알고 슬퍼했다.",
+      "answer": "O",
+      "ref": "창세기 37:33-35"
+    },
+    {
+      "id": "GEN2-090",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "보디발은 요셉에게 무엇을 맡겼나요?",
+      "choices": [
+        "곡식 창고",
+        "감옥",
+        "집과 모든 소유",
+        "군대"
+      ],
+      "answer": "집과 모든 소유",
+      "ref": "창세기 39:4-6"
+    },
+    {
+      "id": "GEN2-091",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "감옥에서 요셉의 풀이대로 다시 자리를 찾은 사람은?",
+      "choices": [
+        "술 맡은 관원장",
+        "바로",
+        "보디발",
+        "떡 굽는 관원장"
+      ],
+      "answer": "술 맡은 관원장",
+      "ref": "창세기 40:21"
+    },
+    {
+      "id": "GEN2-092",
+      "scope": "genesis",
+      "type": "ox",
+      "difficulty": 3,
+      "question": "술 맡은 관원장은 풀려나자마자 요셉을 기억하고 바로에게 알렸다.",
+      "answer": "X",
+      "ref": "창세기 40:23",
+      "explain": "요셉을 잊어버렸다가 2년 뒤에야 기억했어요."
+    },
+    {
+      "id": "GEN2-093",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "바로의 두 번째 꿈에 나온 것은?",
+      "choices": [
+        "새 떼",
+        "곡식 이삭",
+        "포도송이",
+        "별"
+      ],
+      "answer": "곡식 이삭",
+      "ref": "창세기 41:5-7"
+    },
+    {
+      "id": "GEN2-094",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "바로의 꿈을 풀기 전 요셉은 누가 대답하신다고 했나요?",
+      "choices": [
+        "요셉 자신",
+        "애굽 박사",
+        "술 맡은 관원장",
+        "하나님"
+      ],
+      "answer": "하나님",
+      "ref": "창세기 41:16"
+    },
+    {
+      "id": "GEN2-095",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "요셉의 두 아들은?",
+      "choices": [
+        "베냐민과 단",
+        "르우벤과 유다",
+        "므낫세와 에브라임",
+        "셈과 야벳"
+      ],
+      "answer": "므낫세와 에브라임",
+      "ref": "창세기 41:51-52"
+    },
+    {
+      "id": "GEN2-096",
+      "scope": "genesis",
+      "type": "ox",
+      "difficulty": 3,
+      "question": "흉년은 애굽뿐 아니라 온 땅에 들었다.",
+      "answer": "O",
+      "ref": "창세기 41:57"
+    },
+    {
+      "id": "GEN2-097",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "야곱이 처음 곡식을 사러 보낼 때 집에 남긴 아들은?",
+      "choices": [
+        "시므온",
+        "유다",
+        "르우벤",
+        "베냐민"
+      ],
+      "answer": "베냐민",
+      "ref": "창세기 42:4"
+    },
+    {
+      "id": "GEN2-098",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "요셉이 베냐민의 자루에 몰래 넣게 한 것은?",
+      "choices": [
+        "은잔",
+        "금관",
+        "지팡이",
+        "반지"
+      ],
+      "answer": "은잔",
+      "ref": "창세기 44:2"
+    },
+    {
+      "id": "GEN2-099",
+      "scope": "genesis",
+      "type": "ox",
+      "difficulty": 3,
+      "question": "야곱이 죽은 뒤 요셉의 형들은 요셉이 복수할까 두려워했다.",
+      "answer": "O",
+      "ref": "창세기 50:15"
+    },
+    {
+      "id": "GEN2-100",
+      "scope": "genesis",
+      "type": "ox",
+      "difficulty": 3,
+      "question": "야곱은 자기를 가나안 땅 조상들의 묘에 장사해 달라고 부탁했다.",
+      "answer": "O",
+      "ref": "창세기 49:29-30"
+    },
+    {
+      "id": "GEN2-101",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "노아의 방주는 무슨 나무로 만들었나요?",
+      "choices": [
+        "종려나무",
+        "백향목",
+        "감람나무",
+        "고페르 나무"
+      ],
+      "answer": "고페르 나무",
+      "ref": "창세기 6:14"
+    },
+    {
+      "id": "GEN2-102",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "방주는 몇 층으로 만들었나요?",
+      "choices": [
+        "2층",
+        "5층",
+        "7층",
+        "3층"
+      ],
+      "answer": "3층",
+      "ref": "창세기 6:16"
+    },
+    {
+      "id": "GEN2-103",
+      "scope": "genesis",
+      "type": "ox",
+      "difficulty": 4,
+      "question": "정결한 짐승은 암수 일곱씩 방주에 들어갔다.",
+      "answer": "O",
+      "ref": "창세기 7:2"
+    },
+    {
+      "id": "GEN2-104",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "하나님이 가인을 아무도 죽이지 못하게 하려고 주신 것은?",
+      "choices": [
+        "표",
+        "반지",
+        "옷",
+        "지팡이"
+      ],
+      "answer": "표",
+      "ref": "창세기 4:15"
+    },
+    {
+      "id": "GEN2-105",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "에덴동산 동쪽에서 생명나무로 가는 길을 지킨 것은?",
+      "choices": [
+        "그룹들과 불 칼",
+        "높은 담",
+        "사자들",
+        "큰 강"
+      ],
+      "answer": "그룹들과 불 칼",
+      "ref": "창세기 3:24"
+    },
+    {
+      "id": "GEN2-106",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "바벨탑을 쌓은 땅은?",
+      "choices": [
+        "가나안",
+        "애굽",
+        "하란",
+        "시날 평지"
+      ],
+      "answer": "시날 평지",
+      "ref": "창세기 11:2"
+    },
+    {
+      "id": "GEN2-107",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "'바벨'이라는 이름은 하나님이 말을 어떻게 하셨다는 뜻과 관련 있나요?",
+      "choices": [
+        "없애심",
+        "혼잡하게 하심",
+        "하나로 하심",
+        "높이심"
+      ],
+      "answer": "혼잡하게 하심",
+      "ref": "창세기 11:9"
+    },
+    {
+      "id": "GEN2-108",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "아브람이 갈대아 우르를 떠나 아버지와 머물렀던 곳은?",
+      "choices": [
+        "헤브론",
+        "소돔",
+        "하란",
+        "벧엘"
+      ],
+      "answer": "하란",
+      "ref": "창세기 11:31"
+    },
+    {
+      "id": "GEN2-109",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "아브라함은 소돔에 의인이 몇 명만 있어도 멸하지 말아 달라고까지 구했나요?",
+      "choices": [
+        "한 명",
+        "오십 명",
+        "스무 명",
+        "열 명"
+      ],
+      "answer": "열 명",
+      "ref": "창세기 18:32"
+    },
+    {
+      "id": "GEN2-110",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "아브라함과 아비멜렉이 우물을 두고 맹세한 곳은?",
+      "choices": [
+        "헤브론",
+        "브엘세바",
+        "벧엘",
+        "하란"
+      ],
+      "answer": "브엘세바",
+      "ref": "창세기 21:31"
+    },
+    {
+      "id": "GEN2-111",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "아브라함이 사라를 장사하려고 산 굴은?",
+      "choices": [
+        "막벨라 굴",
+        "아둘람 굴",
+        "벧엘 굴",
+        "엔게디 굴"
+      ],
+      "answer": "막벨라 굴",
+      "ref": "창세기 23:19"
+    },
+    {
+      "id": "GEN2-112",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "아브라함의 종이 이삭의 아내를 찾으러 간 곳은?",
+      "choices": [
+        "모압",
+        "메소보다미아",
+        "애굽",
+        "블레셋"
+      ],
+      "answer": "메소보다미아",
+      "ref": "창세기 24:10"
+    },
+    {
+      "id": "GEN2-113",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "에서의 다른 이름은?",
+      "choices": [
+        "에돔",
+        "세일",
+        "벧엘",
+        "이스라엘"
+      ],
+      "answer": "에돔",
+      "ref": "창세기 25:30"
+    },
+    {
+      "id": "GEN2-114",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "야곱이 하나님이 지켜 주시면 모든 것의 얼마를 드리겠다고 서원했나요?",
+      "choices": [
+        "전부",
+        "십분의 일",
+        "절반",
+        "삼분의 일"
+      ],
+      "answer": "십분의 일",
+      "ref": "창세기 28:22"
+    },
+    {
+      "id": "GEN2-115",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "레아와 라헬을 아내로 얻으려고 야곱이 라반을 섬긴 기간은 모두?",
+      "choices": [
+        "10년",
+        "14년",
+        "7년",
+        "20년"
+      ],
+      "answer": "14년",
+      "ref": "창세기 29:20-30",
+      "explain": "7년씩 두 번 섬겼어요."
+    },
+    {
+      "id": "GEN2-116",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "레아가 낳은 야곱의 첫아들은?",
+      "choices": [
+        "레위",
+        "요셉",
+        "유다",
+        "르우벤"
+      ],
+      "answer": "르우벤",
+      "ref": "창세기 29:32"
+    },
+    {
+      "id": "GEN2-117",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "야곱의 딸 이름은?",
+      "choices": [
+        "미갈",
+        "레아",
+        "미리암",
+        "디나"
+      ],
+      "answer": "디나",
+      "ref": "창세기 30:21"
+    },
+    {
+      "id": "GEN2-118",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "얍복 나루에서 씨름하다 야곱이 다친 곳은?",
+      "choices": [
+        "팔",
+        "발목",
+        "허벅지 관절",
+        "머리"
+      ],
+      "answer": "허벅지 관절",
+      "ref": "창세기 32:25"
+    },
+    {
+      "id": "GEN2-119",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "요셉을 죽이지 말고 구덩이에 던지자고 한 형은?",
+      "choices": [
+        "시므온",
+        "레위",
+        "유다",
+        "르우벤"
+      ],
+      "answer": "르우벤",
+      "ref": "창세기 37:21-22"
+    },
+    {
+      "id": "GEN2-120",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "요셉을 죽이지 말고 팔자고 한 형은?",
+      "choices": [
+        "잇사갈",
+        "르우벤",
+        "단",
+        "유다"
+      ],
+      "answer": "유다",
+      "ref": "창세기 37:26-27"
+    },
+    {
+      "id": "GEN2-121",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "감옥에서도 요셉에게 모든 일을 맡긴 사람은?",
+      "choices": [
+        "바로",
+        "간수장",
+        "관원장",
+        "보디발"
+      ],
+      "answer": "간수장",
+      "ref": "창세기 39:22-23"
+    },
+    {
+      "id": "GEN2-122",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "떡 굽는 관원장의 꿈에서 머리 위 광주리의 음식을 먹은 것은?",
+      "choices": [
+        "새들",
+        "개",
+        "사자",
+        "쥐"
+      ],
+      "answer": "새들",
+      "ref": "창세기 40:17"
+    },
+    {
+      "id": "GEN2-123",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "요셉이 볼모로 잡아 두고 형들을 돌려보낸 형은?",
+      "choices": [
+        "레위",
+        "시므온",
+        "유다",
+        "르우벤"
+      ],
+      "answer": "시므온",
+      "ref": "창세기 42:24"
+    },
+    {
+      "id": "GEN2-124",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "베냐민 대신 자기가 종이 되겠다고 나선 형은?",
+      "choices": [
+        "유다",
+        "르우벤",
+        "시므온",
+        "잇사갈"
+      ],
+      "answer": "유다",
+      "ref": "창세기 44:33"
+    },
+    {
+      "id": "GEN2-125",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "야곱이 축복할 때 오른손을 얹은 요셉의 아들은?",
+      "choices": [
+        "므낫세",
+        "에브라임",
+        "르우벤",
+        "베냐민"
+      ],
+      "answer": "에브라임",
+      "ref": "창세기 48:14",
+      "explain": "동생 에브라임에게 오른손을 얹었어요."
+    },
+    {
+      "id": "GEN2-126",
+      "scope": "genesis",
+      "type": "ox",
+      "difficulty": 4,
+      "question": "야곱은 애굽에서 바로를 축복했다.",
+      "answer": "O",
+      "ref": "창세기 47:7, 10"
+    },
+    {
+      "id": "GEN2-127",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "요셉은 형제들에게 무엇을 가나안으로 메고 가라고 맹세시켰나요?",
+      "choices": [
+        "금잔",
+        "자기 유골",
+        "채색옷",
+        "지팡이"
+      ],
+      "answer": "자기 유골",
+      "ref": "창세기 50:25"
+    },
+    {
+      "id": "GEN2-128",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "사라가 죽은 곳은 가나안 땅의 어디였나요?",
+      "choices": [
+        "벧엘",
+        "하란",
+        "헤브론",
+        "소돔"
+      ],
+      "answer": "헤브론",
+      "ref": "창세기 23:2"
+    },
+    {
+      "id": "GEN2-129",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "이삭이 판 우물을 두고 그랄 목자들과 다툰 뒤, 다툼이 없던 우물 이름은?",
+      "choices": [
+        "브엘",
+        "싯나",
+        "에섹",
+        "르호봇"
+      ],
+      "answer": "르호봇",
+      "ref": "창세기 26:20-22"
+    },
+    {
+      "id": "GEN2-130",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "하나님이 벧엘로 올라가라 하시자 야곱 집안이 버린 것은?",
+      "choices": [
+        "칼",
+        "옷",
+        "이방 신상",
+        "금송아지"
+      ],
+      "answer": "이방 신상",
+      "ref": "창세기 35:2-4"
+    },
+    {
+      "id": "GEN2-131",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "창세기에서 성을 처음 쌓았다고 나오는 사람은?",
+      "choices": [
+        "아벨",
+        "가인",
+        "셋",
+        "노아"
+      ],
+      "answer": "가인",
+      "ref": "창세기 4:17"
+    },
+    {
+      "id": "GEN2-132",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "노아의 아버지는?",
+      "choices": [
+        "에녹",
+        "라멕",
+        "므두셀라",
+        "셋"
+      ],
+      "answer": "라멕",
+      "ref": "창세기 5:28-29"
+    },
+    {
+      "id": "GEN2-133",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "홍수가 땅에 났을 때 노아의 나이는?",
+      "choices": [
+        "950세",
+        "120세",
+        "600세",
+        "500세"
+      ],
+      "answer": "600세",
+      "ref": "창세기 7:6"
+    },
+    {
+      "id": "GEN2-134",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "노아는 모두 몇 살까지 살았나요?",
+      "choices": [
+        "950세",
+        "175세",
+        "600세",
+        "969세"
+      ],
+      "answer": "950세",
+      "ref": "창세기 9:29"
+    },
+    {
+      "id": "GEN2-135",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "에녹이 세상에 있은 날은 모두 몇 년이었나요?",
+      "choices": [
+        "365년",
+        "120년",
+        "969년",
+        "777년"
+      ],
+      "answer": "365년",
+      "ref": "창세기 5:23"
+    },
+    {
+      "id": "GEN2-136",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "방주의 길이는 몇 규빗이었나요?",
+      "choices": [
+        "100규빗",
+        "300규빗",
+        "1000규빗",
+        "50규빗"
+      ],
+      "answer": "300규빗",
+      "ref": "창세기 6:15"
+    },
+    {
+      "id": "GEN2-137",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "홍수 때 물이 땅에 넘친 날은 모두 며칠이었나요?",
+      "choices": [
+        "365일",
+        "150일",
+        "40일",
+        "7일"
+      ],
+      "answer": "150일",
+      "ref": "창세기 7:24"
+    },
+    {
+      "id": "GEN2-138",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "\"그들의 날은 ____년이 되리라\" 하나님이 정하신 햇수는?",
+      "choices": [
+        "70",
+        "365",
+        "40",
+        "120"
+      ],
+      "answer": "120",
+      "ref": "창세기 6:3"
+    },
+    {
+      "id": "GEN2-139",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "가인이 아벨을 해친 뒤 떠나가 살게 된 땅은?",
+      "choices": [
+        "고센 땅",
+        "모리아 땅",
+        "놋 땅",
+        "시날 땅"
+      ],
+      "answer": "놋 땅",
+      "ref": "창세기 4:16"
+    },
+    {
+      "id": "GEN2-140",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "에덴에서 흘러나온 네 강의 이름이 아닌 것은?",
+      "choices": [
+        "유브라데",
+        "비손",
+        "힛데겔",
+        "요단"
+      ],
+      "answer": "요단",
+      "ref": "창세기 2:10-14"
+    },
+    {
+      "id": "GEN2-141",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "아브람의 아버지 이름은?",
+      "choices": [
+        "롯",
+        "하란",
+        "나홀",
+        "데라"
+      ],
+      "answer": "데라",
+      "ref": "창세기 11:27"
+    },
+    {
+      "id": "GEN2-142",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "아브라함의 조카 롯의 아버지는?",
+      "choices": [
+        "하란",
+        "데라",
+        "나홀",
+        "이삭"
+      ],
+      "answer": "하란",
+      "ref": "창세기 11:27"
+    },
+    {
+      "id": "GEN2-143",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "하나님 말씀대로 하란을 떠날 때 아브람의 나이는?",
+      "choices": [
+        "99세",
+        "100세",
+        "60세",
+        "75세"
+      ],
+      "answer": "75세",
+      "ref": "창세기 12:4"
+    },
+    {
+      "id": "GEN2-144",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "아브람이 가나안에 들어가 처음 제단을 쌓은 곳은?",
+      "choices": [
+        "세겜",
+        "헤브론",
+        "소돔",
+        "브엘세바"
+      ],
+      "answer": "세겜",
+      "ref": "창세기 12:6-7"
+    },
+    {
+      "id": "GEN2-145",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "아브람이 장막을 옮겨 머문 헤브론의 상수리 수풀 이름은?",
+      "choices": [
+        "마므레",
+        "브엘세바",
+        "벧엘",
+        "모리아"
+      ],
+      "answer": "마므레",
+      "ref": "창세기 13:18"
+    },
+    {
+      "id": "GEN2-146",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "아브람이 롯을 구하러 갈 때 데려간 훈련된 사람은 몇 명?",
+      "choices": [
+        "300명",
+        "120명",
+        "318명",
+        "70명"
+      ],
+      "answer": "318명",
+      "ref": "창세기 14:14"
+    },
+    {
+      "id": "GEN2-147",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "하나님은 아브람의 자손이 이방에서 몇 년 동안 괴롭힘을 받으리라 하셨나요?",
+      "choices": [
+        "400년",
+        "70년",
+        "40년",
+        "430년"
+      ],
+      "answer": "400년",
+      "ref": "창세기 15:13"
+    },
+    {
+      "id": "GEN2-148",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "이스마엘이 태어날 때 아브람의 나이는?",
+      "choices": [
+        "99세",
+        "86세",
+        "75세",
+        "100세"
+      ],
+      "answer": "86세",
+      "ref": "창세기 16:16"
+    },
+    {
+      "id": "GEN2-149",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "하갈이 광야에서 만난 하나님을 부른 말은?",
+      "choices": [
+        "감찰하시는 하나님",
+        "치료하시는 하나님",
+        "싸우시는 하나님",
+        "준비하시는 하나님"
+      ],
+      "answer": "감찰하시는 하나님",
+      "ref": "창세기 16:13"
+    },
+    {
+      "id": "GEN2-150",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "하나님이 아브람에게 아브라함이라는 이름을 주실 때 그의 나이는?",
+      "choices": [
+        "75세",
+        "100세",
+        "86세",
+        "99세"
+      ],
+      "answer": "99세",
+      "ref": "창세기 17:1, 5"
+    },
+    {
+      "id": "GEN2-151",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "소돔이 멸망할 때 롯이 피한 작은 성은?",
+      "choices": [
+        "소알",
+        "세겜",
+        "브엘세바",
+        "헤브론"
+      ],
+      "answer": "소알",
+      "ref": "창세기 19:22-23"
+    },
+    {
+      "id": "GEN2-152",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "사라는 몇 세에 세상을 떠났나요?",
+      "choices": [
+        "90세",
+        "127세",
+        "175세",
+        "100세"
+      ],
+      "answer": "127세",
+      "ref": "창세기 23:1"
+    },
+    {
+      "id": "GEN2-153",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "아브라함은 몇 세까지 살았나요?",
+      "choices": [
+        "180세",
+        "175세",
+        "120세",
+        "147세"
+      ],
+      "answer": "175세",
+      "ref": "창세기 25:7"
+    },
+    {
+      "id": "GEN2-154",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "이삭이 리브가를 아내로 맞을 때 나이는?",
+      "choices": [
+        "100세",
+        "40세",
+        "60세",
+        "30세"
+      ],
+      "answer": "40세",
+      "ref": "창세기 25:20"
+    },
+    {
+      "id": "GEN2-155",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "에서와 야곱이 태어날 때 이삭의 나이는?",
+      "choices": [
+        "40세",
+        "100세",
+        "60세",
+        "75세"
+      ],
+      "answer": "60세",
+      "ref": "창세기 25:26"
+    },
+    {
+      "id": "GEN2-156",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "이삭은 몇 세까지 살았나요?",
+      "choices": [
+        "180세",
+        "147세",
+        "175세",
+        "110세"
+      ],
+      "answer": "180세",
+      "ref": "창세기 35:28"
+    },
+    {
+      "id": "GEN2-157",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "야곱이 라반의 집에서 지낸 기간은 모두 몇 년?",
+      "choices": [
+        "7년",
+        "20년",
+        "14년",
+        "40년"
+      ],
+      "answer": "20년",
+      "ref": "창세기 31:38, 41"
+    },
+    {
+      "id": "GEN2-158",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "야곱이 하나님의 얼굴을 보았다며 이름 붙인 곳은?",
+      "choices": [
+        "숙곳",
+        "브니엘",
+        "마하나임",
+        "벧엘"
+      ],
+      "answer": "브니엘",
+      "ref": "창세기 32:30"
+    },
+    {
+      "id": "GEN2-159",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "라헬이 베냐민을 낳다가 세상을 떠난 길은 어느 마을로 가는 길이었나요?",
+      "choices": [
+        "세겜",
+        "벧엘",
+        "헤브론",
+        "베들레헴"
+      ],
+      "answer": "베들레헴",
+      "ref": "창세기 35:16-19"
+    },
+    {
+      "id": "GEN2-160",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "라헬이 죽어 가며 베냐민에게 지어 준 이름은?",
+      "choices": [
+        "잇사갈",
+        "스불론",
+        "르우벤",
+        "베노니"
+      ],
+      "answer": "베노니",
+      "ref": "창세기 35:18"
+    },
+    {
+      "id": "GEN2-161",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "요셉이 형들에게 팔려 가기 전, 형들을 찾아가 만난 곳은?",
+      "choices": [
+        "도단",
+        "헤브론",
+        "세겜",
+        "벧엘"
+      ],
+      "answer": "도단",
+      "ref": "창세기 37:17"
+    },
+    {
+      "id": "GEN2-162",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "요셉이 형들에게 팔려 갈 때 나이는?",
+      "choices": [
+        "30세",
+        "17세",
+        "20세",
+        "12세"
+      ],
+      "answer": "17세",
+      "ref": "창세기 37:2"
+    },
+    {
+      "id": "GEN2-163",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "술 맡은 관원장이 요셉을 잊고 지낸 기간은?",
+      "choices": [
+        "40일",
+        "1년",
+        "7년",
+        "만 2년"
+      ],
+      "answer": "만 2년",
+      "ref": "창세기 41:1"
+    },
+    {
+      "id": "GEN2-164",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "바로가 요셉에게 지어 준 애굽 이름은?",
+      "choices": [
+        "사브낫바네아",
+        "아스낫",
+        "벨드사살",
+        "보디베라"
+      ],
+      "answer": "사브낫바네아",
+      "ref": "창세기 41:45"
+    },
+    {
+      "id": "GEN2-165",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "바로가 요셉에게 아내로 준 사람의 이름은?",
+      "choices": [
+        "십보라",
+        "아스낫",
+        "리브가",
+        "미갈"
+      ],
+      "answer": "아스낫",
+      "ref": "창세기 41:45"
+    },
+    {
+      "id": "GEN2-166",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "요셉이 형들과 식사할 때 베냐민의 몫은 다른 형제의 몇 배였나요?",
+      "choices": [
+        "열 배",
+        "두 배",
+        "다섯 배",
+        "세 배"
+      ],
+      "answer": "다섯 배",
+      "ref": "창세기 43:34"
+    },
+    {
+      "id": "GEN2-167",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "애굽으로 내려간 야곱 집안 사람은 모두 몇 명이었나요?",
+      "choices": [
+        "삼백 명",
+        "백 명",
+        "열두 명",
+        "칠십 명"
+      ],
+      "answer": "칠십 명",
+      "ref": "창세기 46:27"
+    },
+    {
+      "id": "GEN2-168",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "바로 앞에 선 야곱이 말한 자기 나이는?",
+      "choices": [
+        "147세",
+        "120세",
+        "100세",
+        "130세"
+      ],
+      "answer": "130세",
+      "ref": "창세기 47:9"
+    },
+    {
+      "id": "GEN2-169",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "야곱은 몇 세까지 살았나요?",
+      "choices": [
+        "147세",
+        "110세",
+        "130세",
+        "175세"
+      ],
+      "answer": "147세",
+      "ref": "창세기 47:28"
+    },
+    {
+      "id": "GEN2-170",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "\"홀이 떠나지 아니하리라\"는 축복을 받은 야곱의 아들은?",
+      "choices": [
+        "요셉",
+        "르우벤",
+        "레위",
+        "유다"
+      ],
+      "answer": "유다",
+      "ref": "창세기 49:10"
+    },
+    {
+      "id": "GEN2-171",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "야곱이 죽은 뒤 애굽 사람들이 그를 위해 곡한 날은 며칠?",
+      "choices": [
+        "7일",
+        "40일",
+        "30일",
+        "70일"
+      ],
+      "answer": "70일",
+      "ref": "창세기 50:3"
+    },
+    {
+      "id": "GEN2-172",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "요셉은 몇 세에 세상을 떠났나요?",
+      "choices": [
+        "110세",
+        "100세",
+        "147세",
+        "120세"
+      ],
+      "answer": "110세",
+      "ref": "창세기 50:26"
+    }
+  ]
+}

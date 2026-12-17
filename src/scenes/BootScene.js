@@ -1,7 +1,7 @@
 // 시작 준비: 데이터(JSON) 읽기 + 픽셀아트 그림 만들기
 import { MAPS } from '../config.js';
 import { registerSheet } from '../art/util.js';
-import { buildTileset } from '../art/tiles.js';
+import { buildTileset, T } from '../art/tiles.js';
 import { buildDecor, buildBuildings } from '../art/structures.js';
 import { buildCharacterSheet, LOOKS } from '../art/characters.js';
 import { buildPetSheet, PET_IDS } from '../art/pets.js';
@@ -25,7 +25,14 @@ export class BootScene extends Phaser.Scene {
                          starters: this.cache.json.get('monsters').starters,
                          regions: this.cache.json.get('regions') };
 
-    registerSheet(this, 'tiles', buildTileset());
+    const tiles = buildTileset();
+    registerSheet(this, 'tiles', tiles);
+    // 수풀 덮개: 수풀 타일의 아래 6줄을 잘라 캐릭터 앞에 한 번 더 그림 (FieldScene의 FRONT_H와 같게)
+    for (const [k, t] of [['front_tall', T.TALL], ['front_reed', T.REED]]) {
+      const cv = document.createElement('canvas'); cv.width = 16; cv.height = 6;
+      cv.getContext('2d').drawImage(tiles, t * 16, 10, 16, 6, 0, 0, 16, 6);
+      registerSheet(this, k, cv);
+    }
     for (const [k, cv] of Object.entries(buildDecor())) registerSheet(this, 'deco_' + k, cv);
     for (const [k, cv] of Object.entries(buildBuildings())) registerSheet(this, 'bld_' + k, cv);
     for (const id of Object.keys(LOOKS)) registerSheet(this, 'chr_' + id, buildCharacterSheet(id), 16, 16);

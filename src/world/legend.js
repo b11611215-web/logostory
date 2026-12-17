@@ -30,6 +30,12 @@ export const LEGEND = {
   'Y': { tile: T.SAND, solid: true, deco: 'parasol' },
   'Q': { tile: T.GRASS, solid: true, deco: 'pine' },
   'U': { tile: T.GRASS, solid: true, deco: 'bus' },
+  // 2편: 높낮이 (절벽 모양은 옆 칸을 보고 자동으로 정해짐)
+  '^': { tile: T.CLIFF, solid: true, cliff: true },
+  '(': { tile: T.SIDE_L, solid: true },
+  ')': { tile: T.SIDE_R, solid: true },
+  '/': { tile: T.STAIRS },
+  '_': { tile: T.LEDGE, solid: true },   // 턱 (아래로만 뛰어내림)
   // 실내
   'o': { tile: T.FLOOR },
   'W': { tile: T.WALL, solid: true },
@@ -50,4 +56,21 @@ export const LEGEND = {
   'e': { tile: T.STAGE },
   'd': { tile: T.DRUM, solid: true },
   ' ': { tile: T.VOID, solid: true },
+  // 방주 전시관
+  'i': { tile: T.PLANK },
+  'H': { tile: T.HULL, solid: true },
+  'O': { tile: T.PORT, solid: true },
+  'V': { tile: T.RAINBOW, solid: true },
+  'x': { tile: T.CRATE, solid: true },
+  'j': { tile: T.PEN, solid: true },
+  'z': { tile: T.HAY, solid: true },
+  'G': { tile: T.HAY, solid: true, deco: 'animals' },
+  'M': { tile: T.PLANK, solid: true, deco: 'dove' },
+  'u': { tile: T.UP },
+  'D': { tile: T.DOWN },
+  // 4단계 리더 건물
+  'I': { tile: T.GLASS, solid: true },
+  'E': { tile: T.ELEV },
+  'N': { tile: T.SAND, solid: true, deco: 'tent' },
+  'Z': { tile: T.SAND, solid: true, deco: 'rock' },
 };

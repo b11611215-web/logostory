@@ -3,7 +3,7 @@ import { WIDTH, HEIGHT } from '../config.js';
 import { Controls } from '../systems/controls.js';
 import { DialogBox } from '../systems/dialog.js';
 import { addText } from '../systems/ui.js';
-import { state, leadPet } from '../systems/state.js';
+import { state, leadPet, playerTex } from '../systems/state.js';
 import { BADGES } from '../systems/story.js';
 import { saveGame } from '../systems/save.js';
 import { playMusic, playJingle, sfx } from '../systems/audio.js';
@@ -22,7 +22,7 @@ export class EndingScene extends Phaser.Scene {
 
     // 다리 위 사람들: 나, 로고스, 예준, 전도사님
     const y = CY + RY + 26;
-    this.add.sprite(CX - 30, y, 'chr_player', 3).setOrigin(0.5, 1).setScale(2);
+    this.add.sprite(CX - 30, y, playerTex(), 3).setOrigin(0.5, 1).setScale(2);
     if (leadPet()) this.add.sprite(CX - 8, y, 'pet_' + leadPet().species, 2).setOrigin(0.5, 1).setScale(2);
     this.add.sprite(CX + 16, y, 'chr_yejun', 3).setOrigin(0.5, 1).setScale(2);
     this.add.sprite(CX + 40, y, 'chr_pastor', 3).setOrigin(0.5, 1).setScale(2);

@@ -1,0 +1,175 @@
+{
+  "id": "ark1",
+  "name": "방주 전시관 1층 · 짐칸",
+  "music": "church",
+  "start": {
+    "x": 9,
+    "y": 12,
+    "dir": "up"
+  },
+  "ground": [
+    "HHHHOHHHHHHHHOHHHHH",
+    "HjGGjiiiiiiiiiiiiuH",
+    "HjzzjiiiiiiiiiiiiiH",
+    "HjjjjxxxxxxxxxxiixH",
+    "HiiiiiiiiiiiiiiiiiH",
+    "HiiiiiiiiiiiiiiiiiH",
+    "HiiiiiiiiiiiiiiiiiH",
+    "HxxiixxxxxxxxxxxxxH",
+    "HiiiiijGGjiiijGGjiH",
+    "HiiiiijzzjiiijzzjiH",
+    "HiiiiijjjjiiijjjjiH",
+    "HiiiiiiiiiiiiiiiiiH",
+    "HiiiiiiiiiiiiiiiiiH",
+    "HHHHHHHHHmHHHHHHHHH"
+  ],
+  "buildings": [],
+  "warps": [
+    {
+      "x": 9,
+      "y": 13,
+      "to": "lakepark",
+      "tx": 17,
+      "ty": 12,
+      "dir": "down"
+    },
+    {
+      "x": 17,
+      "y": 1,
+      "to": "ark2",
+      "tx": 16,
+      "ty": 1,
+      "dir": "left"
+    }
+  ],
+  "signs": [
+    {
+      "x": 14,
+      "y": 10,
+      "lines": [
+        "「방주 전시관」",
+        "노아가 하나님 말씀대로 지은 방주를 본떠 만든 전시관이에요.",
+        "1층 짐칸 → 2층 동물칸 → 3층 꼭대기",
+        "리더 한별은 3층에서 기다리고 있어요."
+      ]
+    },
+    {
+      "x": 6,
+      "y": 10,
+      "lines": [
+        "(동물 우리) 양 한 쌍이 짚 위에 앉아 있다.",
+        "\"모든 생물을 암수 한 쌍씩 방주로 데리고 들어가라.\" (창세기 6:19)"
+      ]
+    }
+  ],
+  "npcs": [
+    {
+      "id": "ark_docent",
+      "look": "helper",
+      "x": 11,
+      "y": 12,
+      "dir": "left",
+      "heal": true,
+      "lines": [
+        "방주 전시관에 온 걸 환영해요!"
+      ],
+      "after": [
+        "방주 전시관 해설 봉사자예요.",
+        "위층으로 올라가면 해설단 친구들이 말씀 대결을 걸어 올 거예요.",
+        "지치면 언제든 내려와요. 로고스를 쉬게 해 줄게요."
+      ],
+      "healed": [
+        "{pet|이/가} 기운을 되찾았다!",
+        "한별 리더는 꼭대기 층에 있어요. 힘내요!"
+      ],
+      "fainted": [
+        "괜찮아요? 여기서 쉬었다 가요.",
+        "틀린 문제는 창세기를 다시 읽으면 금방 기억날 거예요!",
+        "{pet|이/가} 기운을 되찾았다!"
+      ]
+    },
+    {
+      "id": "tr_ark_haeun",
+      "look": "jia",
+      "x": 3,
+      "y": 5,
+      "dir": "right",
+      "sight": 6,
+      "lines": [
+        "어서 와! 짐칸을 지나려면 나랑 겨뤄야 해!"
+      ],
+      "battle": {
+        "flag": "beat_tr_ark_haeun",
+        "name": "하은",
+        "title": "해설단",
+        "minor": true,
+        "scope": "genesis",
+        "bg": "indoor",
+        "qBoost": 1,
+        "team": [
+          {
+            "id": "dove1",
+            "level": 5
+          },
+          {
+            "id": "sheep1",
+            "level": 5
+          }
+        ],
+        "win": [
+          "와, 잘한다! 방주 짐칸에는 먹을 것이 가득했대."
+        ],
+        "reward": {
+          "bread": 1
+        },
+        "beaten": [
+          "노아는 사람과 동물이 먹을 양식을 방주에 모아 두었대. (창세기 6:21)"
+        ]
+      }
+    },
+    {
+      "id": "tr_ark_dogyeom",
+      "look": "student",
+      "x": 12,
+      "y": 2,
+      "dir": "right",
+      "sight": 4,
+      "lines": [
+        "계단은 내 뒤에 있어! 그냥은 못 지나가지~"
+      ],
+      "battle": {
+        "flag": "beat_tr_ark_dogyeom",
+        "name": "도겸",
+        "title": "해설단",
+        "minor": true,
+        "scope": "genesis",
+        "bg": "indoor",
+        "qBoost": 1,
+        "team": [
+          {
+            "id": "ark1",
+            "level": 6
+          }
+        ],
+        "win": [
+          "으, 졌다! 2층은 동물칸이야. 조심해!"
+        ],
+        "reward": {
+          "card": 1
+        },
+        "beaten": [
+          "2층에는 말씀 문이 있어. 문제를 맞혀야 열려!"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "x": 1,
+      "y": 12,
+      "item": "oil",
+      "n": 1,
+      "flag": "item_ark1_1"
+    }
+  ]
+}

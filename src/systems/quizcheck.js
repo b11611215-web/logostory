@@ -40,7 +40,7 @@ export function checkQuestions(list, opts = {}) {
 
     let difficulty = Number(q.difficulty);
     if (q.difficulty === undefined) { difficulty = 1; }
-    else if (![1, 2, 3].includes(difficulty)) { warn(`"difficulty"(난이도)는 1, 2, 3 중 하나예요. 지금은 ${q.difficulty} → 1로 처리했어요.`); difficulty = 1; }
+    else if (![1, 2, 3, 4, 5].includes(difficulty)) { warn(`"difficulty"(난이도)는 1~5 중 하나예요. 지금은 ${q.difficulty} → 1로 처리했어요.`); difficulty = 1; }
 
     const scope = q.scope || opts.scope;
     if (!SCOPES[scope]) { err(`"scope"(범위)가 "${q.scope ?? ''}"예요. ${Object.keys(SCOPES).join(', ')} 중 하나로 써 주세요.`); return; }

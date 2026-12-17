@@ -1,6 +1,6 @@
 {
   "id": "library_in",
-  "name": "국립세종도서관 열람실",
+  "name": "국립세종도서관 2층 · 열람실",
   "music": "church",
   "start": {
     "x": 7,
@@ -18,7 +18,7 @@
     "WbbbooorooobbbW",
     "WooootorotooooW",
     "WgooooorooooogW",
-    "WWWWWWWmWWWWWWW"
+    "WWWWWWWDWWWWWWW"
   ],
   "buildings": [],
   "signs": [],
@@ -91,10 +91,10 @@
     {
       "x": 7,
       "y": 10,
-      "to": "library",
-      "tx": 15,
-      "ty": 10,
-      "dir": "down"
+      "to": "lib1",
+      "tx": 2,
+      "ty": 1,
+      "dir": "right"
     }
   ]
 }

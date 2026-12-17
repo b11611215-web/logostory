@@ -53,6 +53,11 @@
   <div class="tabs">
     <button data-tab="bible" class="on">성경 퀴즈 (bible.json)</button>
     <button data-tab="book">문제집 퀴즈 (book.json)</button>
+    <button data-tab="genesis">창세기 (genesis.json)</button>
+    <button data-tab="exodus">출애굽기 (exodus.json)</button>
+    <button data-tab="history">역사서 (history.json)</button>
+    <button data-tab="wisdom">시편·잠언·요나·다니엘 (wisdom.json)</button>
+    <button data-tab="gospel">복음서·사도행전 (gospel.json)</button>
     <button data-tab="paste">붙여넣어 검사</button>
   </div>
 
@@ -64,6 +69,31 @@
   <section id="tab-book">
     <p class="small"><code>data/quiz/book.json</code> 파일을 읽어서 검사해요. <button class="btn sub" id="reload-book">다시 검사</button></p>
     <div id="out-book"></div>
+  </section>
+
+  <section id="tab-genesis">
+    <p class="small"><code>data/quiz/genesis.json</code> 파일을 읽어서 검사해요. (글 파일 <code>data/quiz/src/genesis.txt</code>에서 만들었어요) <button class="btn sub" id="reload-genesis">다시 검사</button></p>
+    <div id="out-genesis"></div>
+  </section>
+
+  <section id="tab-exodus">
+    <p class="small"><code>data/quiz/exodus.json</code> 파일을 읽어서 검사해요. (글 파일 <code>data/quiz/src/exodus.txt</code>에서 만들었어요) <button class="btn sub" id="reload-exodus">다시 검사</button></p>
+    <div id="out-exodus"></div>
+  </section>
+
+  <section id="tab-history">
+    <p class="small"><code>data/quiz/history.json</code> 파일을 읽어서 검사해요. (글 파일 <code>data/quiz/src/history.txt</code>에서 만들었어요) <button class="btn sub" id="reload-history">다시 검사</button></p>
+    <div id="out-history"></div>
+  </section>
+
+  <section id="tab-wisdom">
+    <p class="small"><code>data/quiz/wisdom.json</code> 파일을 읽어서 검사해요. (글 파일 <code>data/quiz/src/wisdom.txt</code>에서 만들었어요) <button class="btn sub" id="reload-wisdom">다시 검사</button></p>
+    <div id="out-wisdom"></div>
+  </section>
+
+  <section id="tab-gospel">
+    <p class="small"><code>data/quiz/gospel.json</code> 파일을 읽어서 검사해요. (글 파일 <code>data/quiz/src/gospel.txt</code>에서 만들었어요) <button class="btn sub" id="reload-gospel">다시 검사</button></p>
+    <div id="out-gospel"></div>
   </section>
 
   <section id="tab-paste">
@@ -80,7 +110,7 @@ import { checkBibleFile, SCOPES, TYPE_NAMES, LIMITS } from '../src/systems/quizc
 
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-const STARS = { 1: '★', 2: '★★', 3: '★★★' };
+const STARS = { 1: '★', 2: '★★', 3: '★★★', 4: '★★★★', 5: '★★★★★' };
 
 document.querySelectorAll('.tabs button').forEach((b) => b.onclick = () => {
   document.querySelectorAll('.tabs button').forEach((x) => x.classList.toggle('on', x === b));
@@ -117,11 +147,11 @@ function report(text, kind, out) {
 
   // 통계 + 미리보기
   const scopes = [...new Set(r.questions.map((q) => q.scope))];
-  if (scopes.length > 1) {
+  if (scopes.length) {
     html += '<div class="card"><b>범위별 문항 수</b><br>' + scopes.map((s) => {
       const qs = r.questions.filter((q) => q.scope === s);
-      const d = [1, 2, 3].map((n) => qs.filter((q) => q.difficulty === n).length).join(' / ');
-      return `${SCOPES[s]}: ${qs.length}문항 (★/★★/★★★ = ${d})`;
+      const d = [1, 2, 3, 4, 5].map((n) => qs.filter((q) => q.difficulty === n).length).join(' / ');
+      return `${SCOPES[s]}: ${qs.length}문항 (★1/★2/★3/★4/★5 = ${d})`;
     }).join('<br>') + '</div>';
     html += '<div class="filters" data-f>' + ['전체', ...scopes].map((s, i) =>
       `<button data-scope="${i ? s : ''}" class="${i ? '' : 'on'}">${i ? SCOPES[s] : '전체'}</button>`).join('') + '</div>';
@@ -149,11 +179,9 @@ async function checkFile(kind) {
     out.innerHTML = `<div class="card bad">${esc(e.message)}<br><span class="small">'시작하기' 파일로 서버를 켠 뒤 http://localhost:8000/tools/quiz-check.html 로 열어 주세요.</span></div>`;
   }
 }
-$('#reload-book').onclick = () => checkFile('book');
-$('#reload-bible').onclick = () => checkFile('bible');
 $('#paste-check').onclick = () => report($('#paste-text').value, 'paste', $('#out-paste'));
-checkFile('book');
-checkFile('bible');
+const FILES = ['bible', 'book', 'genesis', 'exodus', 'history', 'wisdom', 'gospel'];
+for (const k of FILES) { $('#reload-' + k).onclick = () => checkFile(k); checkFile(k); }
 </script>
 </body>
 </html>

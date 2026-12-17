@@ -9,8 +9,15 @@ export const T = {
   PULPIT: 20, PULPIT2: 21, MAT: 22, SHELF: 23, PLANT: 24, TABLE: 25, PIANO: 26, VOID: 27,
   STAGE: 28, MOSS: 29, SCREEN: 30, DRUM: 31, LIGHT_WALL: 32,
   DECK: 33, REED: 34, STONE: 35, SAND: 36,
+  // 2편: 입체감 (절벽·계단)
+  CLIFF: 37, CLIFF_L: 38, CLIFF_R: 39, CLIFF2: 40, CLIFF2_L: 41, CLIFF2_R: 42,
+  SIDE_L: 43, SIDE_R: 44, STAIRS: 45, LEDGE: 46,
+  // 2편: 방주 전시관 실내
+  PLANK: 47, HULL: 48, PORT: 49, CRATE: 50, PEN: 51, HAY: 52, UP: 53, DOWN: 54, RAINBOW: 55,
+  // 4단계: 온실 유리벽, 청사 엘리베이터
+  GLASS: 56, ELEV: 57,
 };
-export const TILE_COUNT = 37;
+export const TILE_COUNT = 58;
 
 const C = {
   grass: '#7cc46c', grassD: '#62ad55', grassL: '#9bd884',
@@ -59,6 +66,86 @@ function wall(p) {
   p(0, 15, 16, 1, '#c8c5bd');
 }
 
+
+// ---------- 2편: 입체감 ----------
+// 수풀: 둥근 풀 포기가 엇갈려 빽빽하게 난 모양 (아래쪽 줄은 캐릭터 발을 가리는 덮개로도 씀)
+const TUFT = [
+  '..k..k..',
+  '.kLkkLk.',
+  'kLGkLGLk',
+  'kGLGGGDk',
+  'kGGDGDDk',
+  'kDGDDDDk',
+  '.kDDDDk.',
+  '..kkkk..',
+];
+const TUFT_PAL = { k: '#1f5a26', L: '#86d06a', G: '#4fa447', D: '#367f37' };
+function tuftAt(p, ox, oy) {
+  TUFT.forEach((row, y) => {
+    for (let i = 0; i < 8; i++) { const c = TUFT_PAL[row[i]]; if (c) p(ox + i, oy + y, 1, 1, c); }
+  });
+}
+function tallGrass(p) {
+  p(0, 0, 16, 16, '#2f7a34');
+  for (const [x, y] of [[0, 0], [8, 0], [-4, 8], [4, 8], [12, 8]]) tuftAt(p, x, y);
+}
+
+// 절벽 바위 색 (위에서 비추는 빛: 위·왼쪽 밝고 아래·오른쪽 어두움)
+const R = { hi: '#ecd2a4', light: '#dcb889', base: '#c89c6c', dark: '#a87d52', deep: '#83603e', line: '#5c3f2a' };
+// 절벽 앞면. lip: 맨 윗줄(위 땅의 풀 끝이 살짝 덮임), l/r: 왼쪽·오른쪽 끝, low: 아랫줄(더 어두움)
+function cliff(p, r, { lip, l, r: right, low }) {
+  // 위는 밝고 아래로 갈수록 어두운 바탕
+  for (let y = 0; y < 16; y++) p(0, y, 16, 1, low ? (y < 8 ? R.base : R.dark) : (y < 6 ? R.light : y < 12 ? R.base : R.dark));
+  // 울퉁불퉁한 바위 덩어리 (세 줄, 줄마다 엇갈림)
+  const rows = low ? [[0, 5], [5, 5], [10, 6]] : [[4, 4], [8, 4], [12, 4]];
+  rows.forEach(([y0, h], k) => {
+    let x0 = -((k * 5 + Math.floor(r() * 4)) % 8);
+    while (x0 < 16) {
+      const w = 5 + Math.floor(r() * 5);
+      p(x0, y0, w, 1, R.hi);                       // 윗면 빛
+      p(x0, y0, 1, h, R.light);                    // 왼쪽 빛
+      p(x0 + w - 1, y0 + 1, 1, h - 1, R.deep);     // 오른쪽 그늘
+      p(x0 + 1, y0 + h - 1, w - 1, 1, R.deep);     // 아래 그늘
+      if (r() < 0.5) p(x0 + 2 + Math.floor(r() * (w - 3)), y0 + 1 + Math.floor(r() * (h - 2)), 1, 1, R.dark);
+      x0 += w;
+    }
+  });
+  if (lip) {
+    // 위 땅의 풀이 둥글게 늘어진 끝
+    p(0, 0, 16, 3, C.grass); p(0, 0, 16, 1, C.grassL);
+    for (let x = 0; x < 16; x += 4) { p(x, 3, 3, 1, C.grass); p(x + 1, 4, 1, 1, C.grassD); }
+    for (let x = 0; x < 16; x++) {
+      const by = (x % 4 === 3) ? 3 : (x % 4 === 1 ? 5 : 4);
+      p(x, by, 1, 1, '#2f6a30');                   // 풀 끝 테두리
+      p(x, by + 1, 1, 1, R.line);                  // 풀 아래 그늘
+    }
+  }
+  p(0, 15, 16, 1, R.line);                         // 아래 땅과 맞닿는 선
+  const t = lip ? 4 : 0;
+  if (l) { p(0, t, 3, 16, R.light); p(0, t, 1, 16, R.line); p(2, t, 1, 16, R.base); if (lip) { p(0, 0, 1, 4, '#2f6a30'); } }
+  if (right) { p(12, t, 4, 16, R.deep); p(15, t, 1, 16, R.line); p(12, t, 1, 16, R.dark); if (lip) { p(15, 0, 1, 4, '#2f6a30'); } }
+}
+// 높은 땅의 왼쪽·오른쪽 가장자리 (옆면 바위가 살짝 보임)
+function side(p, r, left) {
+  grass(p, r);
+  if (left) {
+    p(0, 0, 6, 16, R.base); p(0, 0, 1, 16, R.line); p(1, 0, 2, 16, R.light); p(5, 0, 1, 16, '#2f6a30');
+    for (const y of [2, 7, 12]) { p(1, y, 4, 1, R.hi); p(1, y + 3, 4, 1, R.dark); }
+  } else {
+    p(10, 0, 6, 16, R.dark); p(15, 0, 1, 16, R.line); p(13, 0, 2, 16, R.deep); p(10, 0, 1, 16, '#2f6a30');
+    for (const y of [2, 7, 12]) { p(11, y, 4, 1, R.base); p(11, y + 3, 4, 1, R.deep); }
+  }
+}
+// 돌계단
+function stairs(p) {
+  p(0, 0, 16, 16, '#9c9488');
+  for (let y = 0; y < 16; y += 4) {
+    p(2, y, 12, 3, '#cfc8bb'); p(2, y, 12, 1, '#e8e2d6'); p(2, y + 3, 12, 1, '#7e776c');
+  }
+  p(0, 0, 2, 16, R.dark); p(0, 0, 1, 16, R.line);
+  p(14, 0, 2, 16, R.deep); p(15, 0, 1, 16, R.line);
+}
+
 const draw = {
   [T.GRASS]: grass,
   [T.GRASS2]: (p, r) => { grass(p, r); tuft(p, 2, 8); tuft(p, 10, 3); },
@@ -69,16 +156,7 @@ const draw = {
       p(x - 1, y, 3, 1, c); p(x, y - 1, 1, 3, c); p(x, y, 1, 1, '#f2b233');
     }
   },
-  [T.TALL]: (p) => {
-    p(0, 0, 16, 16, C.tall);
-    for (const [cx, cy] of [[0, 1], [8, 1], [4, 9], [12, 9], [-4, 9]]) {
-      [[0, 5], [2, 6], [4, 5], [6, 6]].forEach(([o, h]) => {
-        p(cx + o, cy + 6 - h, 1, h, C.tallD);
-        p(cx + o, cy + 6 - h, 1, 1, C.tallL);
-      });
-      p(cx, cy + 6, 8, 1, C.tallD);
-    }
-  },
+  [T.TALL]: (p) => tallGrass(p),
   [T.ROAD]: road,
   [T.ROAD_DASH]: (p, r) => { road(p, r); p(2, 7, 12, 2, C.line); },
   [T.SIDEWALK]: (p) => {
@@ -252,6 +330,89 @@ const draw = {
     p(0, 0, 16, 16, '#ecd9a4');
     for (let i = 0; i < 9; i++) p(Math.floor(r() * 16), Math.floor(r() * 16), 1, 1, i % 2 ? '#d6c088' : '#f8ecc4');
   },
+  [T.CLIFF]: (p, r) => cliff(p, r, { lip: true }),
+  [T.CLIFF_L]: (p, r) => cliff(p, r, { lip: true, l: true }),
+  [T.CLIFF_R]: (p, r) => cliff(p, r, { lip: true, r: true }),
+  [T.CLIFF2]: (p, r) => cliff(p, r, { low: true }),
+  [T.CLIFF2_L]: (p, r) => cliff(p, r, { low: true, l: true }),
+  [T.CLIFF2_R]: (p, r) => cliff(p, r, { low: true, r: true }),
+  [T.SIDE_L]: (p, r) => side(p, r, true),
+  [T.SIDE_R]: (p, r) => side(p, r, false),
+  [T.STAIRS]: stairs,
+  // 턱: 낮은 바위 턱. 위에서 아래로만 폴짝 뛰어내릴 수 있음
+  [T.LEDGE]: (p, r) => {
+    grass(p, r);
+    p(0, 8, 16, 1, '#2f6a30');
+    p(0, 9, 16, 5, R.base); p(0, 9, 16, 1, R.hi); p(0, 10, 16, 1, R.light);
+    for (const x of [3, 9, 14]) p(x, 10, 1, 3, R.dark);
+    p(0, 13, 16, 1, R.deep); p(0, 14, 16, 1, R.line);
+    p(0, 15, 16, 1, C.grassD);
+  },
+  [T.PLANK]: plank,
+  [T.HULL]: hull,
+  // 둥근 창 (바깥으로 하늘과 물이 보임)
+  [T.PORT]: (p) => {
+    hull(p);
+    p(4, 2, 8, 9, '#3a2414'); p(3, 3, 10, 7, '#3a2414');
+    p(5, 3, 6, 7, '#8ccaf0'); p(4, 4, 8, 5, '#8ccaf0');
+    p(4, 7, 8, 2, '#3a7ac0'); p(5, 9, 6, 1, '#3a7ac0');
+    p(5, 4, 2, 1, '#e8f6ff');
+  },
+  [T.CRATE]: crate,
+  // 동물 우리 울타리: 짚 위에 낮은 나무 난간
+  [T.PEN]: (p, r) => {
+    hay(p, r);
+    p(0, 4, 16, 2, WD.line); p(0, 4, 16, 1, WD.hi);
+    p(0, 10, 16, 2, WD.line); p(0, 10, 16, 1, WD.hi);
+    for (const x of [1, 8]) { p(x, 2, 3, 12, WD.line); p(x + 1, 2, 1, 11, WD.light); }
+    p(0, 14, 16, 2, 'rgba(0,0,0,0.18)');
+  },
+  [T.HAY]: hay,
+  // 위층 계단 (나무 사다리 계단, 위로 갈수록 어두움)
+  [T.UP]: (p) => {
+    p(0, 0, 16, 16, WD.line);
+    for (let i = 0; i < 4; i++) {
+      const y = 12 - i * 4;
+      p(1, y, 14, 3, ['#d4a468', '#b8844e', '#9a6a3e', '#7a5030'][i]);
+      p(1, y, 14, 1, ['#ecc488', '#d4a468', '#b8844e', '#9a6a3e'][i]);
+    }
+    p(0, 0, 1, 16, '#2a180c'); p(15, 0, 1, 16, '#2a180c');
+  },
+  // 아래층 계단 (바닥에 뚫린 구멍으로 내려가는 계단)
+  [T.DOWN]: (p, r) => {
+    plank(p, r);
+    p(1, 1, 14, 14, WD.line);
+    for (let i = 0; i < 4; i++) {
+      const y = 2 + i * 3;
+      p(2, y, 12, 2, ['#9a6a3e', '#7a5030', '#5a3820', '#3a2414'][i]);
+      p(2, y, 12, 1, ['#b8844e', '#9a6a3e', '#7a5030', '#5a3820'][i]);
+    }
+  },
+  // 무지개 창 (맨 위층)
+  [T.RAINBOW]: (p) => {
+    hull(p);
+    p(1, 3, 14, 9, '#3a2414'); p(2, 4, 12, 7, '#a8dcff');
+    const band = ['#e85050', '#f0a040', '#f0e050', '#60c060', '#5080e0'];
+    band.forEach((col, i) => { p(2, 5 + i, 12, 1, col); });
+    p(2, 10, 12, 1, '#a8dcff');
+    p(7, 4, 2, 2, '#ffffff');
+  },
+  // 온실 유리벽: 초록 철골 사이로 하늘빛
+  [T.GLASS]: (p) => {
+    p(0, 0, 16, 16, '#bfe4ee');
+    p(0, 0, 16, 6, '#d8f0f6');
+    p(2, 2, 3, 1, '#ffffff'); p(9, 8, 2, 1, '#ffffff');
+    for (const x of [0, 8]) p(x, 0, 1, 16, '#3e6a4a');
+    p(0, 7, 16, 1, '#3e6a4a'); p(0, 13, 16, 3, '#3e6a4a'); p(0, 13, 16, 1, '#5a8a62');
+  },
+  // 엘리베이터 (문이 열린 바닥 칸, 밟으면 이동)
+  [T.ELEV]: (p) => {
+    p(0, 0, 16, 16, '#5a5e6a');
+    p(1, 0, 14, 16, '#8a8e9a'); p(2, 1, 12, 14, '#b8bcc6');
+    p(7, 1, 2, 14, '#8a8e9a');
+    p(5, 6, 2, 2, '#f2d040'); p(9, 8, 2, 2, '#f2d040');
+    p(1, 15, 14, 1, '#3a3e48');
+  },
   [T.LIGHT_WALL]: (p) => {
     wall(p);
     p(0, 1, 16, 2, '#2a2a30');
@@ -259,6 +420,46 @@ const draw = {
     p(10, 3, 3, 3, '#2a2a30'); p(11, 5, 1, 1, '#ffe8a0');
   },
 };
+
+// ---------- 방주 전시관 (나무로 지은 배 안) ----------
+const WD = { line: '#4a2c18', deep: '#6a4226', base: '#9a6a3e', light: '#b8844e', hi: '#d4a468' };
+// 갑판 바닥: 가로로 긴 나무 널빤지, 나뭇결과 못 자국
+function plank(p, r) {
+  p(0, 0, 16, 16, WD.light);
+  for (let y = 0; y < 16; y += 4) {
+    p(0, y + 3, 16, 1, WD.base);
+    const cut = (y * 5 + 3) % 16;
+    p(cut, y, 1, 3, WD.base);
+    p((cut + 2) % 16, y + 1, 1, 1, WD.deep);
+  }
+  for (let i = 0; i < 6; i++) p(Math.floor(r() * 14), Math.floor(r() * 4) * 4 + 1, 3, 1, WD.hi);
+}
+// 배 안쪽 벽: 세로 널빤지 + 두꺼운 들보, 아래쪽 걸레받이
+function hull(p) {
+  p(0, 0, 16, 16, WD.base);
+  for (const x of [0, 5, 10, 15]) p(x, 0, 1, 13, WD.deep);
+  for (const x of [2, 7, 12]) p(x, 0, 1, 13, WD.light);
+  p(0, 0, 16, 3, WD.line); p(0, 1, 16, 1, WD.deep);
+  p(0, 12, 16, 4, WD.line); p(0, 12, 16, 1, WD.deep);
+}
+// 나무 상자 (짐칸)
+function crate(p, r) {
+  plank(p, r);
+  p(1, 1, 14, 14, WD.line);
+  p(2, 2, 12, 11, '#c89a5c'); p(2, 2, 12, 2, '#e0b878');
+  for (const y of [6, 9]) p(2, y, 12, 1, '#a87c44');
+  for (let i = 0; i < 10; i++) { p(3 + i, 3 + Math.floor(i * 0.9), 2, 1, '#8a5e30'); }   // 대각선 받침
+  p(2, 13, 12, 2, '#5a3820');
+  p(3, 3, 1, 1, '#3a2414'); p(12, 3, 1, 1, '#3a2414'); p(3, 11, 1, 1, '#3a2414'); p(12, 11, 1, 1, '#3a2414');
+}
+// 짚: 동물 우리 바닥
+function hay(p, r) {
+  p(0, 0, 16, 16, '#e0c068');
+  for (let i = 0; i < 26; i++) {
+    const x = Math.floor(r() * 15), y = Math.floor(r() * 15);
+    p(x, y, 2, 1, i % 3 ? '#c8a448' : '#f4dc8c');
+  }
+}
 
 export function buildTileset() {
   const { c, x } = makeCanvas(TILE_COUNT * 16, 16);

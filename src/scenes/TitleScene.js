@@ -23,9 +23,9 @@ export class TitleScene extends Phaser.Scene {
     addText(this, 160, 96, '세종 말씀 모험', { color: '#c8d4ff' }).setOrigin(0.5);
 
     // 걸어 다니는 주인공과 스타터들 (장식)
-    const chars = [['chr_player', 0], ['pet_seed1', 0], ['pet_stone1', 0], ['pet_dove1', 0]];
+    const chars = [['chr_player', 0], ['chr_player_f', 0], ['pet_seed1', 0], ['pet_stone1', 0], ['pet_dove1', 0]];
     chars.forEach(([key, f], i) => {
-      const s = this.add.sprite(118 + i * 28, 132, key, f).setScale(2);
+      const s = this.add.sprite(104 + i * 28, 132, key, f).setScale(2);
       this.tweens.add({ targets: s, y: 128, duration: 300, yoyo: true, repeat: -1, delay: i * 120 });
     });
 

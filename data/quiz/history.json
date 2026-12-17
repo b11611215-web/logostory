@@ -1,0 +1,2034 @@
+{
+  "_안내": "history 범위 문제 모음. data/quiz/src 안의 글 파일에서 tools/quiz-build.py 로 만들었어요. 고칠 때는 글 파일을 고치고 다시 만들거나, 이 파일을 직접 고쳐도 돼요.",
+  "_난이도": "difficulty: 1=★ 아주 쉬움 · 2=★★ 쉬움 · 3=★★★ 보통 · 4=★★★★ 어려움 · 5=★★★★★ 아주 어려움",
+  "questions": [
+    {
+      "id": "HIS2-001",
+      "scope": "history",
+      "type": "ox",
+      "difficulty": 1,
+      "question": "여리고 성은 백성이 크게 소리치자 무너졌다.",
+      "answer": "O",
+      "ref": "여호수아 6:20"
+    },
+    {
+      "id": "HIS2-002",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "언약궤를 멘 제사장들이 들어서자 요단 강물은 어떻게 되었나요?",
+      "choices": [
+        "멈춰 섰음",
+        "붉게 변함",
+        "더 불어났음",
+        "얼어붙었음"
+      ],
+      "answer": "멈춰 섰음",
+      "ref": "여호수아 3:15-16"
+    },
+    {
+      "id": "HIS2-003",
+      "scope": "history",
+      "type": "ox",
+      "difficulty": 1,
+      "question": "여호수아는 \"나와 내 집은 여호와를 섬기겠노라\"고 말했다.",
+      "answer": "O",
+      "ref": "여호수아 24:15"
+    },
+    {
+      "id": "HIS2-004",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "사사 삼손이 싸운 사람들은?",
+      "choices": [
+        "블레셋 사람",
+        "애굽 사람",
+        "로마 사람",
+        "바벨론 사람"
+      ],
+      "answer": "블레셋 사람",
+      "ref": "사사기 13:5"
+    },
+    {
+      "id": "HIS2-005",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "삼손의 힘과 관련 있는 것은?",
+      "choices": [
+        "신발",
+        "반지",
+        "머리털",
+        "옷"
+      ],
+      "answer": "머리털",
+      "ref": "사사기 16:17"
+    },
+    {
+      "id": "HIS2-006",
+      "scope": "history",
+      "type": "ox",
+      "difficulty": 1,
+      "question": "하나님은 기드온에게 적은 수의 군사로 이기게 하셨다.",
+      "answer": "O",
+      "ref": "사사기 7:2, 7"
+    },
+    {
+      "id": "HIS2-007",
+      "scope": "history",
+      "type": "ox",
+      "difficulty": 1,
+      "question": "룻은 시어머니를 떠나지 않고 함께 가겠다고 했다.",
+      "answer": "O",
+      "ref": "룻기 1:16"
+    },
+    {
+      "id": "HIS2-008",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "룻과 결혼한 사람은?",
+      "choices": [
+        "보아스",
+        "오벳",
+        "이새",
+        "엘리멜렉"
+      ],
+      "answer": "보아스",
+      "ref": "룻기 4:13"
+    },
+    {
+      "id": "HIS2-009",
+      "scope": "history",
+      "type": "ox",
+      "difficulty": 1,
+      "question": "한나는 아들을 주시면 하나님께 바치겠다고 서원했다.",
+      "answer": "O",
+      "ref": "사무엘상 1:11"
+    },
+    {
+      "id": "HIS2-010",
+      "scope": "history",
+      "type": "ox",
+      "difficulty": 1,
+      "question": "사무엘은 하나님이 부르실 때 \"말씀하옵소서 주의 종이 듣겠나이다\"라고 했다.",
+      "answer": "O",
+      "ref": "사무엘상 3:10"
+    },
+    {
+      "id": "HIS2-011",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "다윗에게 기름을 부으라고 하나님이 보내신 선지자는?",
+      "choices": [
+        "엘리야",
+        "엘리사",
+        "나단",
+        "사무엘"
+      ],
+      "answer": "사무엘",
+      "ref": "사무엘상 16:1"
+    },
+    {
+      "id": "HIS2-012",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "소년 다윗은 무슨 일을 했나요?",
+      "choices": [
+        "어부",
+        "목수",
+        "양치기",
+        "대장장이"
+      ],
+      "answer": "양치기",
+      "ref": "사무엘상 16:11"
+    },
+    {
+      "id": "HIS2-013",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "사무엘이 다윗의 머리에 부은 것은?",
+      "choices": [
+        "기름",
+        "향수",
+        "물",
+        "포도주"
+      ],
+      "answer": "기름",
+      "ref": "사무엘상 16:13"
+    },
+    {
+      "id": "HIS2-014",
+      "scope": "history",
+      "type": "blank",
+      "difficulty": 1,
+      "question": "하나님은 사람의 외모가 아니라 ____을 보신다고 하셨다.",
+      "choices": [
+        "중심",
+        "키",
+        "옷",
+        "재산"
+      ],
+      "answer": "중심",
+      "ref": "사무엘상 16:7"
+    },
+    {
+      "id": "HIS2-015",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "골리앗은 어느 나라 장수였나요?",
+      "choices": [
+        "모압",
+        "앗수르",
+        "애굽",
+        "블레셋"
+      ],
+      "answer": "블레셋",
+      "ref": "사무엘상 17:4"
+    },
+    {
+      "id": "HIS2-016",
+      "scope": "history",
+      "type": "ox",
+      "difficulty": 1,
+      "question": "다윗은 하나님을 의지하며 골리앗 앞에 나갔다.",
+      "answer": "O",
+      "ref": "사무엘상 17:45"
+    },
+    {
+      "id": "HIS2-017",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "다윗과 깊은 우정을 나눈 사울 왕의 아들은?",
+      "choices": [
+        "솔로몬",
+        "요나단",
+        "압살롬",
+        "사무엘"
+      ],
+      "answer": "요나단",
+      "ref": "사무엘상 18:1"
+    },
+    {
+      "id": "HIS2-018",
+      "scope": "history",
+      "type": "ox",
+      "difficulty": 1,
+      "question": "다윗은 사울 왕을 해칠 기회가 있었지만 해치지 않았다.",
+      "answer": "O",
+      "ref": "사무엘상 24:6-7"
+    },
+    {
+      "id": "HIS2-019",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "다윗 다음에 왕이 된 다윗의 아들은?",
+      "choices": [
+        "솔로몬",
+        "르호보암",
+        "압살롬",
+        "요나단"
+      ],
+      "answer": "솔로몬",
+      "ref": "열왕기상 1:39"
+    },
+    {
+      "id": "HIS2-020",
+      "scope": "history",
+      "type": "ox",
+      "difficulty": 1,
+      "question": "솔로몬은 하나님께 지혜를 구했다.",
+      "answer": "O",
+      "ref": "열왕기상 3:9"
+    },
+    {
+      "id": "HIS2-021",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "엘리야가 갈멜 산에서 기도하자 하늘에서 내려온 것은?",
+      "choices": [
+        "눈",
+        "비",
+        "불",
+        "우박"
+      ],
+      "answer": "불",
+      "ref": "열왕기상 18:38"
+    },
+    {
+      "id": "HIS2-022",
+      "scope": "history",
+      "type": "ox",
+      "difficulty": 1,
+      "question": "엘리야는 회오리바람으로 하늘에 올라갔다.",
+      "answer": "O",
+      "ref": "열왕기하 2:11"
+    },
+    {
+      "id": "HIS2-023",
+      "scope": "history",
+      "type": "ox",
+      "difficulty": 1,
+      "question": "나아만은 요단 강에 몸을 씻고 나병이 나았다.",
+      "answer": "O",
+      "ref": "열왕기하 5:14"
+    },
+    {
+      "id": "HIS2-024",
+      "scope": "history",
+      "type": "ox",
+      "difficulty": 1,
+      "question": "다윗은 시를 지어 노래하며 하나님을 찬양했다.",
+      "answer": "O",
+      "ref": "사무엘하 22:1"
+    },
+    {
+      "id": "HIS2-025",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "룻이 보아스의 밭에서 한 일은?",
+      "choices": [
+        "양 치기",
+        "이삭 줍기",
+        "포도 따기",
+        "물 긷기"
+      ],
+      "answer": "이삭 줍기",
+      "ref": "룻기 2:2-3"
+    },
+    {
+      "id": "HIS2-026",
+      "scope": "history",
+      "type": "ox",
+      "difficulty": 2,
+      "question": "삼손은 맨손으로 사자를 찢었다.",
+      "answer": "O",
+      "ref": "사사기 14:5-6"
+    },
+    {
+      "id": "HIS2-027",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "여리고 성을 엿새 동안은 하루에 몇 번씩 돌았나요?",
+      "choices": [
+        "일곱 번",
+        "한 번",
+        "열두 번",
+        "세 번"
+      ],
+      "answer": "한 번",
+      "ref": "여호수아 6:3"
+    },
+    {
+      "id": "HIS2-028",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "일곱째 날에는 여리고 성을 몇 번 돌았나요?",
+      "choices": [
+        "한 번",
+        "열 번",
+        "세 번",
+        "일곱 번"
+      ],
+      "answer": "일곱 번",
+      "ref": "여호수아 6:4, 15"
+    },
+    {
+      "id": "HIS2-029",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "백성이 하나님을 떠날 때마다 하나님이 세워 구원하게 하신 사람들은?",
+      "choices": [
+        "서기관",
+        "사사",
+        "장로",
+        "왕"
+      ],
+      "answer": "사사",
+      "ref": "사사기 2:16"
+    },
+    {
+      "id": "HIS2-030",
+      "scope": "history",
+      "type": "ox",
+      "difficulty": 2,
+      "question": "룻은 보아스와 결혼하여 아들 오벳을 낳았다.",
+      "answer": "O",
+      "ref": "룻기 4:13, 17"
+    },
+    {
+      "id": "HIS2-031",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "이스라엘 백성이 사무엘에게 요구한 것은?",
+      "choices": [
+        "애굽으로 가자",
+        "전쟁을 멈추자",
+        "왕을 세워 달라",
+        "성전을 짓자"
+      ],
+      "answer": "왕을 세워 달라",
+      "ref": "사무엘상 8:5"
+    },
+    {
+      "id": "HIS2-032",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "사울을 처음 왕으로 기름 부은 사람은?",
+      "choices": [
+        "엘리",
+        "엘리야",
+        "사무엘",
+        "나단"
+      ],
+      "answer": "사무엘",
+      "ref": "사무엘상 10:1"
+    },
+    {
+      "id": "HIS2-033",
+      "scope": "history",
+      "type": "ox",
+      "difficulty": 2,
+      "question": "사무엘은 순종이 제사보다 낫다고 사울에게 말했다.",
+      "answer": "O",
+      "ref": "사무엘상 15:22"
+    },
+    {
+      "id": "HIS2-034",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "다윗은 이새의 아들 가운데 몇째였나요?",
+      "choices": [
+        "둘째",
+        "막내",
+        "셋째",
+        "맏아들"
+      ],
+      "answer": "막내",
+      "ref": "사무엘상 16:11"
+    },
+    {
+      "id": "HIS2-035",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "다윗이 골리앗 앞에서 사자와 곰에게서 지켜 냈다고 말한 것은?",
+      "choices": [
+        "친구",
+        "금",
+        "집",
+        "양"
+      ],
+      "answer": "양",
+      "ref": "사무엘상 17:34-35"
+    },
+    {
+      "id": "HIS2-036",
+      "scope": "history",
+      "type": "ox",
+      "difficulty": 2,
+      "question": "사울 왕은 다윗을 시기하여 창을 던졌다.",
+      "answer": "O",
+      "ref": "사무엘상 18:10-11"
+    },
+    {
+      "id": "HIS2-037",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "다윗 왕의 아들로 아버지께 반역한 사람은?",
+      "choices": [
+        "나단",
+        "요나단",
+        "솔로몬",
+        "압살롬"
+      ],
+      "answer": "압살롬",
+      "ref": "사무엘하 15:10"
+    },
+    {
+      "id": "HIS2-038",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "다윗이 왕이 된 뒤 도읍으로 삼은 성은?",
+      "choices": [
+        "베들레헴",
+        "여리고",
+        "헤브론",
+        "예루살렘"
+      ],
+      "answer": "예루살렘",
+      "ref": "사무엘하 5:6-9"
+    },
+    {
+      "id": "HIS2-039",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "진짜 엄마를 가리려고 솔로몬이 한 말은?",
+      "choices": [
+        "아기를 둘로 나누라",
+        "울지 말라",
+        "둘 다 가라",
+        "아기를 데려가라"
+      ],
+      "answer": "아기를 둘로 나누라",
+      "ref": "열왕기상 3:24-27"
+    },
+    {
+      "id": "HIS2-040",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "엘리야와 갈멜 산에서 겨룬 선지자들은 무슨 신의 선지자?",
+      "choices": [
+        "몰렉",
+        "그모스",
+        "바알",
+        "다곤"
+      ],
+      "answer": "바알",
+      "ref": "열왕기상 18:19"
+    },
+    {
+      "id": "HIS2-041",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "엘리야가 엘리사에게 던져 부르심을 알린 것은?",
+      "choices": [
+        "신발",
+        "지팡이",
+        "반지",
+        "겉옷"
+      ],
+      "answer": "겉옷",
+      "ref": "열왕기상 19:19"
+    },
+    {
+      "id": "HIS2-042",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "엘리야가 요단 강물을 칠 때 쓴 것은?",
+      "choices": [
+        "겉옷",
+        "지팡이",
+        "손",
+        "돌"
+      ],
+      "answer": "겉옷",
+      "ref": "열왕기하 2:8"
+    },
+    {
+      "id": "HIS2-043",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "엘리사는 엘리야의 영감이 몇 배나 있기를 구했나요?",
+      "choices": [
+        "열 배",
+        "세 배",
+        "갑절",
+        "절반"
+      ],
+      "answer": "갑절",
+      "ref": "열왕기하 2:9"
+    },
+    {
+      "id": "HIS2-044",
+      "scope": "history",
+      "type": "ox",
+      "difficulty": 2,
+      "question": "나단 선지자의 책망을 들은 다윗은 자기 죄를 인정했다.",
+      "answer": "O",
+      "ref": "사무엘하 12:13"
+    },
+    {
+      "id": "HIS2-045",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "나오미의 가족이 흉년 때 옮겨 가 살던 곳은?",
+      "choices": [
+        "블레셋",
+        "모압",
+        "에돔",
+        "애굽"
+      ],
+      "answer": "모압",
+      "ref": "룻기 1:1"
+    },
+    {
+      "id": "HIS2-046",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "한나가 하나님께 기도한 곳은?",
+      "choices": [
+        "실로",
+        "예루살렘",
+        "베들레헴",
+        "헤브론"
+      ],
+      "answer": "실로",
+      "ref": "사무엘상 1:3, 9"
+    },
+    {
+      "id": "HIS2-047",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "엘리 제사장은 기도하는 한나를 보고 어떻게 오해했나요?",
+      "choices": [
+        "화났다",
+        "술에 취했다",
+        "잠들었다",
+        "병들었다"
+      ],
+      "answer": "술에 취했다",
+      "ref": "사무엘상 1:13-14"
+    },
+    {
+      "id": "HIS2-048",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "하나님께 지혜를 구할 때 솔로몬은 무엇을 통해 하나님을 만났나요?",
+      "choices": [
+        "천사",
+        "편지",
+        "꿈",
+        "선지자"
+      ],
+      "answer": "꿈",
+      "ref": "열왕기상 3:5"
+    },
+    {
+      "id": "HIS2-049",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "예루살렘을 무너뜨리고 백성을 끌고 간 바벨론 왕은?",
+      "choices": [
+        "느부갓네살",
+        "다리오",
+        "고레스",
+        "바로"
+      ],
+      "answer": "느부갓네살",
+      "ref": "열왕기하 25:1-11"
+    },
+    {
+      "id": "HIS2-050",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "솔로몬의 어머니는?",
+      "choices": [
+        "하깃",
+        "아비가일",
+        "미갈",
+        "밧세바"
+      ],
+      "answer": "밧세바",
+      "ref": "열왕기상 1:11"
+    },
+    {
+      "id": "HIS2-051",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "가나안 땅의 소산을 먹은 다음 날부터 그친 것은?",
+      "choices": [
+        "햇빛",
+        "강물",
+        "비",
+        "만나"
+      ],
+      "answer": "만나",
+      "ref": "여호수아 5:12"
+    },
+    {
+      "id": "HIS2-052",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "하나님의 사자가 기드온을 부른 말은?",
+      "choices": [
+        "친구여",
+        "큰 용사여",
+        "어린 양아",
+        "종아"
+      ],
+      "answer": "큰 용사여",
+      "ref": "사사기 6:12"
+    },
+    {
+      "id": "HIS2-053",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "삼손이 마지막에 무너뜨린 것은?",
+      "choices": [
+        "성문",
+        "탑",
+        "다리",
+        "신전 기둥"
+      ],
+      "answer": "신전 기둥",
+      "ref": "사사기 16:29-30"
+    },
+    {
+      "id": "HIS2-054",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "삼손이 나귀 턱뼈로 무찌른 사람들은?",
+      "choices": [
+        "모압 사람",
+        "애굽 사람",
+        "미디안 사람",
+        "블레셋 사람"
+      ],
+      "answer": "블레셋 사람",
+      "ref": "사사기 15:15"
+    },
+    {
+      "id": "HIS2-055",
+      "scope": "history",
+      "type": "ox",
+      "difficulty": 3,
+      "question": "삼손은 태어나기 전부터 나실인으로 구별되었다.",
+      "answer": "O",
+      "ref": "사사기 13:5"
+    },
+    {
+      "id": "HIS2-056",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "모압에 남기로 하고 나오미에게 입 맞추고 떠난 며느리는?",
+      "choices": [
+        "룻",
+        "아비가일",
+        "미갈",
+        "오르바"
+      ],
+      "answer": "오르바",
+      "ref": "룻기 1:14"
+    },
+    {
+      "id": "HIS2-057",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "하나님이 어린 사무엘을 부르신 횟수는(마지막에 대답)?",
+      "choices": [
+        "한 번",
+        "일곱 번",
+        "두 번",
+        "네 번"
+      ],
+      "answer": "네 번",
+      "ref": "사무엘상 3:4-10"
+    },
+    {
+      "id": "HIS2-058",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "사울이 왕이 되기 전 찾아다니던 것은?",
+      "choices": [
+        "아버지의 암나귀",
+        "칼",
+        "양 떼",
+        "금반지"
+      ],
+      "answer": "아버지의 암나귀",
+      "ref": "사무엘상 9:3"
+    },
+    {
+      "id": "HIS2-059",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "여인들이 \"사울이 죽인 자는 천천이요\" 다음에 다윗은?",
+      "choices": [
+        "백백",
+        "십만",
+        "천천",
+        "만만"
+      ],
+      "answer": "만만",
+      "ref": "사무엘상 18:7"
+    },
+    {
+      "id": "HIS2-060",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "사울의 딸로 다윗의 아내가 된 사람은?",
+      "choices": [
+        "아비가일",
+        "미갈",
+        "밧세바",
+        "다말"
+      ],
+      "answer": "미갈",
+      "ref": "사무엘상 18:27"
+    },
+    {
+      "id": "HIS2-061",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "엔게디 굴에서 다윗이 몰래 벤 것은?",
+      "choices": [
+        "사울의 겉옷 자락",
+        "사울의 머리털",
+        "사울의 창",
+        "물병"
+      ],
+      "answer": "사울의 겉옷 자락",
+      "ref": "사무엘상 24:4"
+    },
+    {
+      "id": "HIS2-062",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "압살롬이 노새를 타고 가다 머리털이 걸린 나무는?",
+      "choices": [
+        "상수리나무",
+        "포도나무",
+        "종려나무",
+        "백향목"
+      ],
+      "answer": "상수리나무",
+      "ref": "사무엘하 18:9"
+    },
+    {
+      "id": "HIS2-063",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "솔로몬이 구하지 않았는데도 하나님이 더해 주신 것은?",
+      "choices": [
+        "부와 영광",
+        "병",
+        "전쟁",
+        "가난"
+      ],
+      "answer": "부와 영광",
+      "ref": "열왕기상 3:13"
+    },
+    {
+      "id": "HIS2-064",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "솔로몬 성전의 지성소에 둔 것은?",
+      "choices": [
+        "왕좌",
+        "금송아지",
+        "제단",
+        "언약궤"
+      ],
+      "answer": "언약궤",
+      "ref": "열왕기상 8:6"
+    },
+    {
+      "id": "HIS2-065",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "솔로몬 다음 나라가 둘로 나뉜 뒤 북쪽 나라 이름은?",
+      "choices": [
+        "유다",
+        "에돔",
+        "모압",
+        "이스라엘"
+      ],
+      "answer": "이스라엘",
+      "ref": "열왕기상 12:16-20"
+    },
+    {
+      "id": "HIS2-066",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "나라가 나뉜 뒤 남쪽 나라 이름은?",
+      "choices": [
+        "아람",
+        "유다",
+        "사마리아",
+        "이스라엘"
+      ],
+      "answer": "유다",
+      "ref": "열왕기상 12:20-21"
+    },
+    {
+      "id": "HIS2-067",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "엘리야를 죽이려 한 아합 왕의 아내는?",
+      "choices": [
+        "아달랴",
+        "미갈",
+        "밧세바",
+        "이세벨"
+      ],
+      "answer": "이세벨",
+      "ref": "열왕기상 19:1-2"
+    },
+    {
+      "id": "HIS2-068",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "사르밧 과부가 마지막으로 가지고 있던 것은?",
+      "choices": [
+        "포도주",
+        "물 한 병",
+        "가루와 기름",
+        "떡 다섯"
+      ],
+      "answer": "가루와 기름",
+      "ref": "열왕기상 17:12"
+    },
+    {
+      "id": "HIS2-069",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "호렙 산에서 엘리야에게 하나님은 어떻게 말씀하셨나요?",
+      "choices": [
+        "강한 바람",
+        "불",
+        "세미한 소리",
+        "지진"
+      ],
+      "answer": "세미한 소리",
+      "ref": "열왕기상 19:11-13"
+    },
+    {
+      "id": "HIS2-070",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "갈멜 산에서 엘리야는 제단과 제물 위에 무엇을 붓게 했나요?",
+      "choices": [
+        "물",
+        "포도주",
+        "꿀",
+        "기름"
+      ],
+      "answer": "물",
+      "ref": "열왕기상 18:33-35"
+    },
+    {
+      "id": "HIS2-071",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "나아만은 어느 나라 군대 장관이었나요?",
+      "choices": [
+        "아람",
+        "블레셋",
+        "바벨론",
+        "애굽"
+      ],
+      "answer": "아람",
+      "ref": "열왕기하 5:1"
+    },
+    {
+      "id": "HIS2-072",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "나아만에게 엘리사를 알려 준 사람은?",
+      "choices": [
+        "아람 왕",
+        "게하시",
+        "잡혀 온 어린 소녀",
+        "나아만의 아들"
+      ],
+      "answer": "잡혀 온 어린 소녀",
+      "ref": "열왕기하 5:2-3"
+    },
+    {
+      "id": "HIS2-073",
+      "scope": "history",
+      "type": "ox",
+      "difficulty": 3,
+      "question": "한나는 기도한 뒤 얼굴에 다시는 근심 빛이 없었다.",
+      "answer": "O",
+      "ref": "사무엘상 1:18"
+    },
+    {
+      "id": "HIS2-074",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "여호수아와 함께 가나안 땅을 믿음으로 보고한 정탐꾼은?",
+      "choices": [
+        "훌",
+        "기드온",
+        "갈렙",
+        "아론"
+      ],
+      "answer": "갈렙",
+      "ref": "여호수아 14:6-8"
+    },
+    {
+      "id": "HIS2-075",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "병든 히스기야 왕이 기도하자 하나님이 더해 주신 생명은 몇 년?",
+      "choices": [
+        "7년",
+        "15년",
+        "40년",
+        "10년"
+      ],
+      "answer": "15년",
+      "ref": "열왕기하 20:6"
+    },
+    {
+      "id": "HIS2-076",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "북이스라엘을 무너뜨리고 백성을 끌고 간 나라는?",
+      "choices": [
+        "애굽",
+        "블레셋",
+        "앗수르",
+        "바벨론"
+      ],
+      "answer": "앗수르",
+      "ref": "열왕기하 17:6"
+    },
+    {
+      "id": "HIS2-077",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "다윗이 왕으로 다스린 기간은?",
+      "choices": [
+        "30년",
+        "7년",
+        "40년",
+        "20년"
+      ],
+      "answer": "40년",
+      "ref": "사무엘하 5:4"
+    },
+    {
+      "id": "HIS2-078",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "라합이 정탐꾼들을 지붕에서 숨긴 곳은?",
+      "choices": [
+        "우물",
+        "창고",
+        "삼대 더미",
+        "마구간"
+      ],
+      "answer": "삼대 더미",
+      "ref": "여호수아 2:6"
+    },
+    {
+      "id": "HIS2-079",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "요단 강을 건넌 이스라엘이 처음 진을 친 곳은?",
+      "choices": [
+        "실로",
+        "길갈",
+        "여리고",
+        "아이"
+      ],
+      "answer": "길갈",
+      "ref": "여호수아 4:19"
+    },
+    {
+      "id": "HIS2-080",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "여리고 성 앞에서 여호수아가 만난 이는 누구의 군대 대장?",
+      "choices": [
+        "블레셋 군대",
+        "여호와의 군대",
+        "애굽 군대",
+        "여리고 군대"
+      ],
+      "answer": "여호와의 군대",
+      "ref": "여호수아 5:13-14"
+    },
+    {
+      "id": "HIS2-081",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "낡은 옷과 마른 떡을 가지고 와서 여호수아를 속인 사람들은?",
+      "choices": [
+        "블레셋 사람",
+        "기브온 주민",
+        "여리고 주민",
+        "아이 주민"
+      ],
+      "answer": "기브온 주민",
+      "ref": "여호수아 9:3-15"
+    },
+    {
+      "id": "HIS2-082",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "드보라는 무슨 나무 아래에서 재판했나요?",
+      "choices": [
+        "상수리나무",
+        "무화과나무",
+        "로뎀 나무",
+        "종려나무"
+      ],
+      "answer": "종려나무",
+      "ref": "사사기 4:5"
+    },
+    {
+      "id": "HIS2-083",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "기드온이 300명 용사를 고를 때 남긴 사람들은?",
+      "choices": [
+        "안 마신 사람",
+        "손으로 떠 핥은 사람",
+        "무릎 꿇은 사람",
+        "누워 마신 사람"
+      ],
+      "answer": "손으로 떠 핥은 사람",
+      "ref": "사사기 7:5-7"
+    },
+    {
+      "id": "HIS2-084",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "삼손의 수수께끼 \"먹는 자에게서 먹는 것이\"와 관련 있는 것은?",
+      "choices": [
+        "곰과 물",
+        "사자와 꿀",
+        "여우와 포도",
+        "독수리와 알"
+      ],
+      "answer": "사자와 꿀",
+      "ref": "사사기 14:8-14"
+    },
+    {
+      "id": "HIS2-085",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "나오미의 남편 이름은?",
+      "choices": [
+        "오벳",
+        "엘리멜렉",
+        "보아스",
+        "이새"
+      ],
+      "answer": "엘리멜렉",
+      "ref": "룻기 1:2"
+    },
+    {
+      "id": "HIS2-086",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "한나가 해마다 어린 사무엘에게 지어 갖다 준 것은?",
+      "choices": [
+        "신발",
+        "장난감",
+        "작은 겉옷",
+        "떡"
+      ],
+      "answer": "작은 겉옷",
+      "ref": "사무엘상 2:19"
+    },
+    {
+      "id": "HIS2-087",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "다윗이 사울 진영에 몰래 들어가 가져온 것은?",
+      "choices": [
+        "방패",
+        "창과 물병",
+        "칼",
+        "왕관"
+      ],
+      "answer": "창과 물병",
+      "ref": "사무엘상 26:12"
+    },
+    {
+      "id": "HIS2-088",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "요나단이 다윗에게 주지 않은 것은?",
+      "choices": [
+        "왕관",
+        "겉옷",
+        "칼",
+        "활"
+      ],
+      "answer": "왕관",
+      "ref": "사무엘상 18:4"
+    },
+    {
+      "id": "HIS2-089",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "요나단과 다윗이 약속한 신호에 쓴 것은?",
+      "choices": [
+        "불",
+        "나팔",
+        "깃발",
+        "화살"
+      ],
+      "answer": "화살",
+      "ref": "사무엘상 20:20-22"
+    },
+    {
+      "id": "HIS2-090",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "사울 왕이 블레셋과 싸우다 죽은 산은?",
+      "choices": [
+        "길보아 산",
+        "시내 산",
+        "갈멜 산",
+        "모리아 산"
+      ],
+      "answer": "길보아 산",
+      "ref": "사무엘상 31:1-4"
+    },
+    {
+      "id": "HIS2-091",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "지혜롭게 다윗을 말린 나발의 아내는?",
+      "choices": [
+        "아비가일",
+        "미갈",
+        "밧세바",
+        "한나"
+      ],
+      "answer": "아비가일",
+      "ref": "사무엘상 25:3, 23-33"
+    },
+    {
+      "id": "HIS2-092",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "다윗이 헤브론에서 처음 왕이 되어 다스린 지파는?",
+      "choices": [
+        "에브라임",
+        "단",
+        "베냐민",
+        "유다"
+      ],
+      "answer": "유다",
+      "ref": "사무엘하 2:4"
+    },
+    {
+      "id": "HIS2-093",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "다윗이 왕의 상에서 함께 먹게 한 요나단의 아들은?",
+      "choices": [
+        "므비보셋",
+        "우리아",
+        "압살롬",
+        "아도니야"
+      ],
+      "answer": "므비보셋",
+      "ref": "사무엘하 9:6-7"
+    },
+    {
+      "id": "HIS2-094",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "성전을 짓고 싶은 다윗에게 하나님 뜻을 전한 선지자는?",
+      "choices": [
+        "사무엘",
+        "갓",
+        "엘리야",
+        "나단"
+      ],
+      "answer": "나단",
+      "ref": "사무엘하 7:2-4"
+    },
+    {
+      "id": "HIS2-095",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "다윗의 장수 우리아의 아내는?",
+      "choices": [
+        "다말",
+        "밧세바",
+        "아비가일",
+        "미갈"
+      ],
+      "answer": "밧세바",
+      "ref": "사무엘하 11:3"
+    },
+    {
+      "id": "HIS2-096",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "나라가 나뉠 때 남쪽 유다의 첫 왕은?",
+      "choices": [
+        "여로보암",
+        "다윗",
+        "아합",
+        "르호보암"
+      ],
+      "answer": "르호보암",
+      "ref": "열왕기상 12:17"
+    },
+    {
+      "id": "HIS2-097",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "북이스라엘의 첫 왕은?",
+      "choices": [
+        "여로보암",
+        "르호보암",
+        "아합",
+        "사울"
+      ],
+      "answer": "여로보암",
+      "ref": "열왕기상 12:20"
+    },
+    {
+      "id": "HIS2-098",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "여로보암이 백성이 예루살렘에 가지 않도록 만든 것은?",
+      "choices": [
+        "큰 성전",
+        "금송아지 둘",
+        "배",
+        "높은 탑"
+      ],
+      "answer": "금송아지 둘",
+      "ref": "열왕기상 12:28"
+    },
+    {
+      "id": "HIS2-099",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "북이스라엘의 수도가 된 성은?",
+      "choices": [
+        "헤브론",
+        "사마리아",
+        "예루살렘",
+        "여리고"
+      ],
+      "answer": "사마리아",
+      "ref": "열왕기상 16:24"
+    },
+    {
+      "id": "HIS2-100",
+      "scope": "history",
+      "type": "ox",
+      "difficulty": 4,
+      "question": "솔로몬은 나이 들어 이방 여인들 때문에 마음이 하나님을 떠났다.",
+      "answer": "O",
+      "ref": "열왕기상 11:4"
+    },
+    {
+      "id": "HIS2-101",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "갈멜 산 대결 뒤 엘리야가 기도하자 바다에서 올라온 것은?",
+      "choices": [
+        "큰 물고기",
+        "무지개",
+        "불기둥",
+        "손만 한 구름"
+      ],
+      "answer": "손만 한 구름",
+      "ref": "열왕기상 18:44"
+    },
+    {
+      "id": "HIS2-102",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "엘리야가 물을 제단에 붓게 한 것은 모두 몇 번?",
+      "choices": [
+        "세 번",
+        "일곱 번",
+        "열두 번",
+        "한 번"
+      ],
+      "answer": "세 번",
+      "ref": "열왕기상 18:34"
+    },
+    {
+      "id": "HIS2-103",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "엘리야가 갈멜 산에 제단을 쌓을 때 쓴 돌은 몇 개?",
+      "choices": [
+        "세 개",
+        "열두 개",
+        "일곱 개",
+        "열 개"
+      ],
+      "answer": "열두 개",
+      "ref": "열왕기상 18:31"
+    },
+    {
+      "id": "HIS2-104",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "로뎀 나무 아래 지친 엘리야에게 천사가 준 음식은?",
+      "choices": [
+        "메추라기",
+        "구운 떡과 물",
+        "만나",
+        "무화과"
+      ],
+      "answer": "구운 떡과 물",
+      "ref": "열왕기상 19:5-6"
+    },
+    {
+      "id": "HIS2-105",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "엘리야가 부를 때 엘리사는 무엇을 하고 있었나요?",
+      "choices": [
+        "기도",
+        "밭 갈기",
+        "고기잡이",
+        "양 치기"
+      ],
+      "answer": "밭 갈기",
+      "ref": "열왕기상 19:19"
+    },
+    {
+      "id": "HIS2-106",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "아합 왕이 빼앗은 나봇의 것은?",
+      "choices": [
+        "집",
+        "포도원",
+        "양 떼",
+        "우물"
+      ],
+      "answer": "포도원",
+      "ref": "열왕기상 21:1-16"
+    },
+    {
+      "id": "HIS2-107",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "수넴 여인 부부가 엘리사를 위해 만든 것은?",
+      "choices": [
+        "금관",
+        "포도원",
+        "새 수레",
+        "작은 방"
+      ],
+      "answer": "작은 방",
+      "ref": "열왕기하 4:10"
+    },
+    {
+      "id": "HIS2-108",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "과부의 그릇에 기름이 그친 때는?",
+      "choices": [
+        "문을 열 때",
+        "아이가 울 때",
+        "해가 질 때",
+        "빈 그릇이 없을 때"
+      ],
+      "answer": "빈 그릇이 없을 때",
+      "ref": "열왕기하 4:6"
+    },
+    {
+      "id": "HIS2-109",
+      "scope": "history",
+      "type": "ox",
+      "difficulty": 4,
+      "question": "엘리사의 사환 게하시는 나아만에게 몰래 선물을 받았다가 벌을 받았다.",
+      "answer": "O",
+      "ref": "열왕기하 5:20-27"
+    },
+    {
+      "id": "HIS2-110",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "엘리사의 기도로 사환의 눈에 보인 것은?",
+      "choices": [
+        "큰 바다",
+        "무지개",
+        "불 말과 불 병거",
+        "천사의 나팔"
+      ],
+      "answer": "불 말과 불 병거",
+      "ref": "열왕기하 6:17"
+    },
+    {
+      "id": "HIS2-111",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "앗수르 군대가 예루살렘을 칠 때 성전에 올라가 기도한 왕은?",
+      "choices": [
+        "여로보암",
+        "아합",
+        "사울",
+        "히스기야"
+      ],
+      "answer": "히스기야",
+      "ref": "열왕기하 19:14-19"
+    },
+    {
+      "id": "HIS2-112",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "기드온의 용사들이 횃불을 들고 외친 말은?",
+      "choices": [
+        "이스라엘 만세",
+        "여호와와 기드온의 칼",
+        "할렐루야",
+        "우리가 이겼다"
+      ],
+      "answer": "여호와와 기드온의 칼",
+      "ref": "사사기 7:20"
+    },
+    {
+      "id": "HIS2-113",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "여호수아가 싸울 때 해는 기브온 위에, 달은 어디 위에 머물렀나요?",
+      "choices": [
+        "아얄론 골짜기",
+        "아이",
+        "여리고",
+        "요단 강"
+      ],
+      "answer": "아얄론 골짜기",
+      "ref": "여호수아 10:12-13"
+    },
+    {
+      "id": "HIS2-114",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "85세의 갈렙이 달라고 해서 받은 산지는?",
+      "choices": [
+        "헤브론",
+        "실로",
+        "벧엘",
+        "여리고"
+      ],
+      "answer": "헤브론",
+      "ref": "여호수아 14:10-14"
+    },
+    {
+      "id": "HIS2-115",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "여호수아는 몇 세에 죽었나요?",
+      "choices": [
+        "80세",
+        "120세",
+        "110세",
+        "100세"
+      ],
+      "answer": "110세",
+      "ref": "여호수아 24:29"
+    },
+    {
+      "id": "HIS2-116",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "이스라엘의 첫 사사는?",
+      "choices": [
+        "옷니엘",
+        "에훗",
+        "삼손",
+        "기드온"
+      ],
+      "answer": "옷니엘",
+      "ref": "사사기 3:9"
+    },
+    {
+      "id": "HIS2-117",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "가나안 왕 야빈의 군대가 가진 철 병거는 몇 대?",
+      "choices": [
+        "구백 대",
+        "삼백 대",
+        "천 대",
+        "백 대"
+      ],
+      "answer": "구백 대",
+      "ref": "사사기 4:3"
+    },
+    {
+      "id": "HIS2-118",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "기드온의 다른 이름은?",
+      "choices": [
+        "바락",
+        "여룹바알",
+        "여로보암",
+        "입다"
+      ],
+      "answer": "여룹바알",
+      "ref": "사사기 6:32"
+    },
+    {
+      "id": "HIS2-119",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "미디안 사람의 꿈에서 진영으로 굴러 들어와 장막을 무너뜨린 것은?",
+      "choices": [
+        "보리떡 한 덩어리",
+        "수레",
+        "양",
+        "큰 돌"
+      ],
+      "answer": "보리떡 한 덩어리",
+      "ref": "사사기 7:13"
+    },
+    {
+      "id": "HIS2-120",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "사사 입다가 싸워 이긴 민족은?",
+      "choices": [
+        "미디안",
+        "블레셋",
+        "가나안",
+        "암몬"
+      ],
+      "answer": "암몬",
+      "ref": "사사기 11:32-33"
+    },
+    {
+      "id": "HIS2-121",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "삼손은 어느 지파 사람이었나요?",
+      "choices": [
+        "단",
+        "유다",
+        "베냐민",
+        "에브라임"
+      ],
+      "answer": "단",
+      "ref": "사사기 13:2"
+    },
+    {
+      "id": "HIS2-122",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "삼손이 이스라엘의 사사로 지낸 기간은?",
+      "choices": [
+        "20년",
+        "40년",
+        "80년",
+        "7년"
+      ],
+      "answer": "20년",
+      "ref": "사사기 16:31"
+    },
+    {
+      "id": "HIS2-123",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "보아스가 룻과의 결혼을 정할 때 성문에 모은 장로는 몇 명?",
+      "choices": [
+        "일곱 명",
+        "열두 명",
+        "세 명",
+        "열 명"
+      ],
+      "answer": "열 명",
+      "ref": "룻기 4:2"
+    },
+    {
+      "id": "HIS2-124",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "엘가나의 다른 아내로 한나를 괴롭힌 사람은?",
+      "choices": [
+        "오르바",
+        "미갈",
+        "아비가일",
+        "브닌나"
+      ],
+      "answer": "브닌나",
+      "ref": "사무엘상 1:6"
+    },
+    {
+      "id": "HIS2-125",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "블레셋 사람들이 언약궤를 돌려보낼 때 수레를 끈 것은?",
+      "choices": [
+        "사람들",
+        "암소 두 마리",
+        "낙타",
+        "말 네 마리"
+      ],
+      "answer": "암소 두 마리",
+      "ref": "사무엘상 6:7"
+    },
+    {
+      "id": "HIS2-126",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "사무엘이 해마다 돌며 다스린 곳이 아닌 것은?",
+      "choices": [
+        "벧엘",
+        "미스바",
+        "길갈",
+        "예루살렘"
+      ],
+      "answer": "예루살렘",
+      "ref": "사무엘상 7:16"
+    },
+    {
+      "id": "HIS2-127",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "사울이 제비 뽑혀 왕으로 세움 받은 곳은?",
+      "choices": [
+        "미스바",
+        "헤브론",
+        "실로",
+        "예루살렘"
+      ],
+      "answer": "미스바",
+      "ref": "사무엘상 10:17-24"
+    },
+    {
+      "id": "HIS2-128",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "다윗이 골리앗과 싸운 골짜기는?",
+      "choices": [
+        "아얄론 골짜기",
+        "기드론 골짜기",
+        "엘라 골짜기",
+        "소렉 골짜기"
+      ],
+      "answer": "엘라 골짜기",
+      "ref": "사무엘상 17:2"
+    },
+    {
+      "id": "HIS2-129",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "골리앗의 고향은?",
+      "choices": [
+        "가사",
+        "아스돗",
+        "가드",
+        "에그론"
+      ],
+      "answer": "가드",
+      "ref": "사무엘상 17:4"
+    },
+    {
+      "id": "HIS2-130",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "사울을 피하던 다윗이 놉의 제사장에게 받은 칼은 누구의 칼?",
+      "choices": [
+        "아브넬",
+        "사울",
+        "골리앗",
+        "요나단"
+      ],
+      "answer": "골리앗",
+      "ref": "사무엘상 21:9"
+    },
+    {
+      "id": "HIS2-131",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "다윗이 왕이 될 때 나이는?",
+      "choices": [
+        "30세",
+        "20세",
+        "40세",
+        "17세"
+      ],
+      "answer": "30세",
+      "ref": "사무엘하 5:4"
+    },
+    {
+      "id": "HIS2-132",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "언약궤를 옮기다 궤를 붙들어 죽은 사람은?",
+      "choices": [
+        "웃사",
+        "아히오",
+        "나단",
+        "오벳에돔"
+      ],
+      "answer": "웃사",
+      "ref": "사무엘하 6:6-7"
+    },
+    {
+      "id": "HIS2-133",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "언약궤를 석 달 동안 모셔 복을 받은 사람은?",
+      "choices": [
+        "아비나답",
+        "웃사",
+        "오벳에돔",
+        "나단"
+      ],
+      "answer": "오벳에돔",
+      "ref": "사무엘하 6:11"
+    },
+    {
+      "id": "HIS2-134",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "솔로몬이 성전을 짓기 시작한 것은 출애굽 몇 년 뒤인가요?",
+      "choices": [
+        "430년",
+        "480년",
+        "400년",
+        "40년"
+      ],
+      "answer": "480년",
+      "ref": "열왕기상 6:1"
+    },
+    {
+      "id": "HIS2-135",
+      "scope": "history",
+      "type": "ox",
+      "difficulty": 5,
+      "question": "솔로몬 성전을 지을 때 돌은 미리 다듬어 와서 망치 소리가 들리지 않았다.",
+      "answer": "O",
+      "ref": "열왕기상 6:7"
+    },
+    {
+      "id": "HIS2-136",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "솔로몬이 이스라엘을 다스린 기간은?",
+      "choices": [
+        "20년",
+        "7년",
+        "40년",
+        "30년"
+      ],
+      "answer": "40년",
+      "ref": "열왕기상 11:42"
+    },
+    {
+      "id": "HIS2-137",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "엘리야는 비가 오기까지 사환을 몇 번 바다 쪽으로 보냈나요?",
+      "choices": [
+        "세 번",
+        "일곱 번",
+        "한 번",
+        "열 번"
+      ],
+      "answer": "일곱 번",
+      "ref": "열왕기상 18:43-44"
+    },
+    {
+      "id": "HIS2-138",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "천사가 준 음식의 힘으로 엘리야가 호렙 산까지 간 기간은?",
+      "choices": [
+        "3일",
+        "40주야",
+        "1년",
+        "7일"
+      ],
+      "answer": "40주야",
+      "ref": "열왕기상 19:8"
+    },
+    {
+      "id": "HIS2-139",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "엘리사가 여리고의 나쁜 물을 고칠 때 넣은 것은?",
+      "choices": [
+        "가루",
+        "나뭇가지",
+        "소금",
+        "꿀"
+      ],
+      "answer": "소금",
+      "ref": "열왕기하 2:20-21"
+    },
+    {
+      "id": "HIS2-140",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "엘리사가 독이 든 국을 고칠 때 넣은 것은?",
+      "choices": [
+        "가루",
+        "꿀",
+        "물",
+        "소금"
+      ],
+      "answer": "가루",
+      "ref": "열왕기하 4:41"
+    },
+    {
+      "id": "HIS2-141",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "엘리사가 보리떡 스무 개로 먹인 사람은 몇 명?",
+      "choices": [
+        "백 명",
+        "열두 명",
+        "천 명",
+        "오천 명"
+      ],
+      "answer": "백 명",
+      "ref": "열왕기하 4:42-44"
+    },
+    {
+      "id": "HIS2-142",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "일곱 살에 왕이 된 유다 왕은?",
+      "choices": [
+        "요시야",
+        "므낫세",
+        "히스기야",
+        "요아스"
+      ],
+      "answer": "요아스",
+      "ref": "열왕기하 11:21"
+    },
+    {
+      "id": "HIS2-143",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "여덟 살에 왕이 되어 성전에서 찾은 율법책으로 개혁한 왕은?",
+      "choices": [
+        "요아스",
+        "히스기야",
+        "요시야",
+        "아합"
+      ],
+      "answer": "요시야",
+      "ref": "열왕기하 22:1, 8"
+    },
+    {
+      "id": "HIS2-144",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "히스기야가 받은 표적에서 해 그림자는 몇 도 뒤로 물러났나요?",
+      "choices": [
+        "칠 도",
+        "이십 도",
+        "십 도",
+        "오 도"
+      ],
+      "answer": "십 도",
+      "ref": "열왕기하 20:9-11"
+    }
+  ]
+}

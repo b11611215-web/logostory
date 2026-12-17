@@ -1,0 +1,268 @@
+{
+  "id": "route3",
+  "name": "방축천 길",
+  "music": "field",
+  "start": {
+    "x": 1,
+    "y": 7,
+    "dir": "right"
+  },
+  "ground": [
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "T......................................T",
+    "T.***********..T......*************.T..T",
+    "T.***********.........*************....T",
+    "T.***********.....T...*************....T",
+    "T.............T........................T",
+    "T.S.....................T..............T",
+    ":::::::::::::::::::::::::::::::........T",
+    "T.........:.........T.........:........T",
+    "T..T......:...................:.....T..T",
+    "T.........:..._______________.:........T",
+    "T.....T...:.....***********...:........T",
+    "T.........:.....***********...:........T",
+    "T~~~~~~~~~k~~~~~~~~~~~~~~~~~~~k~~~~~~~~T",
+    "T~~~~~~~~~k~~~~~~~~~~~~~~~~~~~k~~~~~~~~T",
+    "T...................T......T..:.....T..T",
+    "T..******....T......T..L......:..L.....T",
+    "T..******...........T:::::::::::::::::::",
+    "T..******...........T................S.T",
+    "T...............T...T...fffffffffff....T",
+    "T...................T...fffffffffff....T",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT"
+  ],
+  "buildings": [],
+  "warps": [
+    {
+      "x": 0,
+      "y": 7,
+      "to": "geumgang",
+      "tx": 34,
+      "ty": 18,
+      "dir": "left"
+    },
+    {
+      "x": 39,
+      "y": 17,
+      "to": "govcomplex",
+      "tx": 1,
+      "ty": 18,
+      "dir": "right"
+    }
+  ],
+  "signs": [
+    {
+      "x": 2,
+      "y": 6,
+      "lines": [
+        "방축천 길",
+        "← 금강변 · 정부세종청사 →"
+      ]
+    },
+    {
+      "x": 37,
+      "y": 18,
+      "lines": [
+        "이 길 끝은 정부세종청사예요.",
+        "청사 건물 위에는 아주 긴 옥상정원이 있어요."
+      ]
+    }
+  ],
+  "npcs": [
+    {
+      "id": "tr_r3_hyun",
+      "look": "student",
+      "x": 8,
+      "y": 5,
+      "dir": "down",
+      "sight": 2,
+      "lines": [
+        "찰칵! 사진 찍다가 너를 찍었어. 대결하자!"
+      ],
+      "battle": {
+        "flag": "beat_tr_r3_hyun",
+        "name": "현",
+        "title": "사진 동아리",
+        "minor": true,
+        "scope": "all",
+        "fallback": "genesis",
+        "bg": "garden",
+        "qBoost": 1,
+        "team": [
+          {
+            "id": "crow1",
+            "level": 10
+          },
+          {
+            "id": "sparrow1",
+            "level": 10
+          }
+        ],
+        "win": [
+          "와, 이 장면은 사진으로 남겨야 해!"
+        ],
+        "reward": {
+          "bread": 1
+        },
+        "beaten": [
+          "개울가로 내려가면 다리가 있어."
+        ]
+      }
+    },
+    {
+      "id": "tr_r3_bora",
+      "look": "jia",
+      "x": 31,
+      "y": 10,
+      "dir": "left",
+      "sight": 1,
+      "lines": [
+        "다리 건너려면 나부터!"
+      ],
+      "battle": {
+        "flag": "beat_tr_r3_bora",
+        "name": "보라",
+        "title": "개울 탐험대",
+        "minor": true,
+        "scope": "all",
+        "fallback": "genesis",
+        "bg": "garden",
+        "qBoost": 1,
+        "team": [
+          {
+            "id": "wave1",
+            "level": 11
+          },
+          {
+            "id": "horn1",
+            "level": 10
+          }
+        ],
+        "win": [
+          "졌다! 건너가도 좋아."
+        ],
+        "reward": {
+          "oil": 1
+        },
+        "beaten": [
+          "서쪽 다리는 바위에 막혔대. 말씀으로 치울 수 있다나?"
+        ]
+      }
+    },
+    {
+      "id": "tr_r3_gu",
+      "look": "worker",
+      "x": 34,
+      "y": 18,
+      "dir": "up",
+      "sight": 1,
+      "lines": [
+        "퇴근길에 한 판? 역사서는 자신 있어요!"
+      ],
+      "battle": {
+        "flag": "beat_tr_r3_gu",
+        "name": "구 주무관",
+        "title": "청사 직원",
+        "minor": true,
+        "scope": "history",
+        "fallback": "genesis",
+        "bg": "city",
+        "qBoost": 1,
+        "team": [
+          {
+            "id": "horn1",
+            "level": 11
+          },
+          {
+            "id": "ark2",
+            "level": 11
+          }
+        ],
+        "win": [
+          "허허, 정 주무관님도 긴장하시겠네요."
+        ],
+        "reward": {
+          "card": 1
+        },
+        "beaten": [
+          "역사서는 여호수아부터 열왕기까지예요."
+        ]
+      }
+    },
+    {
+      "id": "tr_r3_kid",
+      "look": "kid",
+      "x": 5,
+      "y": 19,
+      "dir": "right",
+      "sight": 3,
+      "lines": [
+        "여긴 비밀 장소인데 어떻게 왔어?!"
+      ],
+      "battle": {
+        "flag": "beat_tr_r3_kid",
+        "name": "도담",
+        "title": "개울 꼬마",
+        "minor": true,
+        "scope": "all",
+        "fallback": "genesis",
+        "bg": "garden",
+        "qBoost": 1,
+        "team": [
+          {
+            "id": "star1",
+            "level": 11
+          },
+          {
+            "id": "fig1",
+            "level": 11
+          }
+        ],
+        "win": [
+          "대단해! 비밀 상자는 네 거야."
+        ],
+        "reward": {
+          "bread": 1
+        },
+        "beaten": [
+          "다리 위 바위는 말씀으로 치웠구나!"
+        ]
+      }
+    }
+  ],
+  "obstacles": [
+    {
+      "x": 10,
+      "y": 13,
+      "kind": "rock",
+      "flag": "obs_route3_rock",
+      "scope": "exodus",
+      "level": 3,
+      "count": 2,
+      "lines": [
+        "다리 위에 커다란 바위가 떨어져 있다.",
+        "{pet|이/가} 바위를 밀어 보려고 힘을 모으고 있다!"
+      ],
+      "solved": [
+        "{pet|이/가} 말씀의 힘으로 바위를 치웠다!",
+        "개울 건너 숨은 곳으로 갈 수 있게 되었다."
+      ]
+    }
+  ],
+  "items": [
+    {
+      "x": 2,
+      "y": 20,
+      "item": "lamp",
+      "n": 1,
+      "flag": "item_route3_1"
+    },
+    {
+      "x": 38,
+      "y": 2,
+      "item": "oil",
+      "n": 1,
+      "flag": "item_route3_2"
+    }
+  ]
+}

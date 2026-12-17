@@ -4,20 +4,19 @@ import { state, markCaught } from './state.js';
 export const MAX_LEVEL = 30;
 export const PARTY_MAX = 3;
 
-// 내 로고스
-export const maxHp = (level) => 18 + level * 4;           // Lv.5 → 38
-export const attack = (level) => 6 + level * 1.5;          // Lv.5 → 13.5
-// 야생 로고스
-export const wildMaxHp = (level) => 12 + level * 4;        // Lv.3 → 24
-export const wildAttack = (level) => 4 + level * 1.5;      // Lv.3 → 8.5
+// 내 로고스: 레벨이 오를수록 HP도 공격도 커짐 (한 마리 잡는 데 문제 4~5개쯤)
+export const maxHp = (level) => 20 + level * 6;           // Lv.5 → 50, Lv.10 → 80, Lv.20 → 140
+export const attack = (level) => 4 + level * 1.2;          // Lv.5 → 10, Lv.10 → 16, Lv.20 → 28
+// 야생·상대 로고스
+export const wildMaxHp = (level) => 16 + level * 6;        // Lv.5 → 46, Lv.10 → 76, Lv.20 → 136
+export const wildAttack = (level) => 3 + level * 1.2;      // Lv.5 → 9, Lv.10 → 15, Lv.20 → 27
 
-export const DIFF_MUL = { 1: 1.0, 2: 1.3, 3: 1.6 };       // 난이도 배율
-export function comboMul(streak) {                          // 연속 정답 배율
-  if (streak >= 4) return 2.0;
-  if (streak === 3) return 1.5;
-  if (streak === 2) return 1.25;
-  return 1.0;
-}
+// 레벨 차이 보정: 내가 높을수록 세게 치고 덜 맞음, 낮을수록 약하게 치고 더 맞음
+//   gap = 내 레벨 - 상대 레벨.  한 레벨 차이마다 주는 힘 ±8%, 받는 힘 ∓6%
+export const gapAttack = (gap) => Math.min(2.0, Math.max(0.6, 1 + gap * 0.08));   // 내가 주는 데미지 배율
+export const gapDefend = (gap) => Math.min(1.6, Math.max(0.4, 1 - gap * 0.06));   // 내가 받는 데미지 배율
+
+export const DIFF_MUL = { 1: 1.0, 2: 1.15, 3: 1.3, 4: 1.45, 5: 1.6 };   // 어려운 문제(★가 많을수록)를 맞히면 더 세게
 
 // 다음 레벨까지 필요한 경험치 (Lv.5 → 28, Lv.9 → 44)
 export const expToNext = (level) => 8 + level * 4;

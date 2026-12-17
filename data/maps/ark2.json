@@ -1,0 +1,171 @@
+{
+  "id": "ark2",
+  "name": "방주 전시관 2층 · 동물칸",
+  "music": "church",
+  "start": {
+    "x": 16,
+    "y": 1,
+    "dir": "left"
+  },
+  "ground": [
+    "HHHHOHHHHHHHHOHHHHH",
+    "HiiiiiiiiiiiiiiiiDH",
+    "HiiiiiiiiiiiiiiiiiH",
+    "HjjjjjjjjjjjjjiixxH",
+    "HjGzGjzGjGzjGjiiixH",
+    "HjjjjjjjjjjjjjiiiiH",
+    "HiiiiiiiiiiiiiiiiiH",
+    "HiiiiiiiiiiiiiiiiiH",
+    "HxixxxxxxxxxxxxxxxH",
+    "HiiiiiiiiiiiiiiiiiH",
+    "HiiiijjjjjjjjjiiiiH",
+    "HiiiijGzGzGzGjiiiiH",
+    "HuiiijjjjjjjjjiiiiH",
+    "HHHHHHHHHHHHHHHHHHH"
+  ],
+  "buildings": [],
+  "warps": [
+    {
+      "x": 17,
+      "y": 1,
+      "to": "ark1",
+      "tx": 16,
+      "ty": 1,
+      "dir": "left"
+    },
+    {
+      "x": 1,
+      "y": 12,
+      "to": "ark3",
+      "tx": 2,
+      "ty": 8,
+      "dir": "right"
+    }
+  ],
+  "signs": [
+    {
+      "x": 5,
+      "y": 5,
+      "lines": [
+        "(동물 우리) 정결한 짐승은 일곱 쌍씩, 그렇지 않은 짐승은 한 쌍씩.",
+        "(창세기 7:2)"
+      ]
+    },
+    {
+      "x": 9,
+      "y": 12,
+      "lines": [
+        "(동물 우리) 양들이 꾸벅꾸벅 졸고 있다.",
+        "비가 사십 일 동안 땅에 쏟아졌대. (창세기 7:12)"
+      ]
+    }
+  ],
+  "npcs": [
+    {
+      "id": "tr_ark_seojun",
+      "look": "sol",
+      "x": 14,
+      "y": 4,
+      "dir": "right",
+      "sight": 2,
+      "lines": [
+        "동물칸에 온 걸 환영해! 먼저 나랑 한 판!"
+      ],
+      "battle": {
+        "flag": "beat_tr_ark_seojun",
+        "name": "서준",
+        "title": "해설단",
+        "minor": true,
+        "scope": "genesis",
+        "bg": "indoor",
+        "qBoost": 1,
+        "team": [
+          {
+            "id": "sparrow1",
+            "level": 6
+          },
+          {
+            "id": "fig1",
+            "level": 6
+          }
+        ],
+        "win": [
+          "대단해! 그럼 말씀 문도 열 수 있겠다."
+        ],
+        "reward": {
+          "bread": 1
+        },
+        "beaten": [
+          "말씀 문은 왼쪽 끝에 있어."
+        ]
+      }
+    },
+    {
+      "id": "tr_ark_yerin",
+      "look": "kid",
+      "x": 2,
+      "y": 6,
+      "dir": "down",
+      "sight": 1,
+      "lines": [
+        "말씀 문 앞은 내가 지킨다! 덤벼!"
+      ],
+      "battle": {
+        "flag": "beat_tr_ark_yerin",
+        "name": "예린",
+        "title": "해설단",
+        "minor": true,
+        "scope": "genesis",
+        "bg": "indoor",
+        "qBoost": 1,
+        "team": [
+          {
+            "id": "star1",
+            "level": 6
+          },
+          {
+            "id": "dove1",
+            "level": 7
+          }
+        ],
+        "win": [
+          "으앙, 문 열어 줄게… 아니, 문은 네가 직접 열어야 해!"
+        ],
+        "reward": {
+          "lamp": 1
+        },
+        "beaten": [
+          "말씀 문 너머 계단으로 가면 꼭대기 층이야."
+        ]
+      }
+    }
+  ],
+  "obstacles": [
+    {
+      "x": 2,
+      "y": 8,
+      "kind": "gate",
+      "flag": "obs_ark2_gate",
+      "scope": "genesis",
+      "level": 3,
+      "count": 3,
+      "lines": [
+        "두꺼운 나무 문이 닫혀 있다.",
+        "문 가운데 펼친 성경이 새겨져 있다. 「말씀 문」"
+      ],
+      "solved": [
+        "말씀 문이 삐걱 소리를 내며 열렸다!",
+        "꼭대기 층으로 가는 계단이 보인다."
+      ]
+    }
+  ],
+  "items": [
+    {
+      "x": 17,
+      "y": 9,
+      "item": "card",
+      "n": 2,
+      "flag": "item_ark2_1"
+    }
+  ]
+}

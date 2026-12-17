@@ -1,0 +1,271 @@
+{
+  "id": "route2",
+  "name": "금강 수변길",
+  "music": "field",
+  "start": {
+    "x": 1,
+    "y": 6,
+    "dir": "right"
+  },
+  "ground": [
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "T.............******T******............T",
+    "T.T*******.T.....:::::::.......T.......T",
+    "T..*******.......:**T**:...T...........T",
+    "T..*******.......:**T**:............T..T",
+    "T.S..............:**T**:...............T",
+    ":::::::::::::::::::::::::::::::::::....T",
+    "T...................h............S:....T",
+    "T.....T......T......T........T....:....T",
+    "T...................T....T........:....T",
+    "T^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^/^^^^T",
+    "T^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^/^^^^T",
+    "T.T.............T............T....:..T.T",
+    "T.............L...B..T....L.......:....T",
+    "T.::::::::::::::::::::::::::::::::::::::",
+    "T..RRRRRRRRRR...........RRRRRRRR.......T",
+    "T..RRRRRRRRRR...........RRRRRRRR.......T",
+    "T~~~~~~~~~k~~~~~~~~~~~~~~~~~~~~~~~~~~~~T",
+    "T~~~~~~~~~k~~~~~~~~~~~~~~~~~~~~~~~~~~~~T",
+    "T~~~~~~~~~k~~~~~~~~~~~~~~~~~~~~~~~~~~~~T",
+    "T~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~T",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT"
+  ],
+  "buildings": [],
+  "warps": [
+    {
+      "x": 0,
+      "y": 6,
+      "to": "lakepark",
+      "tx": 32,
+      "ty": 11,
+      "dir": "left"
+    },
+    {
+      "x": 39,
+      "y": 14,
+      "to": "geumgang",
+      "tx": 1,
+      "ty": 5,
+      "dir": "right"
+    }
+  ],
+  "signs": [
+    {
+      "x": 2,
+      "y": 5,
+      "lines": [
+        "금강 수변길",
+        "← 세종호수공원 · 금강변 →"
+      ]
+    },
+    {
+      "x": 33,
+      "y": 7,
+      "lines": [
+        "↓ 계단을 내려가면 강변길이에요.",
+        "강가 갈대숲에는 로고스가 숨어 있어요."
+      ]
+    }
+  ],
+  "npcs": [
+    {
+      "id": "fisher",
+      "look": "worker",
+      "x": 11,
+      "y": 16,
+      "dir": "down",
+      "lines": [
+        "쉿, 물고기 놀란다. 허허.",
+        "예수님은 제자들을 사람을 낚는 어부가 되게 하신다고 하셨지. (마태복음 4:19)"
+      ]
+    },
+    {
+      "id": "tr_r2_jiwoo",
+      "look": "student",
+      "x": 12,
+      "y": 4,
+      "dir": "down",
+      "sight": 2,
+      "lines": [
+        "뛰다가 잠깐 쉬는 중! 몸풀기 대결 어때?"
+      ],
+      "battle": {
+        "flag": "beat_tr_r2_jiwoo",
+        "name": "지우",
+        "title": "조깅하는 형",
+        "minor": true,
+        "scope": "all",
+        "fallback": "genesis",
+        "bg": "garden",
+        "qBoost": 1,
+        "team": [
+          {
+            "id": "sparrow1",
+            "level": 6
+          },
+          {
+            "id": "star1",
+            "level": 6
+          }
+        ],
+        "win": [
+          "헉헉, 졌다! 체력보다 말씀력이 더 세구나."
+        ],
+        "reward": {
+          "bread": 1
+        },
+        "beaten": [
+          "나무 줄 위쪽 수풀로 돌아가면 길이 이어져."
+        ]
+      }
+    },
+    {
+      "id": "tr_r2_dana",
+      "look": "kid",
+      "x": 23,
+      "y": 8,
+      "dir": "up",
+      "sight": 2,
+      "lines": [
+        "찾았다! 다나랑 대결하자!"
+      ],
+      "battle": {
+        "flag": "beat_tr_r2_dana",
+        "name": "다나",
+        "title": "꼬마 탐험가",
+        "minor": true,
+        "scope": "all",
+        "fallback": "genesis",
+        "bg": "garden",
+        "qBoost": 1,
+        "team": [
+          {
+            "id": "fig1",
+            "level": 7
+          }
+        ],
+        "win": [
+          "우와, {elder} 진짜 잘한다!"
+        ],
+        "reward": {
+          "card": 1
+        },
+        "beaten": [
+          "오른쪽 계단으로 내려가면 강변길이야."
+        ]
+      }
+    },
+    {
+      "id": "tr_r2_sejin",
+      "look": "guard",
+      "x": 28,
+      "y": 13,
+      "dir": "down",
+      "sight": 1,
+      "lines": [
+        "금강 자전거길 달리다 왔어! 출애굽기 좀 알아?"
+      ],
+      "battle": {
+        "flag": "beat_tr_r2_sejin",
+        "name": "세진",
+        "title": "자전거 동호회",
+        "minor": true,
+        "scope": "exodus",
+        "fallback": "genesis",
+        "bg": "river",
+        "qBoost": 1,
+        "team": [
+          {
+            "id": "wave1",
+            "level": 7
+          },
+          {
+            "id": "manna1",
+            "level": 7
+          }
+        ],
+        "win": [
+          "좋아, 금강변 리더랑도 해 볼 만하겠어!"
+        ],
+        "reward": {
+          "bread": 1
+        },
+        "beaten": [
+          "금강변 카누 체험관의 도윤 코치는 출애굽기 박사야."
+        ]
+      }
+    },
+    {
+      "id": "tr_r2_ok",
+      "look": "grandma",
+      "x": 6,
+      "y": 13,
+      "dir": "down",
+      "sight": 2,
+      "lines": [
+        "갈대밭 구경 왔니? 할머니랑 한 판 해 볼까?"
+      ],
+      "battle": {
+        "flag": "beat_tr_r2_ok",
+        "name": "옥순",
+        "title": "산책 할머니",
+        "minor": true,
+        "scope": "all",
+        "fallback": "genesis",
+        "bg": "garden",
+        "qBoost": 1,
+        "team": [
+          {
+            "id": "sheep1",
+            "level": 8
+          }
+        ],
+        "win": [
+          "호호, 똘똘하구나!"
+        ],
+        "reward": {
+          "oil": 1
+        },
+        "beaten": [
+          "갈대밭엔 로고스가 많단다. 조심하렴."
+        ]
+      }
+    }
+  ],
+  "obstacles": [
+    {
+      "x": 20,
+      "y": 6,
+      "kind": "rock",
+      "flag": "obs_route2_rock",
+      "scope": "genesis",
+      "level": 3,
+      "count": 2,
+      "lines": [
+        "커다란 바위가 길을 막고 있다.",
+        "{pet|이/가} 바위를 밀어 보려고 힘을 모으고 있다!"
+      ],
+      "solved": [
+        "{pet|이/가} 말씀의 힘으로 바위를 굴려 냈다!",
+        "호수공원 쪽으로 가는 지름길이 열렸다!"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "x": 38,
+      "y": 2,
+      "item": "lamp",
+      "n": 1,
+      "flag": "item_route2_1"
+    },
+    {
+      "x": 10,
+      "y": 19,
+      "item": "card",
+      "n": 2,
+      "flag": "item_route2_2"
+    }
+  ]
+}

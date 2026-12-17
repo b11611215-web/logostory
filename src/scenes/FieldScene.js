@@ -6,19 +6,23 @@ import { BUILDINGS } from '../art/structures.js';
 import { Controls } from '../systems/controls.js';
 import { DialogBox } from '../systems/dialog.js';
 import { addText, drawPanel } from '../systems/ui.js';
-import { state, leadPet, markSeen, markCaught } from '../systems/state.js';
+import { state, leadPet, markSeen, markCaught, playerTex } from '../systems/state.js';
 import { healParty, rand } from '../systems/party.js';
-import { count, addItem, CARD_REFILL } from '../systems/items.js';
+import { wildDifficulty } from '../systems/quiz.js';
+import { count, addItem, CARD_REFILL, ITEMS } from '../systems/items.js';
 import { saveGame } from '../systems/save.js';
 import { KEY } from '../systems/touch.js';
 import { josa } from '../systems/text.js';
 import { cond, giveBadge, BADGES } from '../systems/story.js';
 import { playMusic, stopMusic, playJingle, sfx } from '../systems/audio.js';
+import { SETTINGS } from '../systems/settings.js';
+import { View3D, threeReady } from '../world/view3d.js';
 
 const VEC = { down: [0, 1], up: [0, -1], left: [-1, 0], right: [1, 0] };
 const OPP = { down: 'up', up: 'down', left: 'right', right: 'left' };
 const ROW = { down: 0, up: 1, left: 2, right: 2 };
 const key = (x, y) => x + ',' + y;
+const FRONT_H = 6; // 수풀 덮개 높이 (BootScene과 같아야 함)
 const dirOf = (dx, dy) => (dx > 0 ? 'right' : dx < 0 ? 'left' : dy > 0 ? 'down' : dy < 0 ? 'up' : null);
 
 export class FieldScene extends Phaser.Scene {
@@ -37,7 +41,9 @@ export class FieldScene extends Phaser.Scene {
     this.grass = Array.from({ length: this.H }, () => Array(this.W).fill(false));
     this.interact = new Map();
     this.warps = new Map();
+    this.doors = new Map();   // 건물 문 (드나들 때 열리는 문짝)
     this.npcs = [];
+    this.groundShadows = [];   // 건물 그림자 (3D 땅 그림에도 씀)
     this.move = null;
     this.locked = false;
     this.wasMoving = false;
@@ -48,11 +54,20 @@ export class FieldScene extends Phaser.Scene {
     for (const s of this.md.signs || []) this.interact.set(key(s.x, s.y), { lines: s.lines });
     for (const w of this.md.warps || []) this.warps.set(key(w.x, w.y), w);
     for (const n of this.md.npcs || []) if (cond(n.showIf)) this.addNpc(n);
+    this.buildObstacles();
+    this.buildPickups();
 
     // 주인공
     const sp = this.spawn.x !== undefined ? this.spawn : (this.md.start || { x: 1, y: 1, dir: 'down' });
-    this.player = this.makeWalker('chr_player', 'chr', sp.x, sp.y, sp.dir || 'down');
+    this.player = this.makeWalker(playerTex(), 'chr', sp.x, sp.y, sp.dir || 'down');
     this.player.spr.setDepth(this.player.spr.y + 0.5);
+    // 건물에서 막 나왔으면: 등 뒤의 문이 열려 있다가 닫힘
+    const backDoor = this.spawn.x !== undefined && this.doors.get(key(sp.x, sp.y - 1));
+    if (backDoor) {
+      backDoor.parts.forEach((o) => o.setVisible(true));
+      backDoor.opening = true; backDoor.set(1);
+      this.time.delayedCall(320, () => { if (backDoor.opening && !this.move) this.animDoor(backDoor, false, 280); });
+    }
 
     // 따라오는 로고스
     this.follower = null;
@@ -60,7 +75,17 @@ export class FieldScene extends Phaser.Scene {
 
     // 카메라
     const cam = this.cameras.main;
-    cam.setBackgroundColor('#14141c');
+    this.view = null;
+    if (SETTINGS.view3d && threeReady()) {
+      // 3D: 걷는 화면은 아래에 깔린 3D 캔버스가 그리고, Phaser는 대화창 같은 화면 글씨만 그림
+      try {
+        this.view = new View3D(this);
+        cam.transparent = true;
+        this.events.on('render', this.render3d, this);
+        this.events.once('shutdown', () => { this.events.off('render', this.render3d, this); this.view?.destroy(); this.view = null; });
+      } catch (e) { console.warn('3D 화면을 만들지 못해 2D로 할게요', e); this.view = null; }
+    }
+    if (!this.view) cam.setBackgroundColor('#14141c');
     const mw = this.W * TILE, mh = this.H * TILE;
     if (mw <= WIDTH && mh <= HEIGHT) cam.centerOn(mw / 2, mh / 2);
     else {
@@ -76,7 +101,15 @@ export class FieldScene extends Phaser.Scene {
       this.controls.reset();
       if (data && data.starter) this.onStarterChosen();
       if (data && data.battle) this.onBattleEnd(data.battle);
-      if (data && data.menu) { this.refreshFollower(); this.locked = false; }
+      if (data && data.menu) {
+        this.refreshFollower(); this.locked = false;
+        // 설정에서 2D/3D를 바꿨으면 지금 자리에서 다시 그림
+        if (!!this.view !== !!(SETTINGS.view3d && threeReady())) {
+          const p = this.player;
+          this.scene.restart({ map: this.mapId, x: p.tx, y: p.ty, dir: p.dir });
+        }
+      }
+      if (data && data.quiz) this.onQuizDone(data.quiz);
     };
     this.events.on('resume', onResume);
     this.events.once('shutdown', () => this.events.off('resume', onResume));
@@ -93,45 +126,95 @@ export class FieldScene extends Phaser.Scene {
 
   // ---------- 맵 만들기 ----------
   buildGround() {
+    const G = this.md.ground;
+    const at = (x, y) => (y < 0 || y >= this.H || x < 0 || x >= this.W ? null : G[y][x]);
     const data = [];
     for (let y = 0; y < this.H; y++) {
       const row = [];
       for (let x = 0; x < this.W; x++) {
-        const ch = this.md.ground[y][x];
+        const ch = G[y][x];
         let L = LEGEND[ch];
         if (!L) { console.warn(`[맵] ${this.mapId} (${x},${y})의 '${ch}'는 모르는 글자예요.`); L = LEGEND['.']; }
         let tile = L.tile;
         if (L.variant && ((x * 73856093) ^ (y * 19349663)) % 7 === 0) tile = T.GRASS2;
+        if (L.cliff) tile = this.cliffTile(at, x, y);
         row.push(tile);
         this.solid[y][x] = !!L.solid;
         this.grass[y][x] = !!L.grass;
         if (L.deco) {
           this.add.image(x * TILE + 8, (y + 1) * TILE, 'deco_' + L.deco).setOrigin(0.5, 1).setDepth((y + 1) * TILE);
         }
+        // 수풀·억새: 아랫부분을 한 번 더 덮어서 서 있는 캐릭터의 발이 풀에 묻혀 보이게
+        if (tile === T.TALL || tile === T.REED) {
+          this.add.image(x * TILE, y * TILE + 16 - FRONT_H, tile === T.TALL ? 'front_tall' : 'front_reed')
+            .setOrigin(0).setDepth((y + 1) * TILE + 0.7);
+        }
       }
       data.push(row);
     }
+    this.tileData = data; this.atGround = at;   // 3D 화면이 땅 그림을 만들 때 씀
     const map = this.make.tilemap({ data, tileWidth: TILE, tileHeight: TILE });
     const ts = map.addTilesetImage('tiles', 'tiles', TILE, TILE, 0, 0);
     map.createLayer(0, ts, 0, 0).setDepth(-1);
+    this.shadeGround(at);
+  }
+
+  // 절벽 칸 모양 고르기: 맨 윗줄인지(풀 끝이 보임), 왼쪽·오른쪽 끝인지
+  cliffTile(at, x, y) {
+    const isFace = (c) => c === '^' || c === '/' || c === null;
+    const top = at(x, y - 1) !== '^';
+    const l = !isFace(at(x - 1, y)), r = !isFace(at(x + 1, y));
+    if (top) return l ? T.CLIFF_L : r ? T.CLIFF_R : T.CLIFF;
+    return l ? T.CLIFF2_L : r ? T.CLIFF2_R : T.CLIFF2;
+  }
+
+  // 높낮이 그림자: 인도 턱, 차도 그늘, 생울타리·화단 옆면, 연못 둑, 절벽 아래 그늘
+  shadeGround(at, g = this.add.graphics().setDepth(-0.9)) {
+    const ROAD = '=-c', WALK = '#', S = TILE;
+    for (let y = 0; y < this.H; y++) for (let x = 0; x < this.W; x++) {
+      const ch = at(x, y), up = at(x, y - 1), dn = at(x, y + 1);
+      const X = x * S, Y = y * S;
+      const rect = (col, a, rx, ry, rw, rh) => g.fillStyle(col, a).fillRect(X + rx, Y + ry, rw, rh);
+      if (ROAD.includes(ch) && up && WALK.includes(up)) rect(0x000000, 0.2, 0, 0, 16, 3);
+      if (WALK.includes(ch) && dn && ROAD.includes(dn)) { rect(0x9c8d7c, 1, 0, 13, 16, 3); rect(0xf2e6d4, 1, 0, 12, 16, 1); }
+      if (WALK.includes(ch) && up && ROAD.includes(up)) rect(0x8f8070, 1, 0, 0, 16, 1);
+      if (ch === 'h' && dn !== 'h') { rect(0x2a6328, 1, 0, 11, 16, 5); rect(0x1d4a1f, 1, 0, 15, 16, 1); rect(0x5aae4f, 1, 0, 10, 16, 1); }
+      if (ch === 'f' && dn !== 'f') rect(0x6e6e6e, 1, 0, 13, 16, 3);
+      if ((ch === '~' || ch === 'K') && up !== '~' && up !== 'K') { rect(0x1f4f88, 0.55, 0, 0, 16, 4); rect(0xffffff, 0.35, 0, 4, 16, 1); }
+      if ((ch === '~' || ch === 'K') && at(x - 1, y) !== '~' && at(x - 1, y) !== 'K') rect(0x1f4f88, 0.35, 0, 0, 2, 16);
+      if (up === '^' && ch !== '^' && ch !== '/') rect(0x000000, 0.18, 0, 0, 16, 3);
+    }
   }
 
   buildBuildings() {
     for (const b of this.md.buildings || []) {
       const def = BUILDINGS[b.type];
       const bottom = (b.y + def.h) * TILE;
-      this.add.image(b.x * TILE, b.y * TILE, 'bld_' + (b.texture || b.type)).setOrigin(0).setDepth(bottom);
+      const rise = def.rise || 0;
+      const top = b.y * TILE - rise;
+      const bldImg = this.add.image(b.x * TILE, top, 'bld_' + (b.texture || b.type), '__BASE').setOrigin(0).setDepth(bottom)   // __BASE: 그림 전체 (문짝 조각이 아니라)
+        .setData('bld3d', { x: b.x, y: b.y, h: def.h, rise, roof: def.roof || 0 });   // 3D 화면에서 상자로 바꿀 때 씀
+      // 오른쪽 바닥에 드리운 그림자
+      const rx = (b.x + def.w) * TILE;
+      const shade = [{ x: rx, y: top + 8 }, { x: rx + 8, y: top + 16 }, { x: rx + 8, y: bottom }, { x: rx, y: bottom }];
+      this.add.graphics().setDepth(-0.6).fillStyle(0x000000, 0.16).fillPoints(shade, true);
+      (this.groundShadows ||= []).push(shade);
       for (const lb of def.labels || []) {
-        addText(this, b.x * TILE + lb.x, b.y * TILE + lb.y, lb.text.replace('{num}', b.num || ''), { color: lb.color })
-          .setOrigin(0.5).setDepth(bottom + 0.1);
+        addText(this, b.x * TILE + lb.x, top + lb.y, lb.text.replace('{num}', b.num || ''), { color: lb.color })
+          .setOrigin(0.5).setDepth(bottom + 0.1).setData('bldLabel', { front: bottom });
       }
-      for (let y = b.y; y < b.y + def.h; y++) for (let x = b.x; x < b.x + def.w; x++) this.solid[y][x] = true;
+      // 지붕이 위 칸을 완전히 덮으면 그 칸도 못 지나가게 (뒤로 들어가 아예 안 보이는 일 방지)
+      const hidden = Math.floor(rise / TILE);
+      for (let y = Math.max(0, b.y - hidden); y < b.y + def.h; y++) for (let x = b.x; x < b.x + def.w; x++) this.solid[y][x] = true;
 
-      if (def.door) {
-        const dx = b.x + def.door[0], dy = b.y + def.door[1];
+      const door = b.door || def.door;   // 맵에서 문 위치를 따로 정할 수도 있음
+      if (door) {
+        const dx = b.x + door[0], dy = b.y + door[1];
         if (b.warp) {
           this.solid[dy][dx] = false;
           this.warps.set(key(dx, dy), { to: b.warp.to, tx: b.warp.x, ty: b.warp.y, dir: b.warp.dir });
+          if (def.doorRect && def.doorStyle === 'swing') bldImg.data.get('bld3d').hole = def.doorRect;   // 3D 앞면에서 문 자리를 뚫음
+          if (def.doorRect) this.doors.set(key(dx, dy), this.makeDoor('bld_' + (b.texture || b.type), b.x * TILE, top, bottom, def.doorRect, def.doorStyle));
         } else if (b.doorLines) this.interact.set(key(dx, dy), { lines: b.doorLines });
       } else if (b.doorLines) {
         for (let x = b.x; x < b.x + def.w; x++) this.interact.set(key(x, b.y + def.h - 1), { lines: b.doorLines });
@@ -139,9 +222,73 @@ export class FieldScene extends Phaser.Scene {
     }
   }
 
+  // 문: 건물 그림 속 문짝을 두 쪽으로 잘라 겹쳐 두고, 드나들 때 열림 (뒤에는 어두운 안쪽)
+  //   style 'slide' 자동문: 양옆으로 밀려 들어감 / 'swing' 여닫이문: 경첩(바깥쪽 끝)을 축으로 안쪽으로 젖혀짐
+  makeDoor(texKey, bx, top, bottom, [rx, ry, rw, rh], style = 'slide') {
+    if (!this.textures.exists('door_dark')) {
+      const t = this.textures.createCanvas('door_dark', 4, 8), x = t.getContext();
+      x.fillStyle = '#26222e'; x.fillRect(0, 0, 4, 8);
+      x.fillStyle = '#3e3646'; x.fillRect(0, 6, 4, 2);   // 안쪽 바닥
+      t.refresh();
+    }
+    const tex = this.textures.get(texKey), hw = Math.floor(rw / 2), fl = 'doorL_' + rx, fr = 'doorR_' + rx;
+    if (!tex.has(fl)) { tex.add(fl, 0, rx, ry, hw, rh); tex.add(fr, 0, rx + hw, ry, rw - hw, rh); }
+    const X = bx + rx, Y = top + ry, d = bottom + 0.05;
+    // z: 3D에서 건물 앞면보다 얼마나 앞(+)·안쪽(-)에 둘지. 여닫이문은 안쪽 어둠을 문 깊이만큼 들여 놓음
+    const on = (o, z, z3 = z) => o.setOrigin(o.originX, 0).setDepth(d + z).setData('bldLabel', { front: bottom, z: z3 }).setVisible(false);
+    const dark = on(this.add.image(X, Y, 'door_dark').setOrigin(0, 0).setDisplaySize(rw, rh), 0.2, style === 'swing' ? -9 : 0.2);
+    const L = on(this.add.image(X, Y, texKey, fl).setOrigin(0, 0), 0.4);
+    const R = on(this.add.image(X + rw, Y, texKey, fr).setOrigin(1, 0), 0.4);
+    const door = { parts: [dark, L, R], L, R, k: 0, tween: null, style };
+    if (style === 'swing') {
+      // 여닫이문은 늘 보이게 둠 (3D에서는 건물 앞면의 문 자리를 뚫어 두고 이 문짝이 그 자리를 채움)
+      L.setData('swing', { side: 'L', a: 0 }); R.setData('swing', { side: 'R', a: 0 });
+      door.parts.forEach((o) => o.setVisible(true));
+    }
+    door.set = (k) => {
+      door.k = k;
+      if (style === 'swing') {
+        // 안쪽으로 젖혀질수록 앞에서 보면 좁아지고 그늘이 져서 어두워짐 (3D에서는 문짝을 진짜로 돌림)
+        const a = k * 1.4, sc = Math.max(0.12, Math.cos(a));
+        const g = Math.round(255 * (1 - 0.45 * k)), tint = (g << 16) | (g << 8) | g;
+        for (const o of [L, R]) { o.data.get('swing').a = a; o.setScale(sc, 1).setTint(tint).setVisible(true); }
+      } else {
+        L.setScale(1 - k, 1); R.setScale(1 - k, 1);
+        L.setVisible(k < 0.97); R.setVisible(k < 0.97);
+      }
+    };
+    return door;
+  }
+
+  // 문 앞 칸으로 다가가면(위로 걸을 때) 미리 열리고, 문에서 멀어지면 닫힘
+  doorsFor(tx, ty, dir) {
+    const want = this.doors.get(key(tx, ty)) || (dir === 'up' && this.doors.get(key(tx, ty - 1)));
+    for (const d of this.doors.values()) {
+      const open = d === want;
+      if (open === d.opening) continue;
+      if (open) sfx('door');
+      this.animDoor(d, open, open ? 220 : 280);
+    }
+  }
+
+  // 문 열기(open=true)·닫기. 닫히고 나면 문짝을 숨겨서 건물 그림 그대로 보이게
+  animDoor(door, open, ms = 200) {
+    door.tween?.stop();
+    door.opening = open;
+    door.parts.forEach((o) => o.setVisible(true));
+    const set = door.set;
+    set(door.k);
+    door.tween = this.tweens.addCounter({
+      from: door.k, to: open ? 1 : 0, duration: ms * Math.abs((open ? 1 : 0) - door.k), ease: 'Sine.easeInOut',
+      onUpdate: (tw) => set(tw.getValue()),
+      onComplete: () => { door.tween = null; if (!open && door.style !== 'swing') door.parts.forEach((o) => o.setVisible(false)); },
+    });
+  }
+
   // ---------- 걷는 캐릭터 ----------
   makeWalker(tex, kind, tx, ty, dir) {
     const w = { spr: this.add.sprite(0, 0, tex, 0).setOrigin(0.5, 1), kind, tx, ty, dir, step: 0 };
+    w.shadow = this.add.image(0, 0, 'deco_shadow').setDepth(-0.5);
     this.place(w, tx, ty);
     this.setFrame(w, 0);
     return w;
@@ -150,6 +297,7 @@ export class FieldScene extends Phaser.Scene {
   place(w, fx, fy) {
     w.spr.setPosition(Math.round(fx * TILE + 8), Math.round(fy * TILE + TILE));
     w.spr.setDepth(w.spr.y + (w === this.player ? 0.5 : w.kind === 'pet' ? 0.2 : 0));
+    w.shadow?.setPosition(w.spr.x, w.spr.y);
   }
 
   setFrame(w, f) {
@@ -180,6 +328,11 @@ export class FieldScene extends Phaser.Scene {
     let fx = p.tx - dx, fy = p.ty - dy;
     if (fx < 0 || fy < 0 || fx >= this.W || fy >= this.H || this.solid[fy][fx] || this.npcAt(fx, fy)) { fx = p.tx; fy = p.ty; }
     this.follower = this.makeWalker('pet_' + leadPet().species, 'pet', fx, fy, p.dir);
+  }
+
+  // 3D 화면 그리기 (Phaser가 한 프레임을 다 그린 뒤, 다른 장면에 가려져 멈춰 있을 때는 쉼)
+  render3d() {
+    if (this.view && !this.sys.isPaused()) this.view.render();
   }
 
   // ---------- 매 프레임 ----------
@@ -214,10 +367,14 @@ export class FieldScene extends Phaser.Scene {
     p.dir = dir;
     const [dx, dy] = VEC[dir];
     const nx = p.tx + dx, ny = p.ty + dy;
-    if (this.isBlocked(nx, ny)) { this.setFrame(p, 0); return false; }
+    // 턱: 아래쪽으로만 뛰어내릴 수 있음 (한 칸 건너뜀)
+    const ledge = dir === 'down' && this.isLedge(nx, ny) && !this.isBlocked(nx, ny + 1);
+    if (!ledge && this.isBlocked(nx, ny)) { this.setFrame(p, 0); return false; }
 
-    this.move = { fx: p.tx, fy: p.ty, t: 0, dur: this.controls.holdB ? RUN_MS : WALK_MS };
-    p.tx = nx; p.ty = ny; p.step ^= 1;
+    this.move = { fx: p.tx, fy: p.ty, t: 0, dur: ledge ? 420 : this.controls.holdB ? RUN_MS : WALK_MS, hop: ledge };
+    if (ledge) sfx('jump');
+    p.tx = nx; p.ty = ledge ? ny + 1 : ny; p.step ^= 1;
+    this.doorsFor(p.tx, p.ty, dir);
 
     const f = this.follower;
     if (f) {
@@ -237,9 +394,11 @@ export class FieldScene extends Phaser.Scene {
     const k = Math.min(1, m.t / m.dur);
     this.place(p, m.fx + (p.tx - m.fx) * k, m.fy + (p.ty - m.fy) * k);
     this.setFrame(p, k < 0.5 ? (p.step ? 1 : 2) : 0);
+    if (m.hop) p.spr.y -= Math.round(Math.sin(Math.PI * k) * 10);      // 턱을 뛰어넘는 포물선
     if (f && f.moving) {
       this.place(f, f.fx + (f.tx - f.fx) * k, f.fy + (f.ty - f.fy) * k);
       this.setFrame(f, k < 0.5 ? 1 : 0);
+      if (Math.abs(f.ty - f.fy) === 2) f.spr.y -= Math.round(Math.sin(Math.PI * k) * 10);
     }
     if (k >= 1) {
       this.move = null;
@@ -253,7 +412,132 @@ export class FieldScene extends Phaser.Scene {
     const p = this.player;
     const w = this.warps.get(key(p.tx, p.ty));
     if (w) { this.doWarp(w); return; }
+    if (this.checkSight()) return;
     if (this.grass[p.ty][p.tx]) this.onGrassStep();
+  }
+
+  isLedge(x, y) {
+    return x >= 0 && y >= 0 && x < this.W && y < this.H && this.md.ground[y][x] === '_';
+  }
+
+  // ---------- 길 위의 상대: 눈이 마주치면 "!" 하고 다가와 대결 ----------
+  checkSight() {
+    if (!leadPet()) return false;
+    const p = this.player;
+    for (const npc of this.npcs) {
+      const d = npc.data, b = d.battle;
+      if (!d.sight || !b || state.flags[b.flag] || (b.if && !cond(b.if))) continue;
+      const [dx, dy] = VEC[npc.dir];
+      for (let k = 1; k <= d.sight; k++) {
+        const x = npc.tx + dx * k, y = npc.ty + dy * k;
+        if (x === p.tx && y === p.ty) { this.spotted(npc, k - 1); return true; }
+        if (this.isBlocked(x, y) || (this.follower && this.follower.tx === x && this.follower.ty === y && k < d.sight)) break;
+      }
+    }
+    return false;
+  }
+
+  spotted(npc, steps) {
+    this.locked = true;
+    this.setFrame(this.player, 0);
+    if (this.follower) this.setFrame(this.follower, 0);
+    sfx('encounter');
+    const mark = addText(this, npc.spr.x, npc.spr.y - 22, '!', { size: 16, color: '#e04848', stroke: '#ffffff', strokeThickness: 3 })
+      .setOrigin(0.5).setDepth(4500);
+    this.tweens.add({ targets: mark, y: mark.y - 4, duration: 120, yoyo: true });
+    this.time.delayedCall(650, () => {
+      mark.destroy();
+      this.walkNpc(npc, steps, () => {
+        this.player.dir = OPP[npc.dir]; this.setFrame(this.player, 0);
+        this.locked = false;
+        this.talkTo(npc);
+      });
+    });
+  }
+
+  // NPC를 바라보는 방향으로 steps칸 걷게 함
+  walkNpc(npc, steps, done) {
+    if (steps <= 0) { done(); return; }
+    const [dx, dy] = VEC[npc.dir];
+    const fx = npc.tx, fy = npc.ty;
+    npc.tx += dx; npc.ty += dy; npc.step = (npc.step || 0) ^ 1;
+    this.tweens.addCounter({
+      from: 0, to: 1, duration: WALK_MS,
+      onUpdate: (tw) => {
+        const k = tw.getValue();
+        this.place(npc, fx + dx * k, fy + dy * k);
+        this.setFrame(npc, k < 0.5 ? (npc.step ? 1 : 2) : 0);
+      },
+      onComplete: () => { this.place(npc, npc.tx, npc.ty); this.setFrame(npc, 0); this.walkNpc(npc, steps - 1, done); },
+    });
+  }
+
+  // ---------- 말씀 장애물: 퀴즈를 맞히면 치워짐 ----------
+  buildObstacles() {
+    this.obstacles = new Map();
+    for (const o of this.md.obstacles || []) {
+      if (state.flags[o.flag]) continue;
+      const img = this.add.image(o.x * TILE + 8, (o.y + 1) * TILE, 'deco_' + (o.kind || 'log')).setOrigin(0.5, 1).setDepth((o.y + 1) * TILE);
+      this.solid[o.y][o.x] = true;
+      this.obstacles.set(key(o.x, o.y), { o, img });
+      this.interact.set(key(o.x, o.y), { obstacle: o });
+    }
+  }
+
+  askObstacle(o) {
+    const n = o.count || 1;
+    if (!leadPet()) { this.dialog.show([...(o.lines || []), '로고스와 함께라면 어떻게 해 볼 수 있을 것 같은데…']); return; }
+    this.dialog.show([...(o.lines || []), `(성경 문제 ${n}개를 모두 맞히면 길이 열려요.)`], () => {
+      this.pendingObstacle = o;
+      this.locked = true;
+      this.scene.launch('Quiz', { scope: o.scope || 'all', diff: o.difficulty || 3, count: n, fallback: o.fallback || 'genesis' });
+      this.scene.pause();
+    });
+  }
+
+  onQuizDone(res) {
+    const o = this.pendingObstacle;
+    this.pendingObstacle = null;
+    this.locked = false;
+    if (!o) return;
+    if (!res.ok) {
+      this.dialog.show(res.gaveUp ? ['다음에 다시 도전해 보자.'] : ['아쉽다! 말씀을 조금 더 읽고 다시 와 보자.', '(언제든 다시 도전할 수 있어요.)']);
+      return;
+    }
+    state.flags[o.flag] = true;
+    const ob = this.obstacles.get(key(o.x, o.y));
+    this.obstacles.delete(key(o.x, o.y));
+    this.interact.delete(key(o.x, o.y));
+    this.solid[o.y][o.x] = false;
+    playJingle('heal', this.musicKey());
+    this.tweens.add({ targets: ob.img, alpha: 0, scaleX: 0.3, scaleY: 0.3, angle: 90, duration: 500, onComplete: () => ob.img.destroy() });
+    this.dialog.show(o.solved || ['{pet|이/가} 말씀의 힘으로 길을 열었다!']);
+  }
+
+  // ---------- 선물 상자 ----------
+  buildPickups() {
+    this.pickups = new Map();
+    for (const it of this.md.items || []) {
+      if (state.flags[it.flag]) continue;
+      const img = this.add.image(it.x * TILE + 8, (it.y + 1) * TILE, 'deco_gift').setOrigin(0.5, 1).setDepth((it.y + 1) * TILE);
+      this.tweens.add({ targets: img, y: img.y - 1, duration: 600, yoyo: true, repeat: -1 });
+      this.solid[it.y][it.x] = true;
+      this.pickups.set(key(it.x, it.y), img);
+      this.interact.set(key(it.x, it.y), { pickup: it });
+    }
+  }
+
+  takePickup(it) {
+    const n = it.n || 1;
+    addItem(it.item, n);
+    state.flags[it.flag] = true;
+    this.pickups.get(key(it.x, it.y))?.destroy();
+    this.pickups.delete(key(it.x, it.y));
+    this.interact.delete(key(it.x, it.y));
+    this.solid[it.y][it.x] = false;
+    sfx('select');
+    const me = state.name || '나';
+    this.dialog.show([`${me}${josa(me, '은/는')} 선물 상자에서 ${ITEMS[it.item]?.name || it.item} ${n}개를 찾았다!`]);
   }
 
   // ---------- 수풀에서 야생 로고스 만나기 ----------
@@ -275,8 +559,9 @@ export class FieldScene extends Phaser.Scene {
     const total = r.wild.reduce((s, w) => s + (w.weight || 1), 0);
     let roll = Math.random() * total, pick = r.wild[0];
     for (const w of r.wild) { roll -= w.weight || 1; if (roll < 0) { pick = w; break; } }
+    const level = rand(pick.min, pick.max);
     this.startBattle({
-      wild: pick.id, level: rand(pick.min, pick.max),
+      wild: pick.id, level, diff: wildDifficulty(level),
       scope: r.scope, fallback: r.fallback || 'genesis', bg: r.battleBg,
     });
   }
@@ -370,6 +655,7 @@ export class FieldScene extends Phaser.Scene {
   // 대결이 끝난 라이벌이 자리를 떠남
   walkAway(npc) {
     this.npcs = this.npcs.filter((w) => w !== npc);
+    npc.shadow?.destroy();
     this.tweens.add({ targets: npc.spr, alpha: 0, y: npc.spr.y - 8, duration: 500, onComplete: () => npc.spr.destroy() });
   }
 
@@ -379,6 +665,7 @@ export class FieldScene extends Phaser.Scene {
       const g = w.data.gate;
       if (!g || !cond(g.open) || (w.tx === g.to[0] && w.ty === g.to[1])) continue;
       w.tx = g.to[0]; w.ty = g.to[1]; w.dir = g.to[2] || w.dir;
+      this.tweens.add({ targets: [w.spr, w.shadow], x: w.tx * TILE + 8, duration: 300 });
       this.tweens.add({ targets: w.spr, x: w.tx * TILE + 8, y: (w.ty + 1) * TILE, duration: 300,
         onComplete: () => { this.place(w, w.tx, w.ty); this.setFrame(w, 0); } });
     }
@@ -402,6 +689,17 @@ export class FieldScene extends Phaser.Scene {
   applyNight() {
     this.isNight = !!(this.md.night && cond(this.md.night));
     if (!this.isNight) return;
+    if (this.view) {
+      // 3D: 어둠과 불빛을 3D 화면 안에서 그림 (가로등 머리 불빛 + 땅에 비친 둥근 빛, 데크 바닥 등)
+      const lamps = [], decks = [];
+      for (let y = 0; y < this.H; y++) for (let x = 0; x < this.W; x++) {
+        const ch = this.md.ground[y][x];
+        if (ch === 'L' || ch === 'J') lamps.push([x * TILE + 8, (y + 1) * TILE]);
+        if (ch === 'k' && (x + y) % 3 === 0) decks.push([x * TILE + 8, y * TILE + 8]);
+      }
+      this.view.setNight(lamps, decks);
+      return;
+    }
     const mw = this.W * TILE, mh = this.H * TILE;
     this.add.rectangle(0, 0, mw, mh, 0x0c1638, 0.55).setOrigin(0).setDepth(3000);
     for (let y = 0; y < this.H; y++) for (let x = 0; x < this.W; x++) {
@@ -422,7 +720,7 @@ export class FieldScene extends Phaser.Scene {
 
   doWarp(w) {
     this.locked = true;
-    sfx('door');
+    if (!this.doors.has(key(this.player.tx, this.player.ty))) sfx('door');
     this.cameras.main.fadeOut(220);
     this.cameras.main.once('camerafadeoutcomplete', () => {
       this.scene.restart({ map: w.to, x: w.tx, y: w.ty, dir: w.dir });
@@ -447,6 +745,8 @@ export class FieldScene extends Phaser.Scene {
     }
 
     const it = this.interact.get(key(x, y));
+    if (it?.obstacle) { this.askObstacle(it.obstacle); return; }
+    if (it?.pickup) { this.takePickup(it.pickup); return; }
     if (it) this.dialog.show(it.lines);
   }
 

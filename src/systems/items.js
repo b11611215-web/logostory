@@ -4,7 +4,7 @@ import { maxHp, petHp } from './party.js';
 
 export const ITEMS = {
   card:  { name: '초대 카드',   desc: '야생 로고스를 친구로 초대해요. 상대가 지쳐 있을수록 잘 받아 줘요.' },
-  bread: { name: '보리떡',     desc: '로고스의 HP를 25 회복해요. (오병이어 이야기)' },
+  bread: { name: '보리떡',     desc: '로고스의 HP를 최대 HP의 40%만큼 회복해요. (오병이어 이야기)' },
   lamp:  { name: '지혜의 등불', desc: '전투에서 4지선다·빈칸 문제의 틀린 보기 2개를 지워 줘요.' },
   oil:   { name: '감람유',     desc: '쓰러진 로고스를 HP 절반으로 일으켜 세워요.' },
 };
@@ -23,7 +23,7 @@ export function takeItem(id) {
 export function useBread(p) {
   const hp = petHp(p);
   if (hp <= 0 || hp >= maxHp(p.level) || !takeItem('bread')) return 0;
-  p.hp = Math.min(maxHp(p.level), hp + 25);
+  p.hp = Math.min(maxHp(p.level), hp + Math.max(25, Math.round(maxHp(p.level) * 0.4)));   // 레벨이 높아 HP가 커져도 쓸모 있게
   return p.hp - hp;
 }
 // 감람유: 쓰러진 로고스 일으키기

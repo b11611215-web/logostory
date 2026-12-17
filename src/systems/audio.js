@@ -233,6 +233,7 @@ export function sfx(name) {
   switch (name) {
     case 'blip': if (t - lastBlip < 0.06) return; lastBlip = t; tone('square', 880, 0, 0.025, 0.25); break;
     case 'cursor': tone('square', 1320, 0, 0.03, 0.35); break;
+    case 'jump': slide('square', 330, 880, 0.14, 0.4); break;
     case 'select': tone('square', 990, 0, 0.04, 0.4); tone('square', 1480, 0.05, 0.06, 0.4); break;
     case 'cancel': tone('square', 660, 0, 0.05, 0.35); tone('square', 440, 0.05, 0.06, 0.35); break;
     case 'correct': tone('square', 1047, 0, 0.08); tone('square', 1568, 0.09, 0.18); break;

@@ -34,7 +34,19 @@
     "T..................................T",
     "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT"
   ],
-  "buildings": [],
+  "buildings": [
+    {
+      "type": "canoe",
+      "x": 12,
+      "y": 1,
+      "warp": {
+        "to": "river1",
+        "x": 8,
+        "y": 11,
+        "dir": "up"
+      }
+    }
+  ],
   "signs": [
     {
       "x": 16,
@@ -80,57 +92,6 @@
       ]
     },
     {
-      "id": "doyun",
-      "look": "doyun",
-      "x": 27,
-      "y": 13,
-      "dir": "down",
-      "lines": [
-        "어이! 나는 카누 코치 도윤이야.",
-        "물 위에서는 길을 잃기 쉽지. 하지만 하나님은 바다에도 길을 내셨어!",
-        "출애굽기 말씀으로 한판 겨뤄 볼까?"
-      ],
-      "battle": {
-        "flag": "beat_doyun",
-        "name": "도윤",
-        "title": "리더",
-        "scope": "exodus",
-        "bg": "river",
-        "qBoost": 3,
-        "team": [
-          {
-            "id": "wave1",
-            "level": 11
-          },
-          {
-            "id": "manna1",
-            "level": 11
-          },
-          {
-            "id": "bush1",
-            "level": 12
-          }
-        ],
-        "badge": "exodus",
-        "reward": {
-          "card": 3,
-          "lamp": 1
-        },
-        "lastWords": "떨기불씨, 마지막까지 타올라라!",
-        "retry": [
-          "노를 다시 잡았구나! 출애굽기, 한 번 더 가 보자!"
-        ],
-        "win": [
-          "좋아, 완벽한 항해였어!",
-          "광야에서도 만나를 내려 주신 하나님을 기억해. (출애굽기 16장)"
-        ],
-        "beaten": [
-          "청사로 가는 길이 열렸을 거야.",
-          "정 주무관님은 왕과 사사 이야기를 줄줄 외우신대."
-        ]
-      }
-    },
-    {
       "id": "guard2",
       "look": "guard",
       "x": 34,
@@ -138,7 +99,7 @@
       "dir": "left",
       "lines": [
         "이 자전거길은 정부세종청사로 이어져요.",
-        "카누 코치 도윤에게 「출애굽 배지」를 받아 오세요."
+        "위쪽 「금강 카누 체험관」의 도윤 코치에게 「출애굽 배지」를 받아 오세요."
       ],
       "gate": {
         "open": "badge:exodus",
@@ -190,6 +151,7 @@
       ],
       "battle": {
         "flag": "beat_final",
+        "difficulty": 5,
         "name": "예준",
         "title": "라이벌",
         "scope": "all",
@@ -226,17 +188,17 @@
     {
       "x": 0,
       "y": 5,
-      "to": "lakepark",
-      "tx": 32,
-      "ty": 11,
+      "to": "route2",
+      "tx": 38,
+      "ty": 14,
       "dir": "left"
     },
     {
       "x": 35,
       "y": 18,
-      "to": "govcomplex",
+      "to": "route3",
       "tx": 1,
-      "ty": 18,
+      "ty": 7,
       "dir": "right"
     }
   ]

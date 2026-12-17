@@ -1,509 +1,1826 @@
 {
   "_안내": "성경문제집에서 다루는 내용을 바탕으로 새로 쓴 문항. 문장은 직접 썼고, 근거 장절은 개역개정 기준이에요. 고친 뒤에는 tools/quiz-check.html 로 검사해 보세요.",
+  "_난이도": "difficulty: 1=★ 아주 쉬움(누구나 아는 이야기) · 2=★★ 쉬움 · 3=★★★ 보통 · 4=★★★★ 어려움(이름·장소) · 5=★★★★★ 아주 어려움(숫자·작은 인물·세부 내용)",
   "questions": [
-    { "id": "BK-GEN-01", "scope": "genesis", "type": "choice", "difficulty": 1,
+    {
+      "id": "BK-GEN-01",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 1,
       "question": "하나님이 넷째 날 만드신 것은?",
-      "choices": ["해와 달과 별", "땅의 짐승", "바다와 육지", "새와 물고기"], "answer": "해와 달과 별",
-      "ref": "창세기 1:14-19", "explain": "넷째 날 하늘에 큰 광명과 작은 광명, 별들을 두셨어요." },
-    { "id": "BK-GEN-02", "scope": "genesis", "type": "choice", "difficulty": 1,
+      "choices": [
+        "해와 달과 별",
+        "땅의 짐승",
+        "바다와 육지",
+        "새와 물고기"
+      ],
+      "answer": "해와 달과 별",
+      "ref": "창세기 1:14-19",
+      "explain": "넷째 날 하늘에 큰 광명과 작은 광명, 별들을 두셨어요."
+    },
+    {
+      "id": "BK-GEN-02",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 1,
       "question": "하나님은 첫 사람 아담을 무엇으로 지으셨나요?",
-      "choices": ["땅의 흙", "나무", "돌", "물"], "answer": "땅의 흙",
-      "ref": "창세기 2:7", "explain": "흙으로 지으시고 코에 생기를 불어넣으시니 생령이 되었어요." },
-    { "id": "BK-GEN-03", "scope": "genesis", "type": "blank", "difficulty": 2,
+      "choices": [
+        "땅의 흙",
+        "나무",
+        "돌",
+        "물"
+      ],
+      "answer": "땅의 흙",
+      "ref": "창세기 2:7",
+      "explain": "흙으로 지으시고 코에 생기를 불어넣으시니 생령이 되었어요."
+    },
+    {
+      "id": "BK-GEN-03",
+      "scope": "genesis",
+      "type": "blank",
+      "difficulty": 3,
       "question": "에덴에서 흘러나온 강은 갈라져 ____ 근원이 되었다.",
-      "choices": ["네", "두", "일곱", "열두"], "answer": "네",
-      "ref": "창세기 2:10", "explain": "비손, 기혼, 힛데겔, 유브라데 네 강이에요." },
-    { "id": "BK-GEN-04", "scope": "genesis", "type": "ox", "difficulty": 2,
+      "choices": [
+        "네",
+        "두",
+        "일곱",
+        "열두"
+      ],
+      "answer": "네",
+      "ref": "창세기 2:10",
+      "explain": "비손, 기혼, 힛데겔, 유브라데 네 강이에요."
+    },
+    {
+      "id": "BK-GEN-04",
+      "scope": "genesis",
+      "type": "ox",
+      "difficulty": 3,
       "question": "'하와'라는 이름에는 모든 산 자의 어머니라는 뜻이 있다.",
       "answer": "O",
-      "ref": "창세기 3:20", "explain": "아담은 아내를 모든 산 자의 어머니라는 뜻으로 하와라 불렀어요." },
-    { "id": "BK-GEN-05", "scope": "genesis", "type": "choice", "difficulty": 2,
+      "ref": "창세기 3:20",
+      "explain": "아담은 아내를 모든 산 자의 어머니라는 뜻으로 하와라 불렀어요."
+    },
+    {
+      "id": "BK-GEN-05",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 2,
       "question": "아벨은 양 치는 자였어요. 형 가인은 무슨 일을 했나요?",
-      "choices": ["농사하는 자", "사냥꾼", "대장장이", "어부"], "answer": "농사하는 자",
-      "ref": "창세기 4:2", "explain": "가인은 땅의 소산으로 제물을 드렸어요." },
-    { "id": "BK-GEN-06", "scope": "genesis", "type": "ox", "difficulty": 2,
+      "choices": [
+        "농사하는 자",
+        "사냥꾼",
+        "대장장이",
+        "어부"
+      ],
+      "answer": "농사하는 자",
+      "ref": "창세기 4:2",
+      "explain": "가인은 땅의 소산으로 제물을 드렸어요."
+    },
+    {
+      "id": "BK-GEN-06",
+      "scope": "genesis",
+      "type": "ox",
+      "difficulty": 3,
       "question": "에녹은 하나님과 동행하다가 하나님이 데려가셔서 세상에 있지 않았다.",
       "answer": "O",
-      "ref": "창세기 5:24", "explain": "에녹은 하나님과 동행한 사람으로 기억돼요." },
-    { "id": "BK-GEN-07", "scope": "genesis", "type": "choice", "difficulty": 3,
+      "ref": "창세기 5:24",
+      "explain": "에녹은 하나님과 동행한 사람으로 기억돼요."
+    },
+    {
+      "id": "BK-GEN-07",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 5,
       "question": "성경에 나오는 가장 오래 산 사람 므두셀라는 몇 세까지 살았나요?",
-      "choices": ["969세", "930세", "950세", "777세"], "answer": "969세",
-      "ref": "창세기 5:27", "explain": "930세는 아담, 950세는 노아, 777세는 라멕의 나이예요." },
-    { "id": "BK-GEN-08", "scope": "genesis", "type": "choice", "difficulty": 2,
+      "choices": [
+        "969세",
+        "930세",
+        "950세",
+        "777세"
+      ],
+      "answer": "969세",
+      "ref": "창세기 5:27",
+      "explain": "930세는 아담, 950세는 노아, 777세는 라멕의 나이예요."
+    },
+    {
+      "id": "BK-GEN-08",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 3,
       "question": "다음 중 노아의 세 아들이 아닌 사람은?",
-      "choices": ["가나안", "셈", "함", "야벳"], "answer": "가나안",
-      "ref": "창세기 6:10; 9:18", "explain": "가나안은 노아의 아들 함의 아들이에요." },
-    { "id": "BK-GEN-09", "scope": "genesis", "type": "blank", "difficulty": 1,
+      "choices": [
+        "가나안",
+        "셈",
+        "함",
+        "야벳"
+      ],
+      "answer": "가나안",
+      "ref": "창세기 6:10; 9:18",
+      "explain": "가나안은 노아의 아들 함의 아들이에요."
+    },
+    {
+      "id": "BK-GEN-09",
+      "scope": "genesis",
+      "type": "blank",
+      "difficulty": 2,
       "question": "홍수 때 비가 ____ 일 동안 밤낮으로 땅에 쏟아졌다.",
-      "choices": ["사십", "칠", "백", "삼"], "answer": "사십",
-      "ref": "창세기 7:12", "explain": "사십 주야 동안 비가 내렸어요." },
-    { "id": "BK-GEN-10", "scope": "genesis", "type": "choice", "difficulty": 2,
+      "choices": [
+        "사십",
+        "칠",
+        "백",
+        "삼"
+      ],
+      "answer": "사십",
+      "ref": "창세기 7:12",
+      "explain": "사십 주야 동안 비가 내렸어요."
+    },
+    {
+      "id": "BK-GEN-10",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 3,
       "question": "홍수가 줄어든 뒤 방주가 머문 산은?",
-      "choices": ["아라랏 산", "시내 산", "모리아 산", "갈멜 산"], "answer": "아라랏 산",
-      "ref": "창세기 8:4", "explain": "일곱째 달 열이렛날 방주가 아라랏 산에 머물렀어요." },
-    { "id": "BK-GEN-11", "scope": "genesis", "type": "choice", "difficulty": 3,
+      "choices": [
+        "아라랏 산",
+        "시내 산",
+        "모리아 산",
+        "갈멜 산"
+      ],
+      "answer": "아라랏 산",
+      "ref": "창세기 8:4",
+      "explain": "일곱째 달 열이렛날 방주가 아라랏 산에 머물렀어요."
+    },
+    {
+      "id": "BK-GEN-11",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 4,
       "question": "아브람이 가족과 함께 처음 떠나온 곳은?",
-      "choices": ["갈대아 우르", "애굽", "소돔", "브엘세바"], "answer": "갈대아 우르",
-      "ref": "창세기 11:31", "explain": "데라와 아브람의 가족은 갈대아 우르를 떠나 하란에 머물렀어요." },
-    { "id": "BK-GEN-12", "scope": "genesis", "type": "choice", "difficulty": 3,
+      "choices": [
+        "갈대아 우르",
+        "애굽",
+        "소돔",
+        "브엘세바"
+      ],
+      "answer": "갈대아 우르",
+      "ref": "창세기 11:31",
+      "explain": "데라와 아브람의 가족은 갈대아 우르를 떠나 하란에 머물렀어요."
+    },
+    {
+      "id": "BK-GEN-12",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 5,
       "question": "아브람을 축복하고 그에게서 십분의 일을 받은 살렘 왕은?",
-      "choices": ["멜기세덱", "아비멜렉", "바로", "라반"], "answer": "멜기세덱",
-      "ref": "창세기 14:18-20", "explain": "멜기세덱은 지극히 높으신 하나님의 제사장이었어요." },
-    { "id": "BK-GEN-13", "scope": "genesis", "type": "choice", "difficulty": 2,
+      "choices": [
+        "멜기세덱",
+        "아비멜렉",
+        "바로",
+        "라반"
+      ],
+      "answer": "멜기세덱",
+      "ref": "창세기 14:18-20",
+      "explain": "멜기세덱은 지극히 높으신 하나님의 제사장이었어요."
+    },
+    {
+      "id": "BK-GEN-13",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 3,
       "question": "하나님이 아브라함에게 이삭을 데리고 가라고 하신 땅은?",
-      "choices": ["모리아 땅", "가나안 땅", "미디안 땅", "고센 땅"], "answer": "모리아 땅",
-      "ref": "창세기 22:2", "explain": "아브라함은 모리아 땅의 한 산으로 갔어요." },
-    { "id": "BK-GEN-14", "scope": "genesis", "type": "choice", "difficulty": 1,
+      "choices": [
+        "모리아 땅",
+        "가나안 땅",
+        "미디안 땅",
+        "고센 땅"
+      ],
+      "answer": "모리아 땅",
+      "ref": "창세기 22:2",
+      "explain": "아브라함은 모리아 땅의 한 산으로 갔어요."
+    },
+    {
+      "id": "BK-GEN-14",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 2,
       "question": "이삭의 아내가 된 사람은?",
-      "choices": ["리브가", "라헬", "사라", "레아"], "answer": "리브가",
-      "ref": "창세기 24:67", "explain": "아브라함의 종이 우물가에서 리브가를 만났어요." },
-    { "id": "BK-GEN-15", "scope": "genesis", "type": "choice", "difficulty": 2,
+      "choices": [
+        "리브가",
+        "라헬",
+        "사라",
+        "레아"
+      ],
+      "answer": "리브가",
+      "ref": "창세기 24:67",
+      "explain": "아브라함의 종이 우물가에서 리브가를 만났어요."
+    },
+    {
+      "id": "BK-GEN-15",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 2,
       "question": "형 에서를 피해 떠난 야곱이 찾아간 외삼촌은?",
-      "choices": ["라반", "롯", "이스마엘", "보디발"], "answer": "라반",
-      "ref": "창세기 27:43; 29:13", "explain": "야곱은 하란에 사는 외삼촌 라반의 집에서 지냈어요." },
-    { "id": "BK-GEN-16", "scope": "genesis", "type": "blank", "difficulty": 3,
+      "choices": [
+        "라반",
+        "롯",
+        "이스마엘",
+        "보디발"
+      ],
+      "answer": "라반",
+      "ref": "창세기 27:43; 29:13",
+      "explain": "야곱은 하란에 사는 외삼촌 라반의 집에서 지냈어요."
+    },
+    {
+      "id": "BK-GEN-16",
+      "scope": "genesis",
+      "type": "blank",
+      "difficulty": 5,
       "question": "요셉의 형들은 요셉을 은 ____ 에 상인들에게 팔았다.",
-      "choices": ["이십", "삼십", "오십", "백"], "answer": "이십",
-      "ref": "창세기 37:28", "explain": "가룟 유다가 예수님을 판 값은 은 삼십이었어요. 헷갈리지 마세요!" },
-    { "id": "BK-GEN-17", "scope": "genesis", "type": "choice", "difficulty": 2,
+      "choices": [
+        "이십",
+        "삼십",
+        "오십",
+        "백"
+      ],
+      "answer": "이십",
+      "ref": "창세기 37:28",
+      "explain": "가룟 유다가 예수님을 판 값은 은 삼십이었어요. 헷갈리지 마세요!"
+    },
+    {
+      "id": "BK-GEN-17",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 2,
       "question": "요셉과 같은 어머니 라헬에게서 태어난 동생은?",
-      "choices": ["베냐민", "유다", "르우벤", "레위"], "answer": "베냐민",
-      "ref": "창세기 35:18, 24", "explain": "라헬은 베냐민을 낳다가 세상을 떠났어요." },
-    { "id": "BK-GEN-18", "scope": "genesis", "type": "choice", "difficulty": 2,
+      "choices": [
+        "베냐민",
+        "유다",
+        "르우벤",
+        "레위"
+      ],
+      "answer": "베냐민",
+      "ref": "창세기 35:18, 24",
+      "explain": "라헬은 베냐민을 낳다가 세상을 떠났어요."
+    },
+    {
+      "id": "BK-GEN-18",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 3,
       "question": "애굽에 팔려 간 요셉이 처음 종으로 섬긴 바로의 신하는?",
-      "choices": ["보디발", "아비멜렉", "멜기세덱", "이드로"], "answer": "보디발",
-      "ref": "창세기 39:1-4", "explain": "보디발은 바로의 친위대장이었고 요셉에게 집안일을 맡겼어요." },
-    { "id": "BK-GEN-19", "scope": "genesis", "type": "ox", "difficulty": 2,
+      "choices": [
+        "보디발",
+        "아비멜렉",
+        "멜기세덱",
+        "이드로"
+      ],
+      "answer": "보디발",
+      "ref": "창세기 39:1-4",
+      "explain": "보디발은 바로의 친위대장이었고 요셉에게 집안일을 맡겼어요."
+    },
+    {
+      "id": "BK-GEN-19",
+      "scope": "genesis",
+      "type": "ox",
+      "difficulty": 2,
       "question": "요셉은 감옥에서 술 맡은 관원장과 떡 굽는 관원장의 꿈을 풀어 주었다.",
       "answer": "O",
-      "ref": "창세기 40:5-22", "explain": "꿈 해석은 하나님께 있다고 말하며 풀어 주었어요." },
-    { "id": "BK-GEN-20", "scope": "genesis", "type": "choice", "difficulty": 2,
+      "ref": "창세기 40:5-22",
+      "explain": "꿈 해석은 하나님께 있다고 말하며 풀어 주었어요."
+    },
+    {
+      "id": "BK-GEN-20",
+      "scope": "genesis",
+      "type": "choice",
+      "difficulty": 3,
       "question": "야곱의 가족이 애굽에 내려가 살게 된 땅은?",
-      "choices": ["고센", "가나안", "하란", "미디안"], "answer": "고센",
-      "ref": "창세기 47:6", "explain": "바로는 애굽에서 가장 좋은 땅 고센에 살게 했어요." },
-
-    { "id": "BK-EXO-01", "scope": "exodus", "type": "ox", "difficulty": 1,
+      "choices": [
+        "고센",
+        "가나안",
+        "하란",
+        "미디안"
+      ],
+      "answer": "고센",
+      "ref": "창세기 47:6",
+      "explain": "바로는 애굽에서 가장 좋은 땅 고센에 살게 했어요."
+    },
+    {
+      "id": "BK-EXO-01",
+      "scope": "exodus",
+      "type": "ox",
+      "difficulty": 1,
       "question": "하나님은 떨기나무 앞의 모세에게 신을 벗으라고 하셨다.",
       "answer": "O",
-      "ref": "출애굽기 3:5", "explain": "네가 선 곳은 거룩한 땅이라고 말씀하셨어요." },
-    { "id": "BK-EXO-02", "scope": "exodus", "type": "choice", "difficulty": 1,
+      "ref": "출애굽기 3:5",
+      "explain": "네가 선 곳은 거룩한 땅이라고 말씀하셨어요."
+    },
+    {
+      "id": "BK-EXO-02",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 1,
       "question": "바로 앞에서 아론이 던진 지팡이는 무엇으로 변했나요?",
-      "choices": ["뱀", "물고기", "나무", "불"], "answer": "뱀",
-      "ref": "출애굽기 7:10", "explain": "아론의 지팡이가 뱀이 되었어요." },
-    { "id": "BK-EXO-03", "scope": "exodus", "type": "ox", "difficulty": 3,
+      "choices": [
+        "뱀",
+        "물고기",
+        "나무",
+        "불"
+      ],
+      "answer": "뱀",
+      "ref": "출애굽기 7:10",
+      "explain": "아론의 지팡이가 뱀이 되었어요."
+    },
+    {
+      "id": "BK-EXO-03",
+      "scope": "exodus",
+      "type": "ox",
+      "difficulty": 4,
       "question": "아론의 지팡이는 애굽 요술사들의 지팡이를 삼켰다.",
       "answer": "O",
-      "ref": "출애굽기 7:11-12", "explain": "그래도 바로의 마음은 완악하여 듣지 않았어요." },
-    { "id": "BK-EXO-04", "scope": "exodus", "type": "choice", "difficulty": 2,
+      "ref": "출애굽기 7:11-12",
+      "explain": "그래도 바로의 마음은 완악하여 듣지 않았어요."
+    },
+    {
+      "id": "BK-EXO-04",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 3,
       "question": "애굽에 내린 두 번째 재앙은?",
-      "choices": ["개구리", "메뚜기", "우박", "흑암"], "answer": "개구리",
-      "ref": "출애굽기 8:2-6", "explain": "개구리가 집과 침실과 화덕까지 가득했어요." },
-    { "id": "BK-EXO-05", "scope": "exodus", "type": "choice", "difficulty": 2,
+      "choices": [
+        "개구리",
+        "메뚜기",
+        "우박",
+        "흑암"
+      ],
+      "answer": "개구리",
+      "ref": "출애굽기 8:2-6",
+      "explain": "개구리가 집과 침실과 화덕까지 가득했어요."
+    },
+    {
+      "id": "BK-EXO-05",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 3,
       "question": "유월절에 어린양의 피를 바른 곳은?",
-      "choices": ["문설주와 인방", "지붕 위", "우물가", "제단 뿔"], "answer": "문설주와 인방",
-      "ref": "출애굽기 12:7, 13", "explain": "피를 보면 그 집은 재앙이 넘어간다고 하셨어요." },
-    { "id": "BK-EXO-06", "scope": "exodus", "type": "choice", "difficulty": 2,
+      "choices": [
+        "문설주와 인방",
+        "지붕 위",
+        "우물가",
+        "제단 뿔"
+      ],
+      "answer": "문설주와 인방",
+      "ref": "출애굽기 12:7, 13",
+      "explain": "피를 보면 그 집은 재앙이 넘어간다고 하셨어요."
+    },
+    {
+      "id": "BK-EXO-06",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 3,
       "question": "유월절 밤에 어린양 고기와 함께 먹은 떡은?",
-      "choices": ["무교병", "보리떡", "꿀떡", "만나"], "answer": "무교병",
-      "ref": "출애굽기 12:8", "explain": "무교병은 누룩을 넣지 않은 떡이에요." },
-    { "id": "BK-EXO-07", "scope": "exodus", "type": "choice", "difficulty": 3,
+      "choices": [
+        "무교병",
+        "보리떡",
+        "꿀떡",
+        "만나"
+      ],
+      "answer": "무교병",
+      "ref": "출애굽기 12:8",
+      "explain": "무교병은 누룩을 넣지 않은 떡이에요."
+    },
+    {
+      "id": "BK-EXO-07",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 5,
       "question": "애굽을 떠날 때 걸어서 나온 장정은 약 몇 명이었나요?",
-      "choices": ["육십만", "육만", "이백만", "만"], "answer": "육십만",
-      "ref": "출애굽기 12:37", "explain": "어린이를 빼고 걸어가는 장정만 육십만 가량이었어요." },
-    { "id": "BK-EXO-08", "scope": "exodus", "type": "choice", "difficulty": 3,
+      "choices": [
+        "육십만",
+        "육만",
+        "이백만",
+        "만"
+      ],
+      "answer": "육십만",
+      "ref": "출애굽기 12:37",
+      "explain": "어린이를 빼고 걸어가는 장정만 육십만 가량이었어요."
+    },
+    {
+      "id": "BK-EXO-08",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 5,
       "question": "물샘 열둘과 종려나무 일흔 그루가 있던 곳은?",
-      "choices": ["엘림", "마라", "르비딤", "가데스"], "answer": "엘림",
-      "ref": "출애굽기 15:27", "explain": "마라의 쓴 물 다음에 도착한 쉼터 같은 곳이에요." },
-    { "id": "BK-EXO-09", "scope": "exodus", "type": "ox", "difficulty": 2,
+      "choices": [
+        "엘림",
+        "마라",
+        "르비딤",
+        "가데스"
+      ],
+      "answer": "엘림",
+      "ref": "출애굽기 15:27",
+      "explain": "마라의 쓴 물 다음에 도착한 쉼터 같은 곳이에요."
+    },
+    {
+      "id": "BK-EXO-09",
+      "scope": "exodus",
+      "type": "ox",
+      "difficulty": 2,
       "question": "광야에서 하나님은 저녁에는 메추라기를 보내 주셨다.",
       "answer": "O",
-      "ref": "출애굽기 16:12-13", "explain": "저녁에는 메추라기, 아침에는 만나를 주셨어요." },
-    { "id": "BK-EXO-10", "scope": "exodus", "type": "blank", "difficulty": 3,
+      "ref": "출애굽기 16:12-13",
+      "explain": "저녁에는 메추라기, 아침에는 만나를 주셨어요."
+    },
+    {
+      "id": "BK-EXO-10",
+      "scope": "exodus",
+      "type": "blank",
+      "difficulty": 5,
       "question": "안식일 전날인 여섯째 날에는 만나를 ____ 거두었다.",
-      "choices": ["갑절로", "절반만", "세 배로", "조금만"], "answer": "갑절로",
-      "ref": "출애굽기 16:22-26", "explain": "일곱째 날 안식일에는 만나가 내리지 않았어요." },
-    { "id": "BK-EXO-11", "scope": "exodus", "type": "choice", "difficulty": 1,
+      "choices": [
+        "갑절로",
+        "절반만",
+        "세 배로",
+        "조금만"
+      ],
+      "answer": "갑절로",
+      "ref": "출애굽기 16:22-26",
+      "explain": "일곱째 날 안식일에는 만나가 내리지 않았어요."
+    },
+    {
+      "id": "BK-EXO-11",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 2,
       "question": "십계명의 첫째 계명은?",
-      "choices": ["다른 신 두지 말라", "살인하지 말라", "도둑질하지 말라", "부모를 공경하라"], "answer": "다른 신 두지 말라",
-      "ref": "출애굽기 20:3", "explain": "나 외에는 다른 신들을 네게 두지 말라는 말씀이에요." },
-    { "id": "BK-EXO-12", "scope": "exodus", "type": "ox", "difficulty": 1,
+      "choices": [
+        "다른 신 두지 말라",
+        "살인하지 말라",
+        "도둑질하지 말라",
+        "부모를 공경하라"
+      ],
+      "answer": "다른 신 두지 말라",
+      "ref": "출애굽기 20:3",
+      "explain": "나 외에는 다른 신들을 네게 두지 말라는 말씀이에요."
+    },
+    {
+      "id": "BK-EXO-12",
+      "scope": "exodus",
+      "type": "ox",
+      "difficulty": 1,
       "question": "십계명에는 '네 부모를 공경하라'는 계명이 있다.",
       "answer": "O",
-      "ref": "출애굽기 20:12", "explain": "다섯째 계명이에요." },
-    { "id": "BK-EXO-13", "scope": "exodus", "type": "blank", "difficulty": 2,
+      "ref": "출애굽기 20:12",
+      "explain": "다섯째 계명이에요."
+    },
+    {
+      "id": "BK-EXO-13",
+      "scope": "exodus",
+      "type": "blank",
+      "difficulty": 3,
       "question": "모세는 시내 산에서 ____ 일 사십 야를 머물렀다.",
-      "choices": ["사십", "칠", "열", "백"], "answer": "사십",
-      "ref": "출애굽기 24:18", "explain": "모세는 구름 가운데로 들어가 산 위에 있었어요." },
-    { "id": "BK-EXO-14", "scope": "exodus", "type": "choice", "difficulty": 2,
+      "choices": [
+        "사십",
+        "칠",
+        "열",
+        "백"
+      ],
+      "answer": "사십",
+      "ref": "출애굽기 24:18",
+      "explain": "모세는 구름 가운데로 들어가 산 위에 있었어요."
+    },
+    {
+      "id": "BK-EXO-14",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 2,
       "question": "백성의 금 고리를 모아 금송아지를 만든 사람은?",
-      "choices": ["아론", "여호수아", "갈렙", "미리암"], "answer": "아론",
-      "ref": "출애굽기 32:2-4", "explain": "모세가 늦게 내려오자 백성이 아론에게 신을 만들라고 했어요." },
-    { "id": "BK-EXO-15", "scope": "exodus", "type": "ox", "difficulty": 2,
+      "choices": [
+        "아론",
+        "여호수아",
+        "갈렙",
+        "미리암"
+      ],
+      "answer": "아론",
+      "ref": "출애굽기 32:2-4",
+      "explain": "모세가 늦게 내려오자 백성이 아론에게 신을 만들라고 했어요."
+    },
+    {
+      "id": "BK-EXO-15",
+      "scope": "exodus",
+      "type": "ox",
+      "difficulty": 2,
       "question": "하나님과 말하고 산에서 내려온 모세의 얼굴에서 광채가 났다.",
       "answer": "O",
-      "ref": "출애굽기 34:29-30", "explain": "백성이 두려워해서 모세는 얼굴을 수건으로 가렸어요." },
-    { "id": "BK-EXO-16", "scope": "exodus", "type": "choice", "difficulty": 3,
+      "ref": "출애굽기 34:29-30",
+      "explain": "백성이 두려워해서 모세는 얼굴을 수건으로 가렸어요."
+    },
+    {
+      "id": "BK-EXO-16",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 5,
       "question": "하나님이 지혜를 주셔서 성막 만드는 일을 맡기신 기술자는?",
-      "choices": ["브살렐", "여호수아", "갈렙", "엘르아살"], "answer": "브살렐",
-      "ref": "출애굽기 31:2-5", "explain": "유다 지파 브살렐은 금·은·놋 세공에 뛰어났어요." },
-
-    { "id": "BK-HIS-01", "scope": "history", "type": "choice", "difficulty": 2,
+      "choices": [
+        "브살렐",
+        "여호수아",
+        "갈렙",
+        "엘르아살"
+      ],
+      "answer": "브살렐",
+      "ref": "출애굽기 31:2-5",
+      "explain": "유다 지파 브살렐은 금·은·놋 세공에 뛰어났어요."
+    },
+    {
+      "id": "BK-HIS-01",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 2,
       "question": "요단 강을 건널 때 가장 먼저 물에 발을 담근 사람들은?",
-      "choices": ["언약궤 멘 제사장들", "여호수아", "어린이들", "레위 여인들"], "answer": "언약궤 멘 제사장들",
-      "ref": "여호수아 3:15-16", "explain": "제사장들의 발이 물에 잠기자 흐르던 물이 멈추었어요." },
-    { "id": "BK-HIS-02", "scope": "history", "type": "blank", "difficulty": 2,
+      "choices": [
+        "언약궤 멘 제사장들",
+        "여호수아",
+        "어린이들",
+        "레위 여인들"
+      ],
+      "answer": "언약궤 멘 제사장들",
+      "ref": "여호수아 3:15-16",
+      "explain": "제사장들의 발이 물에 잠기자 흐르던 물이 멈추었어요."
+    },
+    {
+      "id": "BK-HIS-02",
+      "scope": "history",
+      "type": "blank",
+      "difficulty": 3,
       "question": "요단을 건넌 백성은 기념으로 강에서 가져온 돌 ____ 개를 세웠다.",
-      "choices": ["열두", "일곱", "세", "다섯"], "answer": "열두",
-      "ref": "여호수아 4:8, 20-22", "explain": "이스라엘 열두 지파의 수대로 돌을 가져왔어요." },
-    { "id": "BK-HIS-03", "scope": "history", "type": "choice", "difficulty": 2,
+      "choices": [
+        "열두",
+        "일곱",
+        "세",
+        "다섯"
+      ],
+      "answer": "열두",
+      "ref": "여호수아 4:8, 20-22",
+      "explain": "이스라엘 열두 지파의 수대로 돌을 가져왔어요."
+    },
+    {
+      "id": "BK-HIS-03",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 2,
       "question": "라합이 구원의 표시로 창문에 맨 것은?",
-      "choices": ["붉은 줄", "흰 천", "등불", "올리브 가지"], "answer": "붉은 줄",
-      "ref": "여호수아 2:18-21", "explain": "정탐꾼들이 약속한 대로 라합의 가족은 구원받았어요." },
-    { "id": "BK-HIS-04", "scope": "history", "type": "ox", "difficulty": 2,
+      "choices": [
+        "붉은 줄",
+        "흰 천",
+        "등불",
+        "올리브 가지"
+      ],
+      "answer": "붉은 줄",
+      "ref": "여호수아 2:18-21",
+      "explain": "정탐꾼들이 약속한 대로 라합의 가족은 구원받았어요."
+    },
+    {
+      "id": "BK-HIS-04",
+      "scope": "history",
+      "type": "ox",
+      "difficulty": 2,
       "question": "여호수아가 기도하자 해와 달이 머물렀다.",
       "answer": "O",
-      "ref": "여호수아 10:12-14", "explain": "여호와께서 이스라엘을 위하여 싸우셨다고 기록돼요." },
-    { "id": "BK-HIS-05", "scope": "history", "type": "ox", "difficulty": 3,
+      "ref": "여호수아 10:12-14",
+      "explain": "여호와께서 이스라엘을 위하여 싸우셨다고 기록돼요."
+    },
+    {
+      "id": "BK-HIS-05",
+      "scope": "history",
+      "type": "ox",
+      "difficulty": 4,
       "question": "아이 성 싸움에서 처음 진 것은 아간이 바친 물건을 몰래 숨겼기 때문이다.",
       "answer": "O",
-      "ref": "여호수아 7:1, 20-21", "explain": "아간은 외투와 은과 금을 탐내어 장막 밑에 숨겼어요." },
-    { "id": "BK-HIS-06", "scope": "history", "type": "choice", "difficulty": 3,
+      "ref": "여호수아 7:1, 20-21",
+      "explain": "아간은 외투와 은과 금을 탐내어 장막 밑에 숨겼어요."
+    },
+    {
+      "id": "BK-HIS-06",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 5,
       "question": "사사 에훗은 어떤 사람이었나요?",
-      "choices": ["왼손잡이", "거인", "눈먼 사람", "어린 소년"], "answer": "왼손잡이",
-      "ref": "사사기 3:15", "explain": "베냐민 사람 에훗은 왼손잡이였어요." },
-    { "id": "BK-HIS-07", "scope": "history", "type": "choice", "difficulty": 2,
+      "choices": [
+        "왼손잡이",
+        "거인",
+        "눈먼 사람",
+        "어린 소년"
+      ],
+      "answer": "왼손잡이",
+      "ref": "사사기 3:15",
+      "explain": "베냐민 사람 에훗은 왼손잡이였어요."
+    },
+    {
+      "id": "BK-HIS-07",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 3,
       "question": "드보라의 말을 듣고 군대를 이끌고 나간 장수는?",
-      "choices": ["바락", "기드온", "입다", "삼갈"], "answer": "바락",
-      "ref": "사사기 4:6-10", "explain": "바락은 드보라가 함께 가야 가겠다고 했어요." },
-    { "id": "BK-HIS-08", "scope": "history", "type": "choice", "difficulty": 3,
+      "choices": [
+        "바락",
+        "기드온",
+        "입다",
+        "삼갈"
+      ],
+      "answer": "바락",
+      "ref": "사사기 4:6-10",
+      "explain": "바락은 드보라가 함께 가야 가겠다고 했어요."
+    },
+    {
+      "id": "BK-HIS-08",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 4,
       "question": "가나안 군대 장관 시스라를 물리친 여인은?",
-      "choices": ["야엘", "드보라", "한나", "라합"], "answer": "야엘",
-      "ref": "사사기 4:17-22", "explain": "드보라는 승리가 한 여인의 손에 있을 거라고 예언했어요." },
-    { "id": "BK-HIS-09", "scope": "history", "type": "choice", "difficulty": 2,
+      "choices": [
+        "야엘",
+        "드보라",
+        "한나",
+        "라합"
+      ],
+      "answer": "야엘",
+      "ref": "사사기 4:17-22",
+      "explain": "드보라는 승리가 한 여인의 손에 있을 거라고 예언했어요."
+    },
+    {
+      "id": "BK-HIS-09",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 3,
       "question": "기드온이 하나님의 뜻을 확인하려고 타작마당에 둔 것은?",
-      "choices": ["양털 한 뭉치", "지팡이", "돌 하나", "등불"], "answer": "양털 한 뭉치",
-      "ref": "사사기 6:36-40", "explain": "이슬이 양털에만 내리고, 다음엔 양털만 마르게 해 달라고 구했어요." },
-    { "id": "BK-HIS-10", "scope": "history", "type": "ox", "difficulty": 2,
+      "choices": [
+        "양털 한 뭉치",
+        "지팡이",
+        "돌 하나",
+        "등불"
+      ],
+      "answer": "양털 한 뭉치",
+      "ref": "사사기 6:36-40",
+      "explain": "이슬이 양털에만 내리고, 다음엔 양털만 마르게 해 달라고 구했어요."
+    },
+    {
+      "id": "BK-HIS-10",
+      "scope": "history",
+      "type": "ox",
+      "difficulty": 2,
       "question": "기드온의 용사들은 손에 나팔과 항아리 속 횃불을 들었다.",
       "answer": "O",
-      "ref": "사사기 7:16-20", "explain": "항아리를 깨뜨리고 나팔을 불며 외쳤어요." },
-    { "id": "BK-HIS-11", "scope": "history", "type": "choice", "difficulty": 1,
+      "ref": "사사기 7:16-20",
+      "explain": "항아리를 깨뜨리고 나팔을 불며 외쳤어요."
+    },
+    {
+      "id": "BK-HIS-11",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 1,
       "question": "삼손에게서 힘의 비밀을 알아내려 한 여인은?",
-      "choices": ["들릴라", "룻", "미갈", "다말"], "answer": "들릴라",
-      "ref": "사사기 16:4-6", "explain": "블레셋 방백들이 들릴라에게 은을 주겠다고 했어요." },
-    { "id": "BK-HIS-12", "scope": "history", "type": "choice", "difficulty": 2,
+      "choices": [
+        "들릴라",
+        "룻",
+        "미갈",
+        "다말"
+      ],
+      "answer": "들릴라",
+      "ref": "사사기 16:4-6",
+      "explain": "블레셋 방백들이 들릴라에게 은을 주겠다고 했어요."
+    },
+    {
+      "id": "BK-HIS-12",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 3,
       "question": "룻은 어느 민족 출신이었나요?",
-      "choices": ["모압", "블레셋", "애굽", "암몬"], "answer": "모압",
-      "ref": "룻기 1:4", "explain": "나오미의 아들이 모압 여인 룻과 결혼했어요." },
-    { "id": "BK-HIS-13", "scope": "history", "type": "choice", "difficulty": 1,
+      "choices": [
+        "모압",
+        "블레셋",
+        "애굽",
+        "암몬"
+      ],
+      "answer": "모압",
+      "ref": "룻기 1:4",
+      "explain": "나오미의 아들이 모압 여인 룻과 결혼했어요."
+    },
+    {
+      "id": "BK-HIS-13",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 1,
       "question": "룻이 이삭을 주우러 간 밭의 주인은?",
-      "choices": ["보아스", "엘리멜렉", "오벳", "이새"], "answer": "보아스",
-      "ref": "룻기 2:1-3", "explain": "보아스는 나오미의 남편 엘리멜렉의 친족이었어요." },
-    { "id": "BK-HIS-14", "scope": "history", "type": "choice", "difficulty": 3,
+      "choices": [
+        "보아스",
+        "엘리멜렉",
+        "오벳",
+        "이새"
+      ],
+      "answer": "보아스",
+      "ref": "룻기 2:1-3",
+      "explain": "보아스는 나오미의 남편 엘리멜렉의 친족이었어요."
+    },
+    {
+      "id": "BK-HIS-14",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 5,
       "question": "모압에서 돌아온 나오미가 자기를 무엇이라 부르라고 했나요?",
-      "choices": ["마라", "미라", "마리아", "나오미"], "answer": "마라",
-      "ref": "룻기 1:20", "explain": "마라는 '괴로움'이라는 뜻이에요." },
-    { "id": "BK-HIS-15", "scope": "history", "type": "blank", "difficulty": 3,
+      "choices": [
+        "마라",
+        "미라",
+        "마리아",
+        "나오미"
+      ],
+      "answer": "마라",
+      "ref": "룻기 1:20",
+      "explain": "마라는 '괴로움'이라는 뜻이에요."
+    },
+    {
+      "id": "BK-HIS-15",
+      "scope": "history",
+      "type": "blank",
+      "difficulty": 4,
       "question": "룻과 보아스의 아들 오벳은 다윗의 ____ 이다.",
-      "choices": ["할아버지", "아버지", "형", "삼촌"], "answer": "할아버지",
-      "ref": "룻기 4:17", "explain": "오벳은 이새를 낳고, 이새는 다윗을 낳았어요." },
-    { "id": "BK-HIS-16", "scope": "history", "type": "choice", "difficulty": 3,
+      "choices": [
+        "할아버지",
+        "아버지",
+        "형",
+        "삼촌"
+      ],
+      "answer": "할아버지",
+      "ref": "룻기 4:17",
+      "explain": "오벳은 이새를 낳고, 이새는 다윗을 낳았어요."
+    },
+    {
+      "id": "BK-HIS-16",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 5,
       "question": "사무엘의 아버지는 누구일까요?",
-      "choices": ["엘가나", "엘리", "이새", "기스"], "answer": "엘가나",
-      "ref": "사무엘상 1:1, 19-20", "explain": "한나의 남편 엘가나예요. 기스는 사울의 아버지예요." },
-    { "id": "BK-HIS-17", "scope": "history", "type": "choice", "difficulty": 3,
+      "choices": [
+        "엘가나",
+        "엘리",
+        "이새",
+        "기스"
+      ],
+      "answer": "엘가나",
+      "ref": "사무엘상 1:1, 19-20",
+      "explain": "한나의 남편 엘가나예요. 기스는 사울의 아버지예요."
+    },
+    {
+      "id": "BK-HIS-17",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 5,
       "question": "제사장 엘리의 두 아들은?",
-      "choices": ["홉니와 비느하스", "나답과 아비후", "말론과 기룐", "요압과 아비새"], "answer": "홉니와 비느하스",
-      "ref": "사무엘상 1:3", "explain": "두 아들은 실로에서 제사장으로 있었어요." },
-    { "id": "BK-HIS-18", "scope": "history", "type": "choice", "difficulty": 3,
+      "choices": [
+        "홉니와 비느하스",
+        "나답과 아비후",
+        "말론과 기룐",
+        "요압과 아비새"
+      ],
+      "answer": "홉니와 비느하스",
+      "ref": "사무엘상 1:3",
+      "explain": "두 아들은 실로에서 제사장으로 있었어요."
+    },
+    {
+      "id": "BK-HIS-18",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 4,
       "question": "블레셋 사람들이 빼앗은 언약궤를 둔 신전은 어느 신의 신전?",
-      "choices": ["다곤", "바알", "아세라", "그모스"], "answer": "다곤",
-      "ref": "사무엘상 5:1-4", "explain": "다음 날 아침 다곤 신상이 언약궤 앞에 엎드러져 있었어요." },
-    { "id": "BK-HIS-19", "scope": "history", "type": "blank", "difficulty": 2,
+      "choices": [
+        "다곤",
+        "바알",
+        "아세라",
+        "그모스"
+      ],
+      "answer": "다곤",
+      "ref": "사무엘상 5:1-4",
+      "explain": "다음 날 아침 다곤 신상이 언약궤 앞에 엎드러져 있었어요."
+    },
+    {
+      "id": "BK-HIS-19",
+      "scope": "history",
+      "type": "blank",
+      "difficulty": 3,
       "question": "사무엘은 돌을 세우고 '____'이라 불렀다. (여기까지 도우셨다는 뜻)",
-      "choices": ["에벤에셀", "여호와 이레", "벧엘", "길갈"], "answer": "에벤에셀",
-      "ref": "사무엘상 7:12", "explain": "여호와께서 여기까지 우리를 도우셨다는 고백이에요." },
-    { "id": "BK-HIS-20", "scope": "history", "type": "choice", "difficulty": 2,
+      "choices": [
+        "에벤에셀",
+        "여호와 이레",
+        "벧엘",
+        "길갈"
+      ],
+      "answer": "에벤에셀",
+      "ref": "사무엘상 7:12",
+      "explain": "여호와께서 여기까지 우리를 도우셨다는 고백이에요."
+    },
+    {
+      "id": "BK-HIS-20",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 3,
       "question": "이스라엘의 첫 왕 사울은 어느 지파 사람이었나요?",
-      "choices": ["베냐민", "유다", "레위", "에브라임"], "answer": "베냐민",
-      "ref": "사무엘상 9:1-2, 21", "explain": "사울은 스스로 가장 작은 지파 사람이라고 말했어요." },
-    { "id": "BK-HIS-21", "scope": "history", "type": "ox", "difficulty": 1,
+      "choices": [
+        "베냐민",
+        "유다",
+        "레위",
+        "에브라임"
+      ],
+      "answer": "베냐민",
+      "ref": "사무엘상 9:1-2, 21",
+      "explain": "사울은 스스로 가장 작은 지파 사람이라고 말했어요."
+    },
+    {
+      "id": "BK-HIS-21",
+      "scope": "history",
+      "type": "ox",
+      "difficulty": 1,
       "question": "사울은 다른 사람보다 어깨 위만큼 키가 컸다.",
       "answer": "O",
-      "ref": "사무엘상 9:2", "explain": "준수하고 키가 큰 젊은이였어요." },
-    { "id": "BK-HIS-22", "scope": "history", "type": "choice", "difficulty": 1,
+      "ref": "사무엘상 9:2",
+      "explain": "준수하고 키가 큰 젊은이였어요."
+    },
+    {
+      "id": "BK-HIS-22",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 2,
       "question": "다윗의 아버지 이름은?",
-      "choices": ["이새", "보아스", "사울", "엘가나"], "answer": "이새",
-      "ref": "사무엘상 16:1, 18", "explain": "사무엘은 베들레헴 사람 이새의 집으로 갔어요." },
-    { "id": "BK-HIS-23", "scope": "history", "type": "ox", "difficulty": 1,
+      "choices": [
+        "이새",
+        "보아스",
+        "사울",
+        "엘가나"
+      ],
+      "answer": "이새",
+      "ref": "사무엘상 16:1, 18",
+      "explain": "사무엘은 베들레헴 사람 이새의 집으로 갔어요."
+    },
+    {
+      "id": "BK-HIS-23",
+      "scope": "history",
+      "type": "ox",
+      "difficulty": 1,
       "question": "사무엘이 찾아왔을 때 다윗은 막내로 양을 지키고 있었다.",
       "answer": "O",
-      "ref": "사무엘상 16:11-13", "explain": "하나님은 중심을 보셔서 막내 다윗을 택하셨어요." },
-    { "id": "BK-HIS-24", "scope": "history", "type": "blank", "difficulty": 1,
+      "ref": "사무엘상 16:11-13",
+      "explain": "하나님은 중심을 보셔서 막내 다윗을 택하셨어요."
+    },
+    {
+      "id": "BK-HIS-24",
+      "scope": "history",
+      "type": "blank",
+      "difficulty": 1,
       "question": "다윗은 골리앗에게 가기 전 시냇가에서 매끄러운 돌 ____ 개를 골랐다.",
-      "choices": ["다섯", "셋", "일곱", "열"], "answer": "다섯",
-      "ref": "사무엘상 17:40", "explain": "돌을 목자의 주머니에 넣고 물매를 들고 나아갔어요." },
-    { "id": "BK-HIS-25", "scope": "history", "type": "choice", "difficulty": 2,
+      "choices": [
+        "다섯",
+        "셋",
+        "일곱",
+        "열"
+      ],
+      "answer": "다섯",
+      "ref": "사무엘상 17:40",
+      "explain": "돌을 목자의 주머니에 넣고 물매를 들고 나아갔어요."
+    },
+    {
+      "id": "BK-HIS-25",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 2,
       "question": "다윗이 사울 왕 앞에서 연주한 악기는?",
-      "choices": ["수금", "나팔", "북", "피리"], "answer": "수금",
-      "ref": "사무엘상 16:23", "explain": "다윗이 수금을 타면 사울이 상쾌해졌어요." },
-    { "id": "BK-HIS-26", "scope": "history", "type": "choice", "difficulty": 3,
+      "choices": [
+        "수금",
+        "나팔",
+        "북",
+        "피리"
+      ],
+      "answer": "수금",
+      "ref": "사무엘상 16:23",
+      "explain": "다윗이 수금을 타면 사울이 상쾌해졌어요."
+    },
+    {
+      "id": "BK-HIS-26",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 5,
       "question": "솔로몬이 기름 부음을 받고 왕이 된 곳은?",
-      "choices": ["기혼", "헤브론", "베들레헴", "실로"], "answer": "기혼",
-      "ref": "열왕기상 1:38-39", "explain": "제사장 사독이 기혼에서 솔로몬에게 기름을 부었어요." },
-    { "id": "BK-HIS-27", "scope": "history", "type": "choice", "difficulty": 3,
+      "choices": [
+        "기혼",
+        "헤브론",
+        "베들레헴",
+        "실로"
+      ],
+      "answer": "기혼",
+      "ref": "열왕기상 1:38-39",
+      "explain": "제사장 사독이 기혼에서 솔로몬에게 기름을 부었어요."
+    },
+    {
+      "id": "BK-HIS-27",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 5,
       "question": "솔로몬이 일천 번제를 드린 곳은?",
-      "choices": ["기브온", "예루살렘 성전", "갈멜 산", "단"], "answer": "기브온",
-      "ref": "열왕기상 3:4-5", "explain": "그날 밤 하나님이 꿈에 나타나 무엇을 줄지 구하라고 하셨어요." },
-    { "id": "BK-HIS-28", "scope": "history", "type": "ox", "difficulty": 1,
+      "choices": [
+        "기브온",
+        "예루살렘 성전",
+        "갈멜 산",
+        "단"
+      ],
+      "answer": "기브온",
+      "ref": "열왕기상 3:4-5",
+      "explain": "그날 밤 하나님이 꿈에 나타나 무엇을 줄지 구하라고 하셨어요."
+    },
+    {
+      "id": "BK-HIS-28",
+      "scope": "history",
+      "type": "ox",
+      "difficulty": 1,
       "question": "솔로몬은 아기의 진짜 엄마를 가려내는 재판으로 지혜를 보였다.",
       "answer": "O",
-      "ref": "열왕기상 3:16-28", "explain": "온 이스라엘이 하나님의 지혜가 그에게 있음을 알았어요." },
-    { "id": "BK-HIS-29", "scope": "history", "type": "blank", "difficulty": 3,
+      "ref": "열왕기상 3:16-28",
+      "explain": "온 이스라엘이 하나님의 지혜가 그에게 있음을 알았어요."
+    },
+    {
+      "id": "BK-HIS-29",
+      "scope": "history",
+      "type": "blank",
+      "difficulty": 5,
       "question": "솔로몬은 잠언 ____ 가지를 말하였다.",
-      "choices": ["삼천", "삼백", "삼십", "천"], "answer": "삼천",
-      "ref": "열왕기상 4:32", "explain": "그의 노래는 천다섯 편이었어요." },
-    { "id": "BK-HIS-30", "scope": "history", "type": "choice", "difficulty": 3,
+      "choices": [
+        "삼천",
+        "삼백",
+        "삼십",
+        "천"
+      ],
+      "answer": "삼천",
+      "ref": "열왕기상 4:32",
+      "explain": "그의 노래는 천다섯 편이었어요."
+    },
+    {
+      "id": "BK-HIS-30",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 5,
       "question": "솔로몬의 성전 건축에 백향목을 보내 준 두로 왕은?",
-      "choices": ["히람", "아합", "바로", "느부갓네살"], "answer": "히람",
-      "ref": "열왕기상 5:1, 8-10", "explain": "히람은 다윗과도 친한 사이였어요." },
-    { "id": "BK-HIS-31", "scope": "history", "type": "choice", "difficulty": 3,
+      "choices": [
+        "히람",
+        "아합",
+        "바로",
+        "느부갓네살"
+      ],
+      "answer": "히람",
+      "ref": "열왕기상 5:1, 8-10",
+      "explain": "히람은 다윗과도 친한 사이였어요."
+    },
+    {
+      "id": "BK-HIS-31",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 5,
       "question": "솔로몬이 성전을 짓는 데 걸린 기간은?",
-      "choices": ["칠 년", "삼 년", "십삼 년", "사십 년"], "answer": "칠 년",
-      "ref": "열왕기상 6:37-38", "explain": "자기 왕궁은 십삼 년 동안 지었어요." },
-    { "id": "BK-HIS-32", "scope": "history", "type": "ox", "difficulty": 2,
+      "choices": [
+        "칠 년",
+        "삼 년",
+        "십삼 년",
+        "사십 년"
+      ],
+      "answer": "칠 년",
+      "ref": "열왕기상 6:37-38",
+      "explain": "자기 왕궁은 십삼 년 동안 지었어요."
+    },
+    {
+      "id": "BK-HIS-32",
+      "scope": "history",
+      "type": "ox",
+      "difficulty": 2,
       "question": "엘리야가 머문 사르밧 과부의 집에서 가루와 기름이 떨어지지 않았다.",
       "answer": "O",
-      "ref": "열왕기상 17:9-16", "explain": "여호와의 말씀대로 통의 가루와 병의 기름이 다하지 않았어요." },
-    { "id": "BK-HIS-33", "scope": "history", "type": "choice", "difficulty": 3,
+      "ref": "열왕기상 17:9-16",
+      "explain": "여호와의 말씀대로 통의 가루와 병의 기름이 다하지 않았어요."
+    },
+    {
+      "id": "BK-HIS-33",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 4,
       "question": "지친 엘리야가 누워 잠들었던 나무는?",
-      "choices": ["로뎀 나무", "무화과나무", "종려나무", "상수리나무"], "answer": "로뎀 나무",
-      "ref": "열왕기상 19:4-8", "explain": "천사가 떡과 물을 주며 일어나 먹으라고 했어요." },
-    { "id": "BK-HIS-34", "scope": "history", "type": "choice", "difficulty": 3,
+      "choices": [
+        "로뎀 나무",
+        "무화과나무",
+        "종려나무",
+        "상수리나무"
+      ],
+      "answer": "로뎀 나무",
+      "ref": "열왕기상 19:4-8",
+      "explain": "천사가 떡과 물을 주며 일어나 먹으라고 했어요."
+    },
+    {
+      "id": "BK-HIS-34",
+      "scope": "history",
+      "type": "choice",
+      "difficulty": 4,
       "question": "엘리사를 곁에서 섬긴 사환의 이름은?",
-      "choices": ["게하시", "나아만", "요아스", "바룩"], "answer": "게하시",
-      "ref": "열왕기하 4:12", "explain": "게하시는 수넴 여인의 일을 엘리사에게 전했어요." },
-
-    { "id": "BK-WIS-01", "scope": "wisdom", "type": "choice", "difficulty": 1,
+      "choices": [
+        "게하시",
+        "나아만",
+        "요아스",
+        "바룩"
+      ],
+      "answer": "게하시",
+      "ref": "열왕기하 4:12",
+      "explain": "게하시는 수넴 여인의 일을 엘리사에게 전했어요."
+    },
+    {
+      "id": "BK-WIS-01",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 2,
       "question": "다니엘과 친구들이 끌려가 살게 된 나라는?",
-      "choices": ["바벨론", "애굽", "앗수르", "로마"], "answer": "바벨론",
-      "ref": "다니엘 1:1-6", "explain": "느부갓네살 왕이 유다 소년들을 데려가 가르치게 했어요." },
-    { "id": "BK-WIS-02", "scope": "wisdom", "type": "blank", "difficulty": 2,
+      "choices": [
+        "바벨론",
+        "애굽",
+        "앗수르",
+        "로마"
+      ],
+      "answer": "바벨론",
+      "ref": "다니엘 1:1-6",
+      "explain": "느부갓네살 왕이 유다 소년들을 데려가 가르치게 했어요."
+    },
+    {
+      "id": "BK-WIS-02",
+      "scope": "wisdom",
+      "type": "blank",
+      "difficulty": 3,
       "question": "다니엘은 채소와 물을 먹는 시험을 ____ 동안 해 보자고 했다.",
-      "choices": ["열흘", "사흘", "이레", "한 달"], "answer": "열흘",
-      "ref": "다니엘 1:12-15", "explain": "열흘 뒤 다니엘과 친구들의 얼굴이 더 좋아 보였어요." },
-    { "id": "BK-WIS-03", "scope": "wisdom", "type": "choice", "difficulty": 2,
+      "choices": [
+        "열흘",
+        "사흘",
+        "이레",
+        "한 달"
+      ],
+      "answer": "열흘",
+      "ref": "다니엘 1:12-15",
+      "explain": "열흘 뒤 다니엘과 친구들의 얼굴이 더 좋아 보였어요."
+    },
+    {
+      "id": "BK-WIS-03",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 3,
       "question": "느부갓네살의 꿈에 나온 큰 신상의 머리는 무엇이었나요?",
-      "choices": ["순금", "은", "놋", "쇠"], "answer": "순금",
-      "ref": "다니엘 2:32", "explain": "가슴과 팔은 은, 배와 넓적다리는 놋, 종아리는 쇠였어요." },
-    { "id": "BK-WIS-04", "scope": "wisdom", "type": "ox", "difficulty": 3,
+      "choices": [
+        "순금",
+        "은",
+        "놋",
+        "쇠"
+      ],
+      "answer": "순금",
+      "ref": "다니엘 2:32",
+      "explain": "가슴과 팔은 은, 배와 넓적다리는 놋, 종아리는 쇠였어요."
+    },
+    {
+      "id": "BK-WIS-04",
+      "scope": "wisdom",
+      "type": "ox",
+      "difficulty": 4,
       "question": "꿈속 신상의 발은 쇠와 진흙이 섞여 있었다.",
       "answer": "O",
-      "ref": "다니엘 2:33, 41-42", "explain": "나라가 일부는 강하고 일부는 약할 거라는 뜻이에요." },
-    { "id": "BK-WIS-05", "scope": "wisdom", "type": "blank", "difficulty": 3,
+      "ref": "다니엘 2:33, 41-42",
+      "explain": "나라가 일부는 강하고 일부는 약할 거라는 뜻이에요."
+    },
+    {
+      "id": "BK-WIS-05",
+      "scope": "wisdom",
+      "type": "blank",
+      "difficulty": 4,
       "question": "왕은 풀무불을 평소보다 ____ 배나 뜨겁게 하라고 했다.",
-      "choices": ["칠", "두", "세", "열"], "answer": "칠",
-      "ref": "다니엘 3:19", "explain": "그래도 세 친구는 머리털 하나 그을리지 않았어요." },
-    { "id": "BK-WIS-06", "scope": "wisdom", "type": "ox", "difficulty": 2,
+      "choices": [
+        "칠",
+        "두",
+        "세",
+        "열"
+      ],
+      "answer": "칠",
+      "ref": "다니엘 3:19",
+      "explain": "그래도 세 친구는 머리털 하나 그을리지 않았어요."
+    },
+    {
+      "id": "BK-WIS-06",
+      "scope": "wisdom",
+      "type": "ox",
+      "difficulty": 2,
       "question": "왕은 풀무불 가운데서 네 사람이 다니는 것을 보았다.",
       "answer": "O",
-      "ref": "다니엘 3:24-25", "explain": "세 친구를 던졌는데 네 사람이 결박 없이 다니고 있었어요." },
-    { "id": "BK-WIS-07", "scope": "wisdom", "type": "choice", "difficulty": 3,
+      "ref": "다니엘 3:24-25",
+      "explain": "세 친구를 던졌는데 네 사람이 결박 없이 다니고 있었어요."
+    },
+    {
+      "id": "BK-WIS-07",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 5,
       "question": "잔치 중 벽에 손가락이 나타나 글씨를 쓰는 것을 본 왕은?",
-      "choices": ["벨사살", "다리오", "고레스", "느부갓네살"], "answer": "벨사살",
-      "ref": "다니엘 5:1-5", "explain": "다니엘이 그 글을 해석해 주었어요." },
-    { "id": "BK-WIS-08", "scope": "wisdom", "type": "choice", "difficulty": 2,
+      "choices": [
+        "벨사살",
+        "다리오",
+        "고레스",
+        "느부갓네살"
+      ],
+      "answer": "벨사살",
+      "ref": "다니엘 5:1-5",
+      "explain": "다니엘이 그 글을 해석해 주었어요."
+    },
+    {
+      "id": "BK-WIS-08",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 3,
       "question": "다니엘을 사자 굴에 넣으라는 명령을 내린 왕은?",
-      "choices": ["다리오", "벨사살", "느부갓네살", "아하수에로"], "answer": "다리오",
-      "ref": "다니엘 6:9, 16", "explain": "다리오 왕은 다니엘을 아꼈지만 자기 금령에 묶였어요." },
-    { "id": "BK-WIS-09", "scope": "wisdom", "type": "choice", "difficulty": 3,
+      "choices": [
+        "다리오",
+        "벨사살",
+        "느부갓네살",
+        "아하수에로"
+      ],
+      "answer": "다리오",
+      "ref": "다니엘 6:9, 16",
+      "explain": "다리오 왕은 다니엘을 아꼈지만 자기 금령에 묶였어요."
+    },
+    {
+      "id": "BK-WIS-09",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 5,
       "question": "왕 외에 누구에게도 구하지 말라는 금령의 기간은?",
-      "choices": ["삼십 일", "열흘", "사십 일", "일 년"], "answer": "삼십 일",
-      "ref": "다니엘 6:7", "explain": "어기면 사자 굴에 던져 넣기로 했어요." },
-    { "id": "BK-WIS-10", "scope": "wisdom", "type": "ox", "difficulty": 1,
+      "choices": [
+        "삼십 일",
+        "열흘",
+        "사십 일",
+        "일 년"
+      ],
+      "answer": "삼십 일",
+      "ref": "다니엘 6:7",
+      "explain": "어기면 사자 굴에 던져 넣기로 했어요."
+    },
+    {
+      "id": "BK-WIS-10",
+      "scope": "wisdom",
+      "type": "ox",
+      "difficulty": 1,
       "question": "다니엘은 사자 굴에서 아무 상처도 입지 않았다.",
       "answer": "O",
-      "ref": "다니엘 6:22-23", "explain": "그가 하나님을 믿었기 때문이라고 기록돼요." },
-    { "id": "BK-WIS-11", "scope": "wisdom", "type": "choice", "difficulty": 3,
+      "ref": "다니엘 6:22-23",
+      "explain": "그가 하나님을 믿었기 때문이라고 기록돼요."
+    },
+    {
+      "id": "BK-WIS-11",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 5,
       "question": "요나가 다시스로 가는 배를 탄 항구는?",
-      "choices": ["욥바", "두로", "가이사랴", "시돈"], "answer": "욥바",
-      "ref": "요나 1:3", "explain": "요나는 뱃삯을 주고 여호와의 얼굴을 피해 배에 올랐어요." },
-    { "id": "BK-WIS-12", "scope": "wisdom", "type": "ox", "difficulty": 2,
+      "choices": [
+        "욥바",
+        "두로",
+        "가이사랴",
+        "시돈"
+      ],
+      "answer": "욥바",
+      "ref": "요나 1:3",
+      "explain": "요나는 뱃삯을 주고 여호와의 얼굴을 피해 배에 올랐어요."
+    },
+    {
+      "id": "BK-WIS-12",
+      "scope": "wisdom",
+      "type": "ox",
+      "difficulty": 2,
       "question": "큰 폭풍 속에서 선원들이 제비를 뽑자 요나가 뽑혔다.",
       "answer": "O",
-      "ref": "요나 1:7", "explain": "누구 때문에 재앙이 왔는지 알려고 제비를 뽑았어요." },
-    { "id": "BK-WIS-13", "scope": "wisdom", "type": "choice", "difficulty": 3,
+      "ref": "요나 1:7",
+      "explain": "누구 때문에 재앙이 왔는지 알려고 제비를 뽑았어요."
+    },
+    {
+      "id": "BK-WIS-13",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 5,
       "question": "요나는 선원들에게 자기가 어느 민족이라고 말했나요?",
-      "choices": ["히브리 사람", "앗수르 사람", "애굽 사람", "아람 사람"], "answer": "히브리 사람",
-      "ref": "요나 1:9", "explain": "바다와 육지를 지으신 하나님을 경외한다고 했어요." },
-    { "id": "BK-WIS-14", "scope": "wisdom", "type": "blank", "difficulty": 2,
+      "choices": [
+        "히브리 사람",
+        "앗수르 사람",
+        "애굽 사람",
+        "아람 사람"
+      ],
+      "answer": "히브리 사람",
+      "ref": "요나 1:9",
+      "explain": "바다와 육지를 지으신 하나님을 경외한다고 했어요."
+    },
+    {
+      "id": "BK-WIS-14",
+      "scope": "wisdom",
+      "type": "blank",
+      "difficulty": 3,
       "question": "니느웨는 다 둘러보려면 ____ 동안 걸어야 할 만큼 큰 성이었다.",
-      "choices": ["사흘", "하루", "열흘", "한 달"], "answer": "사흘",
-      "ref": "요나 3:3", "explain": "아주 큰 성읍이었어요." },
-    { "id": "BK-WIS-15", "scope": "wisdom", "type": "choice", "difficulty": 2,
+      "choices": [
+        "사흘",
+        "하루",
+        "열흘",
+        "한 달"
+      ],
+      "answer": "사흘",
+      "ref": "요나 3:3",
+      "explain": "아주 큰 성읍이었어요."
+    },
+    {
+      "id": "BK-WIS-15",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 3,
       "question": "요나는 며칠이 지나면 니느웨가 무너진다고 외쳤나요?",
-      "choices": ["사십 일", "사흘", "칠 일", "일 년"], "answer": "사십 일",
-      "ref": "요나 3:4", "explain": "니느웨 사람들은 이 말을 듣고 회개했어요." },
-    { "id": "BK-WIS-16", "scope": "wisdom", "type": "choice", "difficulty": 3,
+      "choices": [
+        "사십 일",
+        "사흘",
+        "칠 일",
+        "일 년"
+      ],
+      "answer": "사십 일",
+      "ref": "요나 3:4",
+      "explain": "니느웨 사람들은 이 말을 듣고 회개했어요."
+    },
+    {
+      "id": "BK-WIS-16",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 5,
       "question": "하나님이 아끼신 니느웨의 '좌우를 분별 못 하는 사람'은 몇 명?",
-      "choices": ["십이만여 명", "칠만여 명", "육십만여 명", "백만여 명"], "answer": "십이만여 명",
-      "ref": "요나 4:11", "explain": "하나님은 가축까지도 아끼신다고 말씀하셨어요." },
-    { "id": "BK-WIS-17", "scope": "wisdom", "type": "blank", "difficulty": 2,
+      "choices": [
+        "십이만여 명",
+        "칠만여 명",
+        "육십만여 명",
+        "백만여 명"
+      ],
+      "answer": "십이만여 명",
+      "ref": "요나 4:11",
+      "explain": "하나님은 가축까지도 아끼신다고 말씀하셨어요."
+    },
+    {
+      "id": "BK-WIS-17",
+      "scope": "wisdom",
+      "type": "blank",
+      "difficulty": 2,
       "question": "시편 1편의 복 있는 사람은 시냇가에 심은 ____ 같다.",
-      "choices": ["나무", "꽃", "돌", "집"], "answer": "나무",
-      "ref": "시편 1:3", "explain": "철을 따라 열매를 맺고 잎사귀가 마르지 않아요." },
-    { "id": "BK-WIS-18", "scope": "wisdom", "type": "ox", "difficulty": 1,
+      "choices": [
+        "나무",
+        "꽃",
+        "돌",
+        "집"
+      ],
+      "answer": "나무",
+      "ref": "시편 1:3",
+      "explain": "철을 따라 열매를 맺고 잎사귀가 마르지 않아요."
+    },
+    {
+      "id": "BK-WIS-18",
+      "scope": "wisdom",
+      "type": "ox",
+      "difficulty": 1,
       "question": "시편 23편에서 목자는 양을 푸른 풀밭과 쉴 만한 물가로 인도한다.",
       "answer": "O",
-      "ref": "시편 23:2", "explain": "하나님이 우리를 쉬게 하시는 모습이에요." },
-    { "id": "BK-WIS-19", "scope": "wisdom", "type": "blank", "difficulty": 2,
+      "ref": "시편 23:2",
+      "explain": "하나님이 우리를 쉬게 하시는 모습이에요."
+    },
+    {
+      "id": "BK-WIS-19",
+      "scope": "wisdom",
+      "type": "blank",
+      "difficulty": 3,
       "question": "\"마음을 다하여 여호와를 신뢰하고 네 ____을 의지하지 말라\"",
-      "choices": ["명철", "이웃", "재물", "힘"], "answer": "명철",
-      "ref": "잠언 3:5", "explain": "내 생각보다 하나님을 먼저 믿으라는 말씀이에요." },
-    { "id": "BK-WIS-20", "scope": "wisdom", "type": "choice", "difficulty": 1,
+      "choices": [
+        "명철",
+        "이웃",
+        "재물",
+        "힘"
+      ],
+      "answer": "명철",
+      "ref": "잠언 3:5",
+      "explain": "내 생각보다 하나님을 먼저 믿으라는 말씀이에요."
+    },
+    {
+      "id": "BK-WIS-20",
+      "scope": "wisdom",
+      "type": "choice",
+      "difficulty": 1,
       "question": "잠언은 게으른 사람에게 어떤 동물을 보고 배우라고 하나요?",
-      "choices": ["개미", "사자", "독수리", "비둘기"], "answer": "개미",
-      "ref": "잠언 6:6-8", "explain": "개미는 시키는 이가 없어도 여름에 먹을 것을 준비해요." },
-    { "id": "BK-WIS-21", "scope": "wisdom", "type": "ox", "difficulty": 2,
+      "choices": [
+        "개미",
+        "사자",
+        "독수리",
+        "비둘기"
+      ],
+      "answer": "개미",
+      "ref": "잠언 6:6-8",
+      "explain": "개미는 시키는 이가 없어도 여름에 먹을 것을 준비해요."
+    },
+    {
+      "id": "BK-WIS-21",
+      "scope": "wisdom",
+      "type": "ox",
+      "difficulty": 2,
       "question": "잠언은 유순한 대답이 분노를 쉬게 한다고 말한다.",
       "answer": "O",
-      "ref": "잠언 15:1", "explain": "과격한 말은 노를 일으켜요." },
-    { "id": "BK-WIS-22", "scope": "wisdom", "type": "ox", "difficulty": 2,
+      "ref": "잠언 15:1",
+      "explain": "과격한 말은 노를 일으켜요."
+    },
+    {
+      "id": "BK-WIS-22",
+      "scope": "wisdom",
+      "type": "ox",
+      "difficulty": 2,
       "question": "이스라엘을 지키시는 하나님은 졸지도 주무시지도 않으신다.",
       "answer": "O",
-      "ref": "시편 121:4", "explain": "그래서 우리를 늘 지켜 주세요." },
-
-    { "id": "BK-GOS-01", "scope": "gospel", "type": "choice", "difficulty": 2,
+      "ref": "시편 121:4",
+      "explain": "그래서 우리를 늘 지켜 주세요."
+    },
+    {
+      "id": "BK-GOS-01",
+      "scope": "gospel",
+      "type": "choice",
+      "difficulty": 2,
       "question": "다음 중 동방박사들이 드린 예물이 아닌 것은?",
-      "choices": ["은", "황금", "유향", "몰약"], "answer": "은",
-      "ref": "마태복음 2:11", "explain": "박사들은 황금과 유향과 몰약을 드렸어요." },
-    { "id": "BK-GOS-02", "scope": "gospel", "type": "ox", "difficulty": 3,
+      "choices": [
+        "은",
+        "황금",
+        "유향",
+        "몰약"
+      ],
+      "answer": "은",
+      "ref": "마태복음 2:11",
+      "explain": "박사들은 황금과 유향과 몰약을 드렸어요."
+    },
+    {
+      "id": "BK-GOS-02",
+      "scope": "gospel",
+      "type": "ox",
+      "difficulty": 4,
       "question": "성경은 동방박사가 세 명이었다고 분명히 말한다.",
       "answer": "X",
-      "ref": "마태복음 2:1-11", "explain": "몇 명인지는 나오지 않아요. 예물이 세 가지였을 뿐이에요." },
-    { "id": "BK-GOS-03", "scope": "gospel", "type": "choice", "difficulty": 2,
+      "ref": "마태복음 2:1-11",
+      "explain": "몇 명인지는 나오지 않아요. 예물이 세 가지였을 뿐이에요."
+    },
+    {
+      "id": "BK-GOS-03",
+      "scope": "gospel",
+      "type": "choice",
+      "difficulty": 3,
       "question": "예수님의 이름 '임마누엘'의 뜻은?",
-      "choices": ["하나님이 함께 계심", "평화의 왕", "기름 부음 받은 자", "빛의 아들"], "answer": "하나님이 함께 계심",
-      "ref": "마태복음 1:23", "explain": "하나님이 우리와 함께 계시다는 뜻이에요." },
-    { "id": "BK-GOS-04", "scope": "gospel", "type": "blank", "difficulty": 1,
+      "choices": [
+        "하나님이 함께 계심",
+        "평화의 왕",
+        "기름 부음 받은 자",
+        "빛의 아들"
+      ],
+      "answer": "하나님이 함께 계심",
+      "ref": "마태복음 1:23",
+      "explain": "하나님이 우리와 함께 계시다는 뜻이에요."
+    },
+    {
+      "id": "BK-GOS-04",
+      "scope": "gospel",
+      "type": "blank",
+      "difficulty": 2,
       "question": "예수님은 세례를 받으신 뒤 광야에서 ____ 일을 금식하셨다.",
-      "choices": ["사십", "칠", "삼", "백"], "answer": "사십",
-      "ref": "마태복음 4:1-2", "explain": "그 뒤 마귀에게 시험을 받으셨어요." },
-    { "id": "BK-GOS-05", "scope": "gospel", "type": "choice", "difficulty": 2,
+      "choices": [
+        "사십",
+        "칠",
+        "삼",
+        "백"
+      ],
+      "answer": "사십",
+      "ref": "마태복음 4:1-2",
+      "explain": "그 뒤 마귀에게 시험을 받으셨어요."
+    },
+    {
+      "id": "BK-GOS-05",
+      "scope": "gospel",
+      "type": "choice",
+      "difficulty": 3,
       "question": "세례 요한이 입은 옷은?",
-      "choices": ["낙타털 옷", "비단옷", "양털 옷", "채색옷"], "answer": "낙타털 옷",
-      "ref": "마태복음 3:4", "explain": "허리에 가죽 띠를 띠고 메뚜기와 석청을 먹었어요." },
-    { "id": "BK-GOS-06", "scope": "gospel", "type": "blank", "difficulty": 2,
+      "choices": [
+        "낙타털 옷",
+        "비단옷",
+        "양털 옷",
+        "채색옷"
+      ],
+      "answer": "낙타털 옷",
+      "ref": "마태복음 3:4",
+      "explain": "허리에 가죽 띠를 띠고 메뚜기와 석청을 먹었어요."
+    },
+    {
+      "id": "BK-GOS-06",
+      "scope": "gospel",
+      "type": "blank",
+      "difficulty": 2,
       "question": "\"마음이 청결한 자는 복이 있나니 그들이 ____을 볼 것임이요\"",
-      "choices": ["하나님", "천국", "땅", "빛"], "answer": "하나님",
-      "ref": "마태복음 5:8", "explain": "산상수훈의 팔복 중 하나예요." },
-    { "id": "BK-GOS-07", "scope": "gospel", "type": "blank", "difficulty": 1,
+      "choices": [
+        "하나님",
+        "천국",
+        "땅",
+        "빛"
+      ],
+      "answer": "하나님",
+      "ref": "마태복음 5:8",
+      "explain": "산상수훈의 팔복 중 하나예요."
+    },
+    {
+      "id": "BK-GOS-07",
+      "scope": "gospel",
+      "type": "blank",
+      "difficulty": 1,
       "question": "예수님은 제자들에게 너희는 세상의 소금이요 세상의 ____이라 하셨다.",
-      "choices": ["빛", "별", "길", "문"], "answer": "빛",
-      "ref": "마태복음 5:13-14", "explain": "착한 행실로 하나님께 영광을 돌리라고 하셨어요." },
-    { "id": "BK-GOS-08", "scope": "gospel", "type": "ox", "difficulty": 1,
+      "choices": [
+        "빛",
+        "별",
+        "길",
+        "문"
+      ],
+      "answer": "빛",
+      "ref": "마태복음 5:13-14",
+      "explain": "착한 행실로 하나님께 영광을 돌리라고 하셨어요."
+    },
+    {
+      "id": "BK-GOS-08",
+      "scope": "gospel",
+      "type": "ox",
+      "difficulty": 1,
       "question": "예수님은 염려하지 말라고 하시며 공중의 새를 보라고 하셨다.",
       "answer": "O",
-      "ref": "마태복음 6:25-26", "explain": "하늘 아버지께서 새들도 기르신다고 하셨어요." },
-    { "id": "BK-GOS-09", "scope": "gospel", "type": "choice", "difficulty": 2,
+      "ref": "마태복음 6:25-26",
+      "explain": "하늘 아버지께서 새들도 기르신다고 하셨어요."
+    },
+    {
+      "id": "BK-GOS-09",
+      "scope": "gospel",
+      "type": "choice",
+      "difficulty": 3,
       "question": "예수님은 먼저 무엇을 구하라고 하셨나요?",
-      "choices": ["그의 나라와 의", "많은 재물", "높은 자리", "사람의 칭찬"], "answer": "그의 나라와 의",
-      "ref": "마태복음 6:33", "explain": "그러면 이 모든 것을 더하신다고 하셨어요." },
-    { "id": "BK-GOS-10", "scope": "gospel", "type": "ox", "difficulty": 2,
+      "choices": [
+        "그의 나라와 의",
+        "많은 재물",
+        "높은 자리",
+        "사람의 칭찬"
+      ],
+      "answer": "그의 나라와 의",
+      "ref": "마태복음 6:33",
+      "explain": "그러면 이 모든 것을 더하신다고 하셨어요."
+    },
+    {
+      "id": "BK-GOS-10",
+      "scope": "gospel",
+      "type": "ox",
+      "difficulty": 2,
       "question": "구제할 때는 오른손이 하는 것을 왼손이 모르게 하라고 하셨다.",
       "answer": "O",
-      "ref": "마태복음 6:3-4", "explain": "사람에게 보이려고 하지 말라는 뜻이에요." },
-    { "id": "BK-GOS-11", "scope": "gospel", "type": "choice", "difficulty": 1,
+      "ref": "마태복음 6:3-4",
+      "explain": "사람에게 보이려고 하지 말라는 뜻이에요."
+    },
+    {
+      "id": "BK-GOS-11",
+      "scope": "gospel",
+      "type": "choice",
+      "difficulty": 1,
       "question": "말씀을 듣고 행하는 사람은 어디에 집을 지은 사람과 같나요?",
-      "choices": ["반석 위", "모래 위", "강가", "풀밭"], "answer": "반석 위",
-      "ref": "마태복음 7:24-25", "explain": "비가 오고 바람이 불어도 무너지지 않았어요." },
-    { "id": "BK-GOS-12", "scope": "gospel", "type": "blank", "difficulty": 2,
+      "choices": [
+        "반석 위",
+        "모래 위",
+        "강가",
+        "풀밭"
+      ],
+      "answer": "반석 위",
+      "ref": "마태복음 7:24-25",
+      "explain": "비가 오고 바람이 불어도 무너지지 않았어요."
+    },
+    {
+      "id": "BK-GOS-12",
+      "scope": "gospel",
+      "type": "blank",
+      "difficulty": 3,
       "question": "가룟 유다는 은 ____ 을 받고 예수님을 넘겨주기로 했다.",
-      "choices": ["삼십", "이십", "백", "천"], "answer": "삼십",
-      "ref": "마태복음 26:14-15", "explain": "요셉이 팔린 값(은 이십)과 헷갈리지 마세요." },
-    { "id": "BK-GOS-13", "scope": "gospel", "type": "choice", "difficulty": 2,
+      "choices": [
+        "삼십",
+        "이십",
+        "백",
+        "천"
+      ],
+      "answer": "삼십",
+      "ref": "마태복음 26:14-15",
+      "explain": "요셉이 팔린 값(은 이십)과 헷갈리지 마세요."
+    },
+    {
+      "id": "BK-GOS-13",
+      "scope": "gospel",
+      "type": "choice",
+      "difficulty": 2,
       "question": "친구들이 지붕을 뜯고 예수님 앞에 달아 내린 사람은?",
-      "choices": ["중풍병자", "나병환자", "맹인", "어부"], "answer": "중풍병자",
-      "ref": "마가복음 2:3-5", "explain": "예수님은 그들의 믿음을 보시고 고쳐 주셨어요." },
-    { "id": "BK-GOS-14", "scope": "gospel", "type": "choice", "difficulty": 3,
+      "choices": [
+        "중풍병자",
+        "나병환자",
+        "맹인",
+        "어부"
+      ],
+      "answer": "중풍병자",
+      "ref": "마가복음 2:3-5",
+      "explain": "예수님은 그들의 믿음을 보시고 고쳐 주셨어요."
+    },
+    {
+      "id": "BK-GOS-14",
+      "scope": "gospel",
+      "type": "choice",
+      "difficulty": 4,
       "question": "여리고 길가에서 예수님께 소리쳐 눈을 뜬 맹인은?",
-      "choices": ["바디매오", "삭개오", "나사로", "야이로"], "answer": "바디매오",
-      "ref": "마가복음 10:46-52", "explain": "예수님은 네 믿음이 너를 구원하였다고 하셨어요." },
-    { "id": "BK-GOS-15", "scope": "gospel", "type": "ox", "difficulty": 1,
+      "choices": [
+        "바디매오",
+        "삭개오",
+        "나사로",
+        "야이로"
+      ],
+      "answer": "바디매오",
+      "ref": "마가복음 10:46-52",
+      "explain": "예수님은 네 믿음이 너를 구원하였다고 하셨어요."
+    },
+    {
+      "id": "BK-GOS-15",
+      "scope": "gospel",
+      "type": "ox",
+      "difficulty": 1,
       "question": "목자들이 들은 표적은 강보에 싸여 구유에 누인 아기였다.",
       "answer": "O",
-      "ref": "누가복음 2:8-12", "explain": "천사가 밤에 양 떼를 지키던 목자들에게 알려 주었어요." },
-    { "id": "BK-GOS-16", "scope": "gospel", "type": "blank", "difficulty": 2,
+      "ref": "누가복음 2:8-12",
+      "explain": "천사가 밤에 양 떼를 지키던 목자들에게 알려 주었어요."
+    },
+    {
+      "id": "BK-GOS-16",
+      "scope": "gospel",
+      "type": "blank",
+      "difficulty": 2,
       "question": "베드로는 닭이 울기 전에 예수님을 ____ 번 부인했다.",
-      "choices": ["세", "두", "일곱", "한"], "answer": "세",
-      "ref": "누가복음 22:54-62", "explain": "베드로는 주님의 말씀이 생각나 밖에 나가 심히 울었어요." },
-    { "id": "BK-GOS-17", "scope": "gospel", "type": "choice", "difficulty": 3,
+      "choices": [
+        "세",
+        "두",
+        "일곱",
+        "한"
+      ],
+      "answer": "세",
+      "ref": "누가복음 22:54-62",
+      "explain": "베드로는 주님의 말씀이 생각나 밖에 나가 심히 울었어요."
+    },
+    {
+      "id": "BK-GOS-17",
+      "scope": "gospel",
+      "type": "choice",
+      "difficulty": 4,
       "question": "부활하신 예수님이 길에서 함께 걸으신 두 제자가 가던 마을은?",
-      "choices": ["엠마오", "여리고", "베다니", "나인"], "answer": "엠마오",
-      "ref": "누가복음 24:13-31", "explain": "떡을 떼실 때 제자들의 눈이 밝아져 예수님을 알아보았어요." },
-    { "id": "BK-GOS-18", "scope": "gospel", "type": "blank", "difficulty": 1,
+      "choices": [
+        "엠마오",
+        "여리고",
+        "베다니",
+        "나인"
+      ],
+      "answer": "엠마오",
+      "ref": "누가복음 24:13-31",
+      "explain": "떡을 떼실 때 제자들의 눈이 밝아져 예수님을 알아보았어요."
+    },
+    {
+      "id": "BK-GOS-18",
+      "scope": "gospel",
+      "type": "blank",
+      "difficulty": 1,
       "question": "\"나는 선한 ____라 선한 ____는 양들을 위하여 목숨을 버리거니와\"",
-      "choices": ["목자", "왕", "어부", "농부"], "answer": "목자",
-      "ref": "요한복음 10:11", "explain": "예수님은 우리를 위해 목숨을 주신 선한 목자예요." },
-    { "id": "BK-GOS-19", "scope": "gospel", "type": "ox", "difficulty": 1,
+      "choices": [
+        "목자",
+        "왕",
+        "어부",
+        "농부"
+      ],
+      "answer": "목자",
+      "ref": "요한복음 10:11",
+      "explain": "예수님은 우리를 위해 목숨을 주신 선한 목자예요."
+    },
+    {
+      "id": "BK-GOS-19",
+      "scope": "gospel",
+      "type": "ox",
+      "difficulty": 1,
       "question": "예수님은 마지막 만찬 때 제자들의 발을 씻겨 주셨다.",
       "answer": "O",
-      "ref": "요한복음 13:4-5, 14", "explain": "서로 발을 씻어 주라고 본을 보이셨어요." },
-    { "id": "BK-GOS-20", "scope": "gospel", "type": "choice", "difficulty": 2,
+      "ref": "요한복음 13:4-5, 14",
+      "explain": "서로 발을 씻어 주라고 본을 보이셨어요."
+    },
+    {
+      "id": "BK-GOS-20",
+      "scope": "gospel",
+      "type": "choice",
+      "difficulty": 2,
       "question": "예수님 손의 못 자국을 보기 전에는 믿지 않겠다고 한 제자는?",
-      "choices": ["도마", "베드로", "요한", "빌립"], "answer": "도마",
-      "ref": "요한복음 20:24-29", "explain": "예수님은 보지 못하고 믿는 자들은 복되다고 하셨어요." },
-    { "id": "BK-GOS-21", "scope": "gospel", "type": "choice", "difficulty": 3,
+      "choices": [
+        "도마",
+        "베드로",
+        "요한",
+        "빌립"
+      ],
+      "answer": "도마",
+      "ref": "요한복음 20:24-29",
+      "explain": "예수님은 보지 못하고 믿는 자들은 복되다고 하셨어요."
+    },
+    {
+      "id": "BK-GOS-21",
+      "scope": "gospel",
+      "type": "choice",
+      "difficulty": 5,
       "question": "부활하신 예수님 말씀대로 그물을 던져 잡은 물고기는 몇 마리?",
-      "choices": ["153마리", "100마리", "12마리", "77마리"], "answer": "153마리",
-      "ref": "요한복음 21:6-11", "explain": "고기가 그렇게 많아도 그물이 찢어지지 않았어요." },
-    { "id": "BK-GOS-22", "scope": "gospel", "type": "choice", "difficulty": 3,
+      "choices": [
+        "153마리",
+        "100마리",
+        "12마리",
+        "77마리"
+      ],
+      "answer": "153마리",
+      "ref": "요한복음 21:6-11",
+      "explain": "고기가 그렇게 많아도 그물이 찢어지지 않았어요."
+    },
+    {
+      "id": "BK-GOS-22",
+      "scope": "gospel",
+      "type": "choice",
+      "difficulty": 5,
       "question": "누가가 사도행전을 써서 보낸 사람은?",
-      "choices": ["데오빌로", "디모데", "디도", "빌레몬"], "answer": "데오빌로",
-      "ref": "사도행전 1:1", "explain": "누가복음도 데오빌로에게 쓴 글이에요." },
-    { "id": "BK-GOS-23", "scope": "gospel", "type": "choice", "difficulty": 3,
+      "choices": [
+        "데오빌로",
+        "디모데",
+        "디도",
+        "빌레몬"
+      ],
+      "answer": "데오빌로",
+      "ref": "사도행전 1:1",
+      "explain": "누가복음도 데오빌로에게 쓴 글이에요."
+    },
+    {
+      "id": "BK-GOS-23",
+      "scope": "gospel",
+      "type": "choice",
+      "difficulty": 5,
       "question": "가룟 유다를 대신해 사도로 뽑힌 사람은?",
-      "choices": ["맛디아", "요셉 바사바", "바나바", "실라"], "answer": "맛디아",
-      "ref": "사도행전 1:23-26", "explain": "기도한 뒤 제비를 뽑아 맛디아가 뽑혔어요." },
-    { "id": "BK-GOS-24", "scope": "gospel", "type": "choice", "difficulty": 3,
+      "choices": [
+        "맛디아",
+        "요셉 바사바",
+        "바나바",
+        "실라"
+      ],
+      "answer": "맛디아",
+      "ref": "사도행전 1:23-26",
+      "explain": "기도한 뒤 제비를 뽑아 맛디아가 뽑혔어요."
+    },
+    {
+      "id": "BK-GOS-24",
+      "scope": "gospel",
+      "type": "choice",
+      "difficulty": 5,
       "question": "예수님 승천 후 함께 모여 기도한 사람은 약 몇 명이었나요?",
-      "choices": ["120명", "70명", "500명", "12명"], "answer": "120명",
-      "ref": "사도행전 1:14-15", "explain": "마음을 같이하여 오로지 기도에 힘썼어요." },
-    { "id": "BK-GOS-25", "scope": "gospel", "type": "choice", "difficulty": 2,
+      "choices": [
+        "120명",
+        "70명",
+        "500명",
+        "12명"
+      ],
+      "answer": "120명",
+      "ref": "사도행전 1:14-15",
+      "explain": "마음을 같이하여 오로지 기도에 힘썼어요."
+    },
+    {
+      "id": "BK-GOS-25",
+      "scope": "gospel",
+      "type": "choice",
+      "difficulty": 3,
       "question": "오순절 베드로의 설교를 듣고 세례를 받은 사람은 약 몇 명?",
-      "choices": ["삼천 명", "오천 명", "천 명", "백 명"], "answer": "삼천 명",
-      "ref": "사도행전 2:41", "explain": "그날 신도의 수가 삼천이나 더해졌어요." },
-    { "id": "BK-GOS-26", "scope": "gospel", "type": "blank", "difficulty": 2,
+      "choices": [
+        "삼천 명",
+        "오천 명",
+        "천 명",
+        "백 명"
+      ],
+      "answer": "삼천 명",
+      "ref": "사도행전 2:41",
+      "explain": "그날 신도의 수가 삼천이나 더해졌어요."
+    },
+    {
+      "id": "BK-GOS-26",
+      "scope": "gospel",
+      "type": "blank",
+      "difficulty": 3,
       "question": "베드로는 성전 미문의 걷지 못하는 사람에게 \"____과 금은 내게 없거니와\" 했다.",
-      "choices": ["은", "돈", "옷", "떡"], "answer": "은",
-      "ref": "사도행전 3:2-8", "explain": "나사렛 예수의 이름으로 일어나 걸으라고 했어요." },
-    { "id": "BK-GOS-27", "scope": "gospel", "type": "choice", "difficulty": 3,
+      "choices": [
+        "은",
+        "돈",
+        "옷",
+        "떡"
+      ],
+      "answer": "은",
+      "ref": "사도행전 3:2-8",
+      "explain": "나사렛 예수의 이름으로 일어나 걸으라고 했어요."
+    },
+    {
+      "id": "BK-GOS-27",
+      "scope": "gospel",
+      "type": "choice",
+      "difficulty": 5,
       "question": "베드로와 요한이 기도하러 성전에 올라간 시간은?",
-      "choices": ["제 구 시", "제 삼 시", "제 육 시", "제 일 시"], "answer": "제 구 시",
-      "ref": "사도행전 3:1", "explain": "제 구 시는 기도하는 시간이었어요." },
-    { "id": "BK-GOS-28", "scope": "gospel", "type": "choice", "difficulty": 2,
+      "choices": [
+        "제 구 시",
+        "제 삼 시",
+        "제 육 시",
+        "제 일 시"
+      ],
+      "answer": "제 구 시",
+      "ref": "사도행전 3:1",
+      "explain": "제 구 시는 기도하는 시간이었어요."
+    },
+    {
+      "id": "BK-GOS-28",
+      "scope": "gospel",
+      "type": "choice",
+      "difficulty": 3,
       "question": "사도들이 요셉에게 붙여 준 이름 '바나바'의 뜻은?",
-      "choices": ["위로의 아들", "빛의 아들", "우레의 아들", "평화의 아들"], "answer": "위로의 아들",
-      "ref": "사도행전 4:36", "explain": "바나바는 밭을 팔아 그 값을 사도들 발 앞에 두었어요." },
-    { "id": "BK-GOS-29", "scope": "gospel", "type": "choice", "difficulty": 3,
+      "choices": [
+        "위로의 아들",
+        "빛의 아들",
+        "우레의 아들",
+        "평화의 아들"
+      ],
+      "answer": "위로의 아들",
+      "ref": "사도행전 4:36",
+      "explain": "바나바는 밭을 팔아 그 값을 사도들 발 앞에 두었어요."
+    },
+    {
+      "id": "BK-GOS-29",
+      "scope": "gospel",
+      "type": "choice",
+      "difficulty": 4,
       "question": "땅값의 일부를 감추고 성령을 속인 부부는?",
-      "choices": ["아나니아와 삽비라", "아굴라와 브리스길라", "사가랴와 엘리사벳", "요셉과 마리아"], "answer": "아나니아와 삽비라",
-      "ref": "사도행전 5:1-4", "explain": "베드로는 사람이 아니라 하나님께 거짓말한 것이라고 했어요." },
-    { "id": "BK-GOS-30", "scope": "gospel", "type": "ox", "difficulty": 2,
+      "choices": [
+        "아나니아와 삽비라",
+        "아굴라와 브리스길라",
+        "사가랴와 엘리사벳",
+        "요셉과 마리아"
+      ],
+      "answer": "아나니아와 삽비라",
+      "ref": "사도행전 5:1-4",
+      "explain": "베드로는 사람이 아니라 하나님께 거짓말한 것이라고 했어요."
+    },
+    {
+      "id": "BK-GOS-30",
+      "scope": "gospel",
+      "type": "ox",
+      "difficulty": 3,
       "question": "스데반은 초대교회가 세운 일곱 집사 중 한 사람이었다.",
       "answer": "O",
-      "ref": "사도행전 6:3-5", "explain": "믿음과 성령이 충만한 사람이었어요." },
-    { "id": "BK-GOS-31", "scope": "gospel", "type": "ox", "difficulty": 2,
+      "ref": "사도행전 6:3-5",
+      "explain": "믿음과 성령이 충만한 사람이었어요."
+    },
+    {
+      "id": "BK-GOS-31",
+      "scope": "gospel",
+      "type": "ox",
+      "difficulty": 3,
       "question": "다메섹에서 아나니아가 안수하자 사울의 눈이 다시 보이게 되었다.",
       "answer": "O",
-      "ref": "사도행전 9:17-18", "explain": "눈에서 비늘 같은 것이 벗어졌어요." },
-    { "id": "BK-GOS-32", "scope": "gospel", "type": "ox", "difficulty": 2,
+      "ref": "사도행전 9:17-18",
+      "explain": "눈에서 비늘 같은 것이 벗어졌어요."
+    },
+    {
+      "id": "BK-GOS-32",
+      "scope": "gospel",
+      "type": "ox",
+      "difficulty": 3,
       "question": "제자들이 처음으로 '그리스도인'이라 불린 곳은 안디옥이다.",
       "answer": "O",
-      "ref": "사도행전 11:26", "explain": "바나바와 사울이 안디옥 교회에서 일 년 동안 가르쳤어요." },
-    { "id": "BK-GOS-33", "scope": "gospel", "type": "choice", "difficulty": 3,
+      "ref": "사도행전 11:26",
+      "explain": "바나바와 사울이 안디옥 교회에서 일 년 동안 가르쳤어요."
+    },
+    {
+      "id": "BK-GOS-33",
+      "scope": "gospel",
+      "type": "choice",
+      "difficulty": 4,
       "question": "성령의 말씀대로 바나바와 사울을 선교사로 보낸 교회는?",
-      "choices": ["안디옥 교회", "예루살렘 교회", "고린도 교회", "에베소 교회"], "answer": "안디옥 교회",
-      "ref": "사도행전 13:1-3", "explain": "금식하며 기도하고 두 사람에게 안수하여 보냈어요." }
+      "choices": [
+        "안디옥 교회",
+        "예루살렘 교회",
+        "고린도 교회",
+        "에베소 교회"
+      ],
+      "answer": "안디옥 교회",
+      "ref": "사도행전 13:1-3",
+      "explain": "금식하며 기도하고 두 사람에게 안수하여 보냈어요."
+    }
   ]
 }

@@ -1,6 +1,7 @@
 // 게임 진행 상태 (브라우저에 저장됨 → save.js)
 export const state = {
   name: '',
+  gender: 'm',    // 주인공 성별: 'm' 남자, 'f' 여자
   party: [],      // 함께 다니는 로고스 (최대 3) [{ species, level, exp, hp }]
   box: [],        // 교회 「로고스 쉼터」에서 기다리는 로고스
   bag: {},        // 가방 { card: 5, bread: 3, ... }
@@ -10,12 +11,16 @@ export const state = {
 
 export function resetState() {
   state.name = '';
+  state.gender = 'm';
   state.party = [];
   state.box = [];
   state.bag = {};
   state.dex = { seen: {}, caught: {} };
   state.flags = {};
 }
+
+// 주인공 그림 이름 (성별에 따라)
+export const playerTex = () => (state.gender === 'f' ? 'chr_player_f' : 'chr_player');
 
 // 맨 앞에서 함께 걷는 로고스
 export function leadPet() {

@@ -12,6 +12,7 @@ import { saveGame } from '../systems/save.js';
 import { KEY } from '../systems/touch.js';
 import { BADGES, hasBadge, badgeCount } from '../systems/story.js';
 import { SETTINGS, saveSettings } from '../systems/settings.js';
+import { loadThree } from '../world/view3d.js';
 import { sfx, playMusic, applyVolume } from '../systems/audio.js';
 
 const j = (w, pair) => w + josa(w, pair);
@@ -378,17 +379,17 @@ export class MenuScene extends Phaser.Scene {
       { label: '배경음', key: 'music', vals: [0, 1, 2, 3], names: ['끄기', '작게', '보통', '크게'] },
       { label: '효과음', key: 'sfx', vals: [true, false], names: ['켜기', '끄기'] },
       { label: '글자 속도', key: 'textSpeed', vals: [0, 1, 2], names: ['보통', '빠르게', '아주 빠르게'] },
-      { label: '퀴즈 제한 시간', key: 'timer', vals: [0, 30, 20, 15], names: ['없음', '30초', '20초', '15초'] },
+      { label: '걷는 화면', key: 'view3d', vals: [false, true], names: ['2D', '3D (시험)'] },
       { label: '돌아가기' },
     ];
     const notes = [
       '전투와 마을에서 나오는 음악의 크기예요.',
       '글자가 나올 때, 정답·오답일 때 나는 소리예요.',
       '대화창의 글자가 나오는 빠르기예요.',
-      '퀴즈 한 문제를 풀 수 있는 시간이에요. 시간이 다 되면 틀린 것으로 쳐요. 처음에는 「없음」을 추천해요.',
+      '마을과 길을 비스듬히 내려다보는 3D로 바꿔요. 아직 시험판이라, 휴대폰이 느려지면 2D로 돌려 주세요.',
       '',
     ];
-    const Y0 = 34, RH = 26;
+    const Y0 = 32, RH = 22;
     const arrow = this.t(0, 0, '▶', { color: '#e07a30' });
     const vals = [];
     ROWS.forEach((r, i) => {
@@ -419,6 +420,7 @@ export class MenuScene extends Phaser.Scene {
       saveSettings();
       applyVolume();
       if (r.key === 'music') playMusic(this.scene.get('Field')?.musicKey?.() || 'field');
+      if (r.key === 'view3d' && SETTINGS.view3d) loadThree();   // 3D 도구는 처음 켤 때 불러옴
       paint();
       sfx('select');
     };

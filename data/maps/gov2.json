@@ -1,0 +1,201 @@
+{
+  "id": "gov2",
+  "name": "정부세종청사 옥상정원",
+  "music": "field",
+  "start": {
+    "x": 2,
+    "y": 11,
+    "dir": "right"
+  },
+  "ground": [
+    "FFFFFFFFFFFFFFFFFFF",
+    "FT,,,,ppppppp,,,,TF",
+    "F.....ppppppp.....F",
+    "FhhhhhhhhqhhhhhhhhF",
+    "F,,..............,F",
+    "F.~~~..T.....T....F",
+    "F.~~~.............F",
+    "F.hhhhhhhhhhhhhhhhF",
+    "F,...............,F",
+    "F....T....T....T..F",
+    "Fhhhhhhhhhhhhhhh..F",
+    "FE...............,F",
+    "FFFFFFFFFFFFFFFFFFF"
+  ],
+  "buildings": [],
+  "warps": [
+    {
+      "x": 1,
+      "y": 11,
+      "to": "gov1",
+      "tx": 2,
+      "ty": 1,
+      "dir": "right"
+    }
+  ],
+  "signs": [
+    {
+      "x": 2,
+      "y": 5,
+      "lines": [
+        "(연못) 청사 건물들 위를 잇는 긴 옥상정원이에요.",
+        "멀리 세종호수공원이 내려다보인다."
+      ]
+    }
+  ],
+  "npcs": [
+    {
+      "id": "tr_gv_hwang",
+      "look": "grandma",
+      "x": 17,
+      "y": 9,
+      "dir": "left",
+      "sight": 2,
+      "lines": [
+        "허허, 젊은이! 옥상정원 산책 겸 한 판 할까?"
+      ],
+      "battle": {
+        "flag": "beat_tr_gv_hwang",
+        "name": "황 할아버지",
+        "title": "정원 산책객",
+        "minor": true,
+        "scope": "history",
+        "bg": "city",
+        "qBoost": 1,
+        "team": [
+          {
+            "id": "sheep2",
+            "level": 13
+          },
+          {
+            "id": "horn1",
+            "level": 13
+          }
+        ],
+        "win": [
+          "허허, 졌구먼. 다윗 왕도 젊을 때부터 말씀을 사랑했지."
+        ],
+        "reward": {
+          "bread": 1
+        },
+        "beaten": [
+          "사람은 겉모습을 보지만 하나님은 마음을 보신다네. (사무엘상 16:7)"
+        ]
+      }
+    },
+    {
+      "id": "tr_gv_yuna",
+      "look": "kid",
+      "x": 12,
+      "y": 4,
+      "dir": "left",
+      "sight": 3,
+      "lines": [
+        "옥상정원 해설사 유나예요! 여기서부터는 대결이에요!"
+      ],
+      "battle": {
+        "flag": "beat_tr_gv_yuna",
+        "name": "유나",
+        "title": "정원 해설사",
+        "minor": true,
+        "scope": "history",
+        "bg": "city",
+        "qBoost": 1,
+        "team": [
+          {
+            "id": "crow1",
+            "level": 13
+          },
+          {
+            "id": "star1",
+            "level": 13
+          },
+          {
+            "id": "stone1",
+            "level": 14
+          }
+        ],
+        "win": [
+          "와, 정 주무관님도 놀라시겠어요!"
+        ],
+        "reward": {
+          "lamp": 1
+        },
+        "beaten": [
+          "말씀 문을 열면 정 주무관님이 계세요."
+        ]
+      }
+    },
+    {
+      "id": "jung",
+      "look": "jung",
+      "x": 9,
+      "y": 1,
+      "dir": "down",
+      "lines": [
+        "어서 와요. 옥상정원 안내를 맡은 정 주무관이에요.",
+        "이스라엘의 사사와 왕들 이야기를 좋아하지요.",
+        "다윗과 솔로몬의 이야기, 얼마나 알고 있는지 볼까요?"
+      ],
+      "battle": {
+        "flag": "beat_jung",
+        "name": "정 주무관",
+        "title": "리더",
+        "scope": "history",
+        "bg": "city",
+        "qBoost": 3,
+        "team": [
+          {
+            "id": "horn1",
+            "level": 14
+          },
+          {
+            "id": "crow1",
+            "level": 14
+          },
+          {
+            "id": "ark2",
+            "level": 15
+          }
+        ],
+        "badge": "kingdom",
+        "reward": {
+          "card": 3,
+          "lamp": 1,
+          "oil": 1
+        },
+        "lastWords": "방주호, 마지막을 부탁해요!",
+        "retry": [
+          "다시 오셨군요. 역사서는 이야기 순서대로 기억하면 쉬워요."
+        ],
+        "win": [
+          "훌륭합니다! 말씀으로 나라를 다스린 왕들처럼 지혜롭군요.",
+          "사람은 겉모습을 보지만 하나님은 마음을 보신대요. (사무엘상 16:7)"
+        ],
+        "beaten": [
+          "동쪽 길로 가면 국립세종수목원이에요.",
+          "정원사 솔 님은 시편을 노래처럼 외운답니다."
+        ]
+      }
+    }
+  ],
+  "obstacles": [
+    {
+      "x": 9,
+      "y": 3,
+      "kind": "gate",
+      "flag": "obs_gov2_gate",
+      "scope": "history",
+      "level": 3,
+      "count": 3,
+      "lines": [
+        "두꺼운 나무 문이 닫혀 있다.",
+        "문 가운데 펼친 성경이 새겨져 있다. 「말씀 문」"
+      ],
+      "solved": [
+        "말씀 문이 삐걱 소리를 내며 열렸다!",
+        "리더가 있는 곳으로 가는 길이 보인다."
+      ]
+    }
+  ]
+}

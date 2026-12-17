@@ -1,0 +1,191 @@
+{
+  "id": "river2",
+  "name": "금강 카누 체험관 2층 · 홍해길",
+  "music": "church",
+  "start": {
+    "x": 2,
+    "y": 11,
+    "dir": "right"
+  },
+  "ground": [
+    "WWWWWWWWWWWWWWWWW",
+    "W~~~~~kkkkk~~~~~W",
+    "W~~~~~kkkkk~~~~~W",
+    "W~~~~~~~y~~~~~~~W",
+    "W~~yyyyyyyyyyy~~W",
+    "W~~y~~~~~~~~~~~~W",
+    "W~~y~~~~~~~~~~~~W",
+    "W~~yyyyyyyyyyy~~W",
+    "W~~~~k~~~~~~~yk~W",
+    "W~~~~~~~~~~~~y~~W",
+    "W~~~~~~~~~~~~y~~W",
+    "WDyyyyyyyyyyyy~~W",
+    "WWWWWWWWWWWWWWWWW"
+  ],
+  "buildings": [],
+  "warps": [
+    {
+      "x": 1,
+      "y": 11,
+      "to": "river1",
+      "tx": 2,
+      "ty": 1,
+      "dir": "right"
+    }
+  ],
+  "signs": [],
+  "npcs": [
+    {
+      "id": "tr_rv_junho",
+      "look": "worker",
+      "x": 14,
+      "y": 8,
+      "dir": "left",
+      "sight": 1,
+      "lines": [
+        "물 가운데 길! 여기서 한판 하자!"
+      ],
+      "battle": {
+        "flag": "beat_tr_rv_junho",
+        "name": "준호",
+        "title": "카누부",
+        "minor": true,
+        "scope": "exodus",
+        "bg": "river",
+        "qBoost": 1,
+        "team": [
+          {
+            "id": "bush1",
+            "level": 10
+          },
+          {
+            "id": "wave1",
+            "level": 10
+          }
+        ],
+        "win": [
+          "와, 바닷물이 갈라지듯 길이 열리는구나!"
+        ],
+        "reward": {
+          "bread": 1
+        },
+        "beaten": [
+          "하나님은 바다 가운데 마른 땅으로 길을 내셨어. (출애굽기 14:22)"
+        ]
+      }
+    },
+    {
+      "id": "tr_rv_sumin",
+      "look": "jia",
+      "x": 5,
+      "y": 8,
+      "dir": "up",
+      "sight": 1,
+      "lines": [
+        "카누부 주장 수민이야. 코치님께 가려면 나를 이겨야 해!"
+      ],
+      "battle": {
+        "flag": "beat_tr_rv_sumin",
+        "name": "수민",
+        "title": "카누부 주장",
+        "minor": true,
+        "scope": "exodus",
+        "bg": "river",
+        "qBoost": 1,
+        "team": [
+          {
+            "id": "manna1",
+            "level": 11
+          },
+          {
+            "id": "sheep1",
+            "level": 10
+          },
+          {
+            "id": "wave1",
+            "level": 11
+          }
+        ],
+        "win": [
+          "졌다… 코치님은 나보다 훨씬 세!"
+        ],
+        "reward": {
+          "lamp": 1
+        },
+        "beaten": [
+          "말씀 문을 열면 코치님이 기다리고 계셔."
+        ]
+      }
+    },
+    {
+      "id": "doyun",
+      "look": "doyun",
+      "x": 8,
+      "y": 1,
+      "dir": "down",
+      "lines": [
+        "홍해길 끝까지 잘 왔어! 나는 카누 코치 도윤이야.",
+        "하나님은 바다 가운데에도 길을 내셨지.",
+        "출애굽기 말씀으로 한판 겨뤄 볼까?"
+      ],
+      "battle": {
+        "flag": "beat_doyun",
+        "name": "도윤",
+        "title": "리더",
+        "scope": "exodus",
+        "bg": "river",
+        "qBoost": 3,
+        "team": [
+          {
+            "id": "wave1",
+            "level": 11
+          },
+          {
+            "id": "manna1",
+            "level": 11
+          },
+          {
+            "id": "bush1",
+            "level": 12
+          }
+        ],
+        "badge": "exodus",
+        "reward": {
+          "card": 3,
+          "lamp": 1
+        },
+        "lastWords": "떨기불씨, 마지막까지 타올라라!",
+        "retry": [
+          "노를 다시 잡았구나! 출애굽기, 한 번 더 가 보자!"
+        ],
+        "win": [
+          "좋아, 완벽한 항해였어!",
+          "광야에서도 만나를 내려 주신 하나님을 기억해. (출애굽기 16장)"
+        ],
+        "beaten": [
+          "청사로 가는 길이 열렸을 거야.",
+          "정 주무관님은 왕과 사사 이야기를 줄줄 외우신대."
+        ]
+      }
+    }
+  ],
+  "obstacles": [
+    {
+      "x": 8,
+      "y": 3,
+      "kind": "gate",
+      "flag": "obs_river2_gate",
+      "scope": "exodus",
+      "level": 3,
+      "count": 3,
+      "lines": [
+        "두꺼운 나무 문이 닫혀 있다.",
+        "문 가운데 펼친 성경이 새겨져 있다. 「말씀 문」"
+      ],
+      "solved": [
+        "말씀 문이 삐걱 소리를 내며 열렸다!",
+        "리더가 있는 곳으로 가는 길이 보인다."
+      ]
+    }
+  ]
+}

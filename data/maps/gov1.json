@@ -1,0 +1,197 @@
+{
+  "id": "gov1",
+  "name": "정부세종청사 1층 · 민원실",
+  "music": "church",
+  "start": {
+    "x": 9,
+    "y": 11,
+    "dir": "up"
+  },
+  "ground": [
+    "WWWWWWWWWWWWWWWWWWW",
+    "WEoooooooooooooobbW",
+    "WoooooooooooooooooW",
+    "WtttttttttttttooggW",
+    "WoooooooooooooooooW",
+    "WoooooooooooooooooW",
+    "WootttttttttttttttW",
+    "WoooooooooooooooooW",
+    "WoooooooooooooooooW",
+    "WgtttttttttttttoooW",
+    "WoooooooooooooooooW",
+    "WgooooooooooooooogW",
+    "WWWWWWWWWmWWWWWWWWW"
+  ],
+  "buildings": [],
+  "warps": [
+    {
+      "x": 9,
+      "y": 12,
+      "to": "govcomplex",
+      "tx": 22,
+      "ty": 6,
+      "dir": "down"
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "to": "gov2",
+      "tx": 2,
+      "ty": 11,
+      "dir": "right"
+    }
+  ],
+  "signs": [
+    {
+      "x": 16,
+      "y": 1,
+      "lines": [
+        "(안내 책장) 「옥상정원 가는 길」",
+        "엘리베이터를 타면 옥상정원으로 바로 올라가요."
+      ]
+    }
+  ],
+  "npcs": [
+    {
+      "id": "hp_청사 민원실",
+      "look": "helper",
+      "x": 5,
+      "y": 11,
+      "dir": "right",
+      "heal": true,
+      "lines": [
+        "청사 민원실에 온 걸 환영해요!"
+      ],
+      "after": [
+        "해설 봉사자예요. 로고스가 지치면 여기서 쉬어 가요.",
+        "리더는 맨 안쪽에서 기다리고 있어요. 힘내요!"
+      ],
+      "healed": [
+        "{pet|이/가} 기운을 되찾았다!",
+        "말씀으로 힘내요, {name}!"
+      ],
+      "fainted": [
+        "괜찮아요? 여기서 쉬었다 가요.",
+        "틀린 문제는 다시 배우면 돼요!",
+        "{pet|이/가} 기운을 되찾았다!"
+      ]
+    },
+    {
+      "id": "tr_gv_park",
+      "look": "worker",
+      "x": 12,
+      "y": 8,
+      "dir": "right",
+      "sight": 4,
+      "lines": [
+        "민원 번호표 뽑으셨나요? 아니면… 말씀 대결이요!"
+      ],
+      "battle": {
+        "flag": "beat_tr_gv_park",
+        "name": "박 주무관",
+        "title": "주무관",
+        "minor": true,
+        "scope": "history",
+        "bg": "city",
+        "qBoost": 1,
+        "team": [
+          {
+            "id": "horn1",
+            "level": 12
+          },
+          {
+            "id": "stone1",
+            "level": 12
+          }
+        ],
+        "win": [
+          "처리 완료! 대단하시네요."
+        ],
+        "reward": {
+          "bread": 1
+        },
+        "beaten": [
+          "역사서는 여호수아 → 사사기 → 룻기 → 사무엘 → 열왕기 순서예요."
+        ]
+      }
+    },
+    {
+      "id": "tr_gv_seoyeon",
+      "look": "jia",
+      "x": 3,
+      "y": 5,
+      "dir": "left",
+      "sight": 2,
+      "lines": [
+        "인턴 첫날인데 대결은 자신 있어요!"
+      ],
+      "battle": {
+        "flag": "beat_tr_gv_seoyeon",
+        "name": "서연",
+        "title": "인턴",
+        "minor": true,
+        "scope": "history",
+        "bg": "city",
+        "qBoost": 1,
+        "team": [
+          {
+            "id": "star1",
+            "level": 12
+          },
+          {
+            "id": "crow1",
+            "level": 13
+          }
+        ],
+        "win": [
+          "으앗, 졌어요! 더 공부할게요."
+        ],
+        "reward": {
+          "oil": 1
+        },
+        "beaten": [
+          "엘리베이터는 맨 위 왼쪽 끝이에요."
+        ]
+      }
+    },
+    {
+      "id": "tr_gv_kang",
+      "look": "student",
+      "x": 12,
+      "y": 2,
+      "dir": "right",
+      "sight": 3,
+      "lines": [
+        "옥상정원에 가시려면 저를 통과하셔야 합니다."
+      ],
+      "battle": {
+        "flag": "beat_tr_gv_kang",
+        "name": "강 사무관",
+        "title": "사무관",
+        "minor": true,
+        "scope": "history",
+        "bg": "city",
+        "qBoost": 1,
+        "team": [
+          {
+            "id": "lion1",
+            "level": 13
+          },
+          {
+            "id": "horn1",
+            "level": 13
+          }
+        ],
+        "win": [
+          "허허, 통과입니다!"
+        ],
+        "reward": {
+          "card": 1
+        },
+        "beaten": [
+          "정 주무관님은 옥상정원 맨 위에서 기다리세요."
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,1696 @@
+{
+  "_안내": "exodus 범위 문제 모음. data/quiz/src 안의 글 파일에서 tools/quiz-build.py 로 만들었어요. 고칠 때는 글 파일을 고치고 다시 만들거나, 이 파일을 직접 고쳐도 돼요.",
+  "_난이도": "difficulty: 1=★ 아주 쉬움 · 2=★★ 쉬움 · 3=★★★ 보통 · 4=★★★★ 어려움 · 5=★★★★★ 아주 어려움",
+  "questions": [
+    {
+      "id": "EXO2-001",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "아기 모세를 넣어 강가에 둔 상자는 무엇으로 만들었나요?",
+      "choices": [
+        "금",
+        "나무",
+        "갈대",
+        "돌"
+      ],
+      "answer": "갈대",
+      "ref": "출애굽기 2:3"
+    },
+    {
+      "id": "EXO2-002",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "아기 모세가 담긴 상자를 둔 강은?",
+      "choices": [
+        "홍해",
+        "나일 강",
+        "유브라데 강",
+        "요단 강"
+      ],
+      "answer": "나일 강",
+      "ref": "출애굽기 2:3"
+    },
+    {
+      "id": "EXO2-003",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "모세가 이스라엘 백성을 이끌고 나온 나라는?",
+      "choices": [
+        "가나안",
+        "블레셋",
+        "바벨론",
+        "애굽"
+      ],
+      "answer": "애굽",
+      "ref": "출애굽기 12:41"
+    },
+    {
+      "id": "EXO2-004",
+      "scope": "exodus",
+      "type": "ox",
+      "difficulty": 1,
+      "question": "하나님은 애굽에서 고생하는 이스라엘 백성의 부르짖음을 들으셨다.",
+      "answer": "O",
+      "ref": "출애굽기 2:23-24"
+    },
+    {
+      "id": "EXO2-005",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "하나님이 모세를 부르실 때 모세는 무엇을 하고 있었나요?",
+      "choices": [
+        "성 쌓기",
+        "농사",
+        "고기잡이",
+        "양을 침"
+      ],
+      "answer": "양을 침",
+      "ref": "출애굽기 3:1"
+    },
+    {
+      "id": "EXO2-006",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "하나님 말씀대로 모세가 지팡이를 땅에 던지자 무엇이 되었나요?",
+      "choices": [
+        "불",
+        "뱀",
+        "물",
+        "나무"
+      ],
+      "answer": "뱀",
+      "ref": "출애굽기 4:3"
+    },
+    {
+      "id": "EXO2-007",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "모세의 형 이름은?",
+      "choices": [
+        "아론",
+        "갈렙",
+        "훌",
+        "여호수아"
+      ],
+      "answer": "아론",
+      "ref": "출애굽기 4:14"
+    },
+    {
+      "id": "EXO2-008",
+      "scope": "exodus",
+      "type": "ox",
+      "difficulty": 1,
+      "question": "바로는 첫 번째 재앙이 내린 뒤 곧바로 이스라엘 백성을 보내 주었다.",
+      "answer": "X",
+      "ref": "출애굽기 7:22-23",
+      "explain": "바로는 마음이 완악해져서 보내지 않았어요."
+    },
+    {
+      "id": "EXO2-009",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "마지막 재앙 때 이스라엘 백성이 집 문에 바른 것은?",
+      "choices": [
+        "어린양의 피",
+        "물",
+        "포도주",
+        "기름"
+      ],
+      "answer": "어린양의 피",
+      "ref": "출애굽기 12:7"
+    },
+    {
+      "id": "EXO2-010",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "홍해를 가를 때 모세가 손에 들고 바다 위로 내민 것은?",
+      "choices": [
+        "칼",
+        "깃발",
+        "지팡이",
+        "나팔"
+      ],
+      "answer": "지팡이",
+      "ref": "출애굽기 14:16"
+    },
+    {
+      "id": "EXO2-011",
+      "scope": "exodus",
+      "type": "ox",
+      "difficulty": 1,
+      "question": "홍해를 건넌 뒤 모세와 이스라엘 백성은 하나님을 노래로 찬양했다.",
+      "answer": "O",
+      "ref": "출애굽기 15:1"
+    },
+    {
+      "id": "EXO2-012",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "광야에서 저녁에 하나님이 보내 주신 새는?",
+      "choices": [
+        "비둘기",
+        "메추라기",
+        "까마귀",
+        "참새"
+      ],
+      "answer": "메추라기",
+      "ref": "출애굽기 16:13"
+    },
+    {
+      "id": "EXO2-013",
+      "scope": "exodus",
+      "type": "ox",
+      "difficulty": 1,
+      "question": "만나는 하나님이 하늘에서 내려 주신 양식이었다.",
+      "answer": "O",
+      "ref": "출애굽기 16:4"
+    },
+    {
+      "id": "EXO2-014",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "낮에 이스라엘 백성 앞에서 길을 인도한 것은?",
+      "choices": [
+        "불기둥",
+        "무지개",
+        "별",
+        "구름기둥"
+      ],
+      "answer": "구름기둥",
+      "ref": "출애굽기 13:21"
+    },
+    {
+      "id": "EXO2-015",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "십계명을 새긴 것은?",
+      "choices": [
+        "금판",
+        "나무판",
+        "양피지",
+        "돌판"
+      ],
+      "answer": "돌판",
+      "ref": "출애굽기 31:18"
+    },
+    {
+      "id": "EXO2-016",
+      "scope": "exodus",
+      "type": "ox",
+      "difficulty": 1,
+      "question": "십계명에는 '도둑질하지 말라'는 계명이 있다.",
+      "answer": "O",
+      "ref": "출애굽기 20:15"
+    },
+    {
+      "id": "EXO2-017",
+      "scope": "exodus",
+      "type": "ox",
+      "difficulty": 1,
+      "question": "십계명에는 '거짓 증거하지 말라'는 계명이 있다.",
+      "answer": "O",
+      "ref": "출애굽기 20:16"
+    },
+    {
+      "id": "EXO2-018",
+      "scope": "exodus",
+      "type": "ox",
+      "difficulty": 1,
+      "question": "십계명에는 '날마다 금식하라'는 계명이 있다.",
+      "answer": "X",
+      "ref": "출애굽기 20:1-17"
+    },
+    {
+      "id": "EXO2-019",
+      "scope": "exodus",
+      "type": "ox",
+      "difficulty": 1,
+      "question": "백성이 금송아지를 만든 일은 하나님을 기쁘시게 했다.",
+      "answer": "X",
+      "ref": "출애굽기 32:7-10"
+    },
+    {
+      "id": "EXO2-020",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "하나님이 백성 가운데 머무시려고 만들게 하신 장막은?",
+      "choices": [
+        "궁전",
+        "성막",
+        "성전",
+        "회당"
+      ],
+      "answer": "성막",
+      "ref": "출애굽기 25:8-9"
+    },
+    {
+      "id": "EXO2-021",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "애굽 왕을 성경에서는 무엇이라고 부르나요?",
+      "choices": [
+        "가이사",
+        "다윗",
+        "느부갓네살",
+        "바로"
+      ],
+      "answer": "바로",
+      "ref": "출애굽기 1:22"
+    },
+    {
+      "id": "EXO2-022",
+      "scope": "exodus",
+      "type": "ox",
+      "difficulty": 1,
+      "question": "모세는 하나님께 받은 말씀을 백성에게 전했다.",
+      "answer": "O",
+      "ref": "출애굽기 19:7"
+    },
+    {
+      "id": "EXO2-023",
+      "scope": "exodus",
+      "type": "ox",
+      "difficulty": 2,
+      "question": "애굽 왕은 이스라엘 백성이 점점 많아지는 것을 두려워했다.",
+      "answer": "O",
+      "ref": "출애굽기 1:9-10"
+    },
+    {
+      "id": "EXO2-024",
+      "scope": "exodus",
+      "type": "ox",
+      "difficulty": 2,
+      "question": "모세의 어머니는 아기 모세를 석 달 동안 숨겨 키웠다.",
+      "answer": "O",
+      "ref": "출애굽기 2:2"
+    },
+    {
+      "id": "EXO2-025",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "떨기나무 앞에서 하나님이 모세에게 신을 벗으라 하신 까닭은?",
+      "choices": [
+        "땅이 뜨거워서",
+        "물이 있어서",
+        "신이 더러워서",
+        "거룩한 땅이라서"
+      ],
+      "answer": "거룩한 땅이라서",
+      "ref": "출애굽기 3:5"
+    },
+    {
+      "id": "EXO2-026",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "말을 잘 못한다는 모세에게 하나님이 함께 보내신 사람은?",
+      "choices": [
+        "갈렙",
+        "이드로",
+        "아론",
+        "여호수아"
+      ],
+      "answer": "아론",
+      "ref": "출애굽기 4:14-16"
+    },
+    {
+      "id": "EXO2-027",
+      "scope": "exodus",
+      "type": "ox",
+      "difficulty": 2,
+      "question": "하나님이 처음 보내려 하실 때 모세는 곧바로 기꺼이 가겠다고 했다.",
+      "answer": "X",
+      "ref": "출애굽기 4:10-13",
+      "explain": "모세는 여러 번 다른 사람을 보내 달라고 했어요."
+    },
+    {
+      "id": "EXO2-028",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "열 가지 재앙 중 하늘에서 떨어진 것은?",
+      "choices": [
+        "만나",
+        "우박",
+        "눈",
+        "별"
+      ],
+      "answer": "우박",
+      "ref": "출애굽기 9:23"
+    },
+    {
+      "id": "EXO2-029",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "유월절에 잡을 어린양은 어떤 것이어야 했나요?",
+      "choices": [
+        "병든 양",
+        "아무 양",
+        "흠 없는 양",
+        "늙은 양"
+      ],
+      "answer": "흠 없는 양",
+      "ref": "출애굽기 12:5"
+    },
+    {
+      "id": "EXO2-030",
+      "scope": "exodus",
+      "type": "ox",
+      "difficulty": 2,
+      "question": "유월절은 대대로 지키라고 하신 절기다.",
+      "answer": "O",
+      "ref": "출애굽기 12:14"
+    },
+    {
+      "id": "EXO2-031",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "홍해 앞에서 뒤쫓아 오는 애굽 군대를 본 백성은 어떻게 했나요?",
+      "choices": [
+        "기뻐 춤춤",
+        "두려워 부르짖음",
+        "잠을 잠",
+        "싸우러 나감"
+      ],
+      "answer": "두려워 부르짖음",
+      "ref": "출애굽기 14:10"
+    },
+    {
+      "id": "EXO2-032",
+      "scope": "exodus",
+      "type": "blank",
+      "difficulty": 2,
+      "question": "모세는 \"두려워하지 말고 가만히 서서 여호와의 ____을 보라\"고 했다.",
+      "choices": [
+        "심판",
+        "구원",
+        "영광",
+        "능력"
+      ],
+      "answer": "구원",
+      "ref": "출애굽기 14:13"
+    },
+    {
+      "id": "EXO2-033",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "아말렉과 싸울 때 군대를 이끌고 나가 싸운 사람은?",
+      "choices": [
+        "갈렙",
+        "아론",
+        "여호수아",
+        "훌"
+      ],
+      "answer": "여호수아",
+      "ref": "출애굽기 17:9-10"
+    },
+    {
+      "id": "EXO2-034",
+      "scope": "exodus",
+      "type": "ox",
+      "difficulty": 2,
+      "question": "아말렉과 싸울 때 모세가 손을 들면 이스라엘이 이겼다.",
+      "answer": "O",
+      "ref": "출애굽기 17:11"
+    },
+    {
+      "id": "EXO2-035",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "십계명에서 '기억하여 거룩하게 지키라'고 한 날은?",
+      "choices": [
+        "안식일",
+        "생일",
+        "초하루",
+        "유월절"
+      ],
+      "answer": "안식일",
+      "ref": "출애굽기 20:8"
+    },
+    {
+      "id": "EXO2-036",
+      "scope": "exodus",
+      "type": "ox",
+      "difficulty": 2,
+      "question": "십계명에는 이웃의 집을 탐내지 말라는 계명이 있다.",
+      "answer": "O",
+      "ref": "출애굽기 20:17"
+    },
+    {
+      "id": "EXO2-037",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "하나님이 대제사장으로 세우신 모세의 형은?",
+      "choices": [
+        "훌",
+        "아론",
+        "이드로",
+        "여호수아"
+      ],
+      "answer": "아론",
+      "ref": "출애굽기 28:1"
+    },
+    {
+      "id": "EXO2-038",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "모세의 장인 이드로는 어디의 제사장이었나요?",
+      "choices": [
+        "모압",
+        "애굽",
+        "미디안",
+        "가나안"
+      ],
+      "answer": "미디안",
+      "ref": "출애굽기 3:1"
+    },
+    {
+      "id": "EXO2-039",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "성막이 완성되자 성막에 가득 찬 것은?",
+      "choices": [
+        "여호와의 영광",
+        "물",
+        "새들",
+        "어둠"
+      ],
+      "answer": "여호와의 영광",
+      "ref": "출애굽기 40:34"
+    },
+    {
+      "id": "EXO2-040",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "구름이 성막 위에서 떠오르면 백성은 어떻게 했나요?",
+      "choices": [
+        "길을 떠남",
+        "제사함",
+        "금식함",
+        "잠을 잠"
+      ],
+      "answer": "길을 떠남",
+      "ref": "출애굽기 40:36"
+    },
+    {
+      "id": "EXO2-041",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "모세와 아론의 누이로 소고를 잡고 노래한 사람은?",
+      "choices": [
+        "십보라",
+        "미리암",
+        "드보라",
+        "한나"
+      ],
+      "answer": "미리암",
+      "ref": "출애굽기 15:20"
+    },
+    {
+      "id": "EXO2-042",
+      "scope": "exodus",
+      "type": "ox",
+      "difficulty": 2,
+      "question": "열 가지 재앙은 이스라엘 백성이 사는 고센 땅에도 똑같이 내렸다.",
+      "answer": "X",
+      "ref": "출애굽기 8:22; 9:26",
+      "explain": "하나님은 고센 땅을 구별하여 지키셨어요."
+    },
+    {
+      "id": "EXO2-043",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "처음 난 것들이 죽는 재앙이 일어난 때는?",
+      "choices": [
+        "정오",
+        "저녁",
+        "밤중",
+        "새벽"
+      ],
+      "answer": "밤중",
+      "ref": "출애굽기 12:29"
+    },
+    {
+      "id": "EXO2-044",
+      "scope": "exodus",
+      "type": "ox",
+      "difficulty": 3,
+      "question": "히브리 산파들은 하나님을 두려워하여 바로의 명령을 따르지 않았다.",
+      "answer": "O",
+      "ref": "출애굽기 1:17"
+    },
+    {
+      "id": "EXO2-045",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "'모세'라는 이름은 무엇과 관련이 있나요?",
+      "choices": [
+        "하나님이 들으심",
+        "평화",
+        "물에서 건져 냄",
+        "웃음"
+      ],
+      "answer": "물에서 건져 냄",
+      "ref": "출애굽기 2:10"
+    },
+    {
+      "id": "EXO2-046",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "모세가 미디안에서 결혼한 아내는?",
+      "choices": [
+        "라헬",
+        "룻",
+        "십보라",
+        "미리암"
+      ],
+      "answer": "십보라",
+      "ref": "출애굽기 2:21"
+    },
+    {
+      "id": "EXO2-047",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "바로가 벽돌을 만들 때 더는 주지 말라고 한 것은?",
+      "choices": [
+        "짚",
+        "흙",
+        "불",
+        "물"
+      ],
+      "answer": "짚",
+      "ref": "출애굽기 5:7"
+    },
+    {
+      "id": "EXO2-048",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "애굽 땅을 사흘 동안 덮은 재앙은?",
+      "choices": [
+        "흑암",
+        "메뚜기",
+        "피",
+        "우박"
+      ],
+      "answer": "흑암",
+      "ref": "출애굽기 10:22"
+    },
+    {
+      "id": "EXO2-049",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "우박 뒤에 남은 채소까지 먹어 치운 재앙은?",
+      "choices": [
+        "파리",
+        "이",
+        "개구리",
+        "메뚜기"
+      ],
+      "answer": "메뚜기",
+      "ref": "출애굽기 10:12-15"
+    },
+    {
+      "id": "EXO2-050",
+      "scope": "exodus",
+      "type": "ox",
+      "difficulty": 3,
+      "question": "흑암 재앙 때에도 이스라엘 자손이 사는 곳에는 빛이 있었다.",
+      "answer": "O",
+      "ref": "출애굽기 10:23"
+    },
+    {
+      "id": "EXO2-051",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "애굽을 떠날 때 이스라엘 백성이 애굽 사람에게 구해 가져간 것은?",
+      "choices": [
+        "말과 병거",
+        "곡식",
+        "무기",
+        "은금 패물과 옷"
+      ],
+      "answer": "은금 패물과 옷",
+      "ref": "출애굽기 12:35"
+    },
+    {
+      "id": "EXO2-052",
+      "scope": "exodus",
+      "type": "ox",
+      "difficulty": 3,
+      "question": "이스라엘 백성은 요셉의 유골을 가지고 애굽을 나왔다.",
+      "answer": "O",
+      "ref": "출애굽기 13:19"
+    },
+    {
+      "id": "EXO2-053",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "애굽을 급히 떠날 때 이스라엘 백성이 가져간 반죽은?",
+      "choices": [
+        "꿀 반죽",
+        "보리떡",
+        "부풀지 않은 반죽",
+        "고기"
+      ],
+      "answer": "부풀지 않은 반죽",
+      "ref": "출애굽기 12:34, 39"
+    },
+    {
+      "id": "EXO2-054",
+      "scope": "exodus",
+      "type": "ox",
+      "difficulty": 3,
+      "question": "만나는 안식일에는 내리지 않았다.",
+      "answer": "O",
+      "ref": "출애굽기 16:26-27"
+    },
+    {
+      "id": "EXO2-055",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "만나는 어떤 맛이었나요?",
+      "choices": [
+        "쓴 나물",
+        "소금",
+        "꿀 섞은 과자",
+        "고기"
+      ],
+      "answer": "꿀 섞은 과자",
+      "ref": "출애굽기 16:31"
+    },
+    {
+      "id": "EXO2-056",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "이스라엘 자손이 만나를 먹은 기간은?",
+      "choices": [
+        "7년",
+        "10년",
+        "40년",
+        "400년"
+      ],
+      "answer": "40년",
+      "ref": "출애굽기 16:35"
+    },
+    {
+      "id": "EXO2-057",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "모세에게 재판하는 일을 나누어 맡기라고 조언한 사람은?",
+      "choices": [
+        "이드로",
+        "미리암",
+        "아론",
+        "여호수아"
+      ],
+      "answer": "이드로",
+      "ref": "출애굽기 18:13-24"
+    },
+    {
+      "id": "EXO2-058",
+      "scope": "exodus",
+      "type": "ox",
+      "difficulty": 3,
+      "question": "하나님이 시내 산에 강림하실 때 우레와 번개와 빽빽한 구름이 있었다.",
+      "answer": "O",
+      "ref": "출애굽기 19:16"
+    },
+    {
+      "id": "EXO2-059",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "'네 부모를 공경하라'는 계명에 붙은 약속은?",
+      "choices": [
+        "땅에서 오래 삶",
+        "왕이 됨",
+        "병이 없음",
+        "부자가 됨"
+      ],
+      "answer": "땅에서 오래 삶",
+      "ref": "출애굽기 20:12"
+    },
+    {
+      "id": "EXO2-060",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "백성은 금송아지를 무엇이라고 불렀나요?",
+      "choices": [
+        "비의 신",
+        "바다의 신",
+        "해의 신",
+        "애굽에서 인도한 신"
+      ],
+      "answer": "애굽에서 인도한 신",
+      "ref": "출애굽기 32:4"
+    },
+    {
+      "id": "EXO2-061",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "모세가 깨뜨린 돌판 대신, 하나님이 다시 쓰시려고 깎아 오라 하신 것은?",
+      "choices": [
+        "두루마리",
+        "금판 하나",
+        "돌판 둘",
+        "나무판 둘"
+      ],
+      "answer": "돌판 둘",
+      "ref": "출애굽기 34:1"
+    },
+    {
+      "id": "EXO2-062",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "성막 안의 등잔대는 무엇으로 만들었나요?",
+      "choices": [
+        "놋",
+        "나무",
+        "순금",
+        "은"
+      ],
+      "answer": "순금",
+      "ref": "출애굽기 25:31"
+    },
+    {
+      "id": "EXO2-063",
+      "scope": "exodus",
+      "type": "ox",
+      "difficulty": 3,
+      "question": "백성은 성막 재료를 너무 많이 가져와서 그만 가져오라는 말을 들었다.",
+      "answer": "O",
+      "ref": "출애굽기 36:5-7"
+    },
+    {
+      "id": "EXO2-064",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "모세가 받은 하나님 이름을 백성에게 알릴 때 \"나를 너희에게 보내신 이는 ____\"",
+      "choices": [
+        "바로의 신",
+        "모세의 하나님",
+        "별의 주인",
+        "스스로 있는 자"
+      ],
+      "answer": "스스로 있는 자",
+      "ref": "출애굽기 3:14"
+    },
+    {
+      "id": "EXO2-065",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "열 재앙 동안 바로의 마음은 어떠했나요?",
+      "choices": [
+        "슬펐음",
+        "부드러웠음",
+        "완악했음",
+        "기뻤음"
+      ],
+      "answer": "완악했음",
+      "ref": "출애굽기 7:13"
+    },
+    {
+      "id": "EXO2-066",
+      "scope": "exodus",
+      "type": "ox",
+      "difficulty": 3,
+      "question": "애굽 요술사들도 처음 몇 가지 재앙은 비슷하게 따라 했다.",
+      "answer": "O",
+      "ref": "출애굽기 7:22; 8:7"
+    },
+    {
+      "id": "EXO2-067",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "하나님이 마라에서 \"나는 너희를 ____하는 여호와\"라고 하셨다.",
+      "choices": [
+        "치료",
+        "심판",
+        "시험",
+        "준비"
+      ],
+      "answer": "치료",
+      "ref": "출애굽기 15:26"
+    },
+    {
+      "id": "EXO2-068",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "하나님이 모세를 부르신 하나님의 산은?",
+      "choices": [
+        "호렙",
+        "느보",
+        "모리아",
+        "갈멜"
+      ],
+      "answer": "호렙",
+      "ref": "출애굽기 3:1"
+    },
+    {
+      "id": "EXO2-069",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "모세가 받은 표적 가운데, 지팡이와 손 다음 세 번째 표적은?",
+      "choices": [
+        "해가 멈춤",
+        "강물이 피가 됨",
+        "돌이 떡이 됨",
+        "불이 내림"
+      ],
+      "answer": "강물이 피가 됨",
+      "ref": "출애굽기 4:9"
+    },
+    {
+      "id": "EXO2-070",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "애굽에 내린 세 번째 재앙은?",
+      "choices": [
+        "파리",
+        "메뚜기",
+        "우박",
+        "이"
+      ],
+      "answer": "이",
+      "ref": "출애굽기 8:16-17"
+    },
+    {
+      "id": "EXO2-071",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "파리 재앙 때 파리가 없었던 땅은?",
+      "choices": [
+        "고센",
+        "미디안",
+        "가나안",
+        "시내"
+      ],
+      "answer": "고센",
+      "ref": "출애굽기 8:22"
+    },
+    {
+      "id": "EXO2-072",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "모세가 화덕의 재를 하늘로 날려 생긴 재앙은?",
+      "choices": [
+        "악성 종기",
+        "흑암",
+        "이",
+        "우박"
+      ],
+      "answer": "악성 종기",
+      "ref": "출애굽기 9:8-10"
+    },
+    {
+      "id": "EXO2-073",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "유월절 어린양 고기는 어떻게 먹었나요?",
+      "choices": [
+        "물에 삶아서",
+        "날것으로",
+        "말려서",
+        "불에 구워서"
+      ],
+      "answer": "불에 구워서",
+      "ref": "출애굽기 12:8-9"
+    },
+    {
+      "id": "EXO2-074",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "유월절 어린양 고기와 함께 먹은 나물은?",
+      "choices": [
+        "미나리",
+        "쓴 나물",
+        "향긋한 풀",
+        "단 나물"
+      ],
+      "answer": "쓴 나물",
+      "ref": "출애굽기 12:8"
+    },
+    {
+      "id": "EXO2-075",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "무교절은 며칠 동안 지켰나요?",
+      "choices": [
+        "3일",
+        "40일",
+        "7일",
+        "10일"
+      ],
+      "answer": "7일",
+      "ref": "출애굽기 12:15"
+    },
+    {
+      "id": "EXO2-076",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "하나님이 백성을 가까운 블레셋 길로 인도하지 않으신 까닭은?",
+      "choices": [
+        "길이 멀어서",
+        "물이 없어서",
+        "전쟁을 겁낼까 봐",
+        "도둑이 있어서"
+      ],
+      "answer": "전쟁을 겁낼까 봐",
+      "ref": "출애굽기 13:17"
+    },
+    {
+      "id": "EXO2-077",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "하나님이 밤새도록 불게 하셔서 바닷물을 물러가게 한 바람은?",
+      "choices": [
+        "동풍",
+        "서풍",
+        "북풍",
+        "남풍"
+      ],
+      "answer": "동풍",
+      "ref": "출애굽기 14:21"
+    },
+    {
+      "id": "EXO2-078",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "바다 가운데서 애굽 군대의 병거는 어떻게 되었나요?",
+      "choices": [
+        "날아감",
+        "불이 붙음",
+        "바퀴가 빠짐",
+        "더 빨라짐"
+      ],
+      "answer": "바퀴가 빠짐",
+      "ref": "출애굽기 14:25"
+    },
+    {
+      "id": "EXO2-079",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "홍해를 건넌 뒤 물이 써서 백성이 원망한 곳은?",
+      "choices": [
+        "시내",
+        "엘림",
+        "르비딤",
+        "마라"
+      ],
+      "answer": "마라",
+      "ref": "출애굽기 15:23"
+    },
+    {
+      "id": "EXO2-080",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "아말렉을 이긴 뒤 쌓은 제단 이름 '여호와 닛시'의 뜻은?",
+      "choices": [
+        "여호와는 나의 깃발",
+        "여호와께서 준비하심",
+        "여호와는 평강",
+        "여호와는 치료자"
+      ],
+      "answer": "여호와는 나의 깃발",
+      "ref": "출애굽기 17:15"
+    },
+    {
+      "id": "EXO2-081",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "시내 산에서 하나님은 이스라엘이 무엇이 되리라 하셨나요?",
+      "choices": [
+        "강한 군대",
+        "부자 나라",
+        "큰 성",
+        "제사장 나라"
+      ],
+      "answer": "제사장 나라",
+      "ref": "출애굽기 19:6"
+    },
+    {
+      "id": "EXO2-082",
+      "scope": "exodus",
+      "type": "blank",
+      "difficulty": 4,
+      "question": "백성은 \"여호와께서 말씀하신 모든 것을 우리가 ____하리이다\"라고 답했다.",
+      "choices": [
+        "준행",
+        "기록",
+        "의논",
+        "거절"
+      ],
+      "answer": "준행",
+      "ref": "출애굽기 19:8"
+    },
+    {
+      "id": "EXO2-083",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "언약궤 덮개 양쪽 끝에 만든 것은?",
+      "choices": [
+        "사자 둘",
+        "별 둘",
+        "그룹 둘",
+        "뿔 둘"
+      ],
+      "answer": "그룹 둘",
+      "ref": "출애굽기 25:18-20"
+    },
+    {
+      "id": "EXO2-084",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "성막 등잔대에 올려 둔 등잔은 몇 개였나요?",
+      "choices": [
+        "일곱",
+        "셋",
+        "열둘",
+        "열"
+      ],
+      "answer": "일곱",
+      "ref": "출애굽기 25:37"
+    },
+    {
+      "id": "EXO2-085",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "성막 안 상 위에 늘 차려 둔 떡은?",
+      "choices": [
+        "보리떡",
+        "진설병",
+        "만나",
+        "무교병"
+      ],
+      "answer": "진설병",
+      "ref": "출애굽기 25:30"
+    },
+    {
+      "id": "EXO2-086",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "성막 등잔불을 켜는 데 쓴 기름은?",
+      "choices": [
+        "포도즙",
+        "꿀",
+        "감람 기름",
+        "우유"
+      ],
+      "answer": "감람 기름",
+      "ref": "출애굽기 27:20"
+    },
+    {
+      "id": "EXO2-087",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "언약궤를 멜 때 고리에 꿰어 쓴 것은?",
+      "choices": [
+        "바퀴",
+        "밧줄",
+        "채",
+        "사슬"
+      ],
+      "answer": "채",
+      "ref": "출애굽기 25:14"
+    },
+    {
+      "id": "EXO2-088",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "성막 뜰에서 짐승을 태워 드리던 제단은?",
+      "choices": [
+        "등잔대",
+        "물두멍",
+        "향단",
+        "번제단"
+      ],
+      "answer": "번제단",
+      "ref": "출애굽기 27:1-2"
+    },
+    {
+      "id": "EXO2-089",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "대제사장의 흉패에 새긴 지파 이름은 몇 개였나요?",
+      "choices": [
+        "셋",
+        "열",
+        "열둘",
+        "일곱"
+      ],
+      "answer": "열둘",
+      "ref": "출애굽기 28:21"
+    },
+    {
+      "id": "EXO2-090",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "모세는 금송아지를 어떻게 했나요?",
+      "choices": [
+        "땅에 묻음",
+        "애굽에 보냄",
+        "불살라 가루로 만듦",
+        "성막에 둠"
+      ],
+      "answer": "불살라 가루로 만듦",
+      "ref": "출애굽기 32:20"
+    },
+    {
+      "id": "EXO2-091",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "모세는 하나님께 무엇을 보여 달라고 구했나요?",
+      "choices": [
+        "지팡이",
+        "새 땅",
+        "주의 영광",
+        "만나"
+      ],
+      "answer": "주의 영광",
+      "ref": "출애굽기 33:18"
+    },
+    {
+      "id": "EXO2-092",
+      "scope": "exodus",
+      "type": "ox",
+      "difficulty": 4,
+      "question": "모세는 하나님의 얼굴을 그대로 보았다.",
+      "answer": "X",
+      "ref": "출애굽기 33:20-23",
+      "explain": "하나님은 모세에게 등만 보여 주셨어요."
+    },
+    {
+      "id": "EXO2-093",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "회막을 떠나지 않고 지킨 모세의 젊은 수종자는?",
+      "choices": [
+        "갈렙",
+        "여호수아",
+        "훌",
+        "나답"
+      ],
+      "answer": "여호수아",
+      "ref": "출애굽기 33:11"
+    },
+    {
+      "id": "EXO2-094",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "바로가 이스라엘 자손에게 짓게 한 국고성 두 곳은?",
+      "choices": [
+        "비돔과 라암셋",
+        "벧엘과 세겜",
+        "여리고와 아이",
+        "소돔과 고모라"
+      ],
+      "answer": "비돔과 라암셋",
+      "ref": "출애굽기 1:11"
+    },
+    {
+      "id": "EXO2-095",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "바로의 명령을 따르지 않은 두 히브리 산파는?",
+      "choices": [
+        "한나와 브닌나",
+        "십브라와 부아",
+        "미리암과 십보라",
+        "레아와 라헬"
+      ],
+      "answer": "십브라와 부아",
+      "ref": "출애굽기 1:15"
+    },
+    {
+      "id": "EXO2-096",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "모세의 아버지 이름은?",
+      "choices": [
+        "고핫",
+        "이드로",
+        "레위",
+        "아므람"
+      ],
+      "answer": "아므람",
+      "ref": "출애굽기 6:20"
+    },
+    {
+      "id": "EXO2-097",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "모세의 어머니 이름은?",
+      "choices": [
+        "요게벳",
+        "엘리사벳",
+        "십보라",
+        "미리암"
+      ],
+      "answer": "요게벳",
+      "ref": "출애굽기 6:20"
+    },
+    {
+      "id": "EXO2-098",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "모세와 십보라가 낳은 첫아들 이름은?",
+      "choices": [
+        "게르솜",
+        "엘리에셀",
+        "아비후",
+        "나답"
+      ],
+      "answer": "게르솜",
+      "ref": "출애굽기 2:22"
+    },
+    {
+      "id": "EXO2-099",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "모세가 바로에게 처음 말할 때 나이는?",
+      "choices": [
+        "80세",
+        "60세",
+        "40세",
+        "120세"
+      ],
+      "answer": "80세",
+      "ref": "출애굽기 7:7"
+    },
+    {
+      "id": "EXO2-100",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "모세가 바로에게 처음 말할 때 아론의 나이는?",
+      "choices": [
+        "90세",
+        "83세",
+        "77세",
+        "80세"
+      ],
+      "answer": "83세",
+      "ref": "출애굽기 7:7"
+    },
+    {
+      "id": "EXO2-101",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "하나님은 아브라함·이삭·야곱에게 어떤 이름으로 나타나셨다고 하셨나요?",
+      "choices": [
+        "만군의 주",
+        "전능의 하나님",
+        "여호와",
+        "임마누엘"
+      ],
+      "answer": "전능의 하나님",
+      "ref": "출애굽기 6:3"
+    },
+    {
+      "id": "EXO2-102",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "애굽 요술사들이 따라 하지 못하고 \"하나님의 권능\"이라고 말한 재앙은?",
+      "choices": [
+        "피",
+        "이",
+        "파리",
+        "개구리"
+      ],
+      "answer": "이",
+      "ref": "출애굽기 8:18-19"
+    },
+    {
+      "id": "EXO2-103",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "다섯째 재앙으로 죽은 것은?",
+      "choices": [
+        "나무",
+        "가축",
+        "새",
+        "물고기"
+      ],
+      "answer": "가축",
+      "ref": "출애굽기 9:3-6"
+    },
+    {
+      "id": "EXO2-104",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "유월절 어린양은 그달 며칠에 골라 두었나요?",
+      "choices": [
+        "첫째 날",
+        "열나흗날",
+        "열흘",
+        "스무날"
+      ],
+      "answer": "열흘",
+      "ref": "출애굽기 12:3"
+    },
+    {
+      "id": "EXO2-105",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "유월절 어린양은 그달 며칠 해 질 때 잡았나요?",
+      "choices": [
+        "열흘",
+        "스무날",
+        "첫째 날",
+        "열나흗날"
+      ],
+      "answer": "열나흗날",
+      "ref": "출애굽기 12:6"
+    },
+    {
+      "id": "EXO2-106",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "라암셋을 떠난 이스라엘이 처음 진을 친 곳은?",
+      "choices": [
+        "엘림",
+        "르비딤",
+        "마라",
+        "숙곳"
+      ],
+      "answer": "숙곳",
+      "ref": "출애굽기 12:37"
+    },
+    {
+      "id": "EXO2-107",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "홍해를 건넌 뒤 사흘 동안 물을 찾지 못한 광야는?",
+      "choices": [
+        "바란 광야",
+        "수르 광야",
+        "신 광야",
+        "시내 광야"
+      ],
+      "answer": "수르 광야",
+      "ref": "출애굽기 15:22"
+    },
+    {
+      "id": "EXO2-108",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "만나가 처음 내린 광야는?",
+      "choices": [
+        "바란 광야",
+        "수르 광야",
+        "신 광야",
+        "유다 광야"
+      ],
+      "answer": "신 광야",
+      "ref": "출애굽기 16:1, 14"
+    },
+    {
+      "id": "EXO2-109",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "만나는 무엇처럼 생겼다고 했나요?",
+      "choices": [
+        "깟씨",
+        "쌀알",
+        "눈송이",
+        "콩"
+      ],
+      "answer": "깟씨",
+      "ref": "출애굽기 16:31"
+    },
+    {
+      "id": "EXO2-110",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "만나는 한 사람에 하루 얼마씩 거두었나요?",
+      "choices": [
+        "한 되",
+        "한 오멜",
+        "두 오멜",
+        "한 에바"
+      ],
+      "answer": "한 오멜",
+      "ref": "출애굽기 16:16"
+    },
+    {
+      "id": "EXO2-111",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "르비딤에서 물 때문에 다툰 곳에 붙인 이름은 맛사와 무엇?",
+      "choices": [
+        "마라",
+        "므리바",
+        "엘림",
+        "벧엘"
+      ],
+      "answer": "므리바",
+      "ref": "출애굽기 17:7"
+    },
+    {
+      "id": "EXO2-112",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "이스라엘이 시내 광야에 이른 것은 애굽을 떠난 지 몇째 달이었나요?",
+      "choices": [
+        "일곱째 달",
+        "열째 달",
+        "첫째 달",
+        "셋째 달"
+      ],
+      "answer": "셋째 달",
+      "ref": "출애굽기 19:1"
+    },
+    {
+      "id": "EXO2-113",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "모세가 언약을 맺을 때 산 아래 세운 기둥은 몇 개였나요?",
+      "choices": [
+        "일곱",
+        "열",
+        "열둘",
+        "셋"
+      ],
+      "answer": "열둘",
+      "ref": "출애굽기 24:4"
+    },
+    {
+      "id": "EXO2-114",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "모세가 산에 오를 때 아론과 함께 백성을 맡긴 사람은?",
+      "choices": [
+        "갈렙",
+        "훌",
+        "이드로",
+        "여호수아"
+      ],
+      "answer": "훌",
+      "ref": "출애굽기 24:14"
+    },
+    {
+      "id": "EXO2-115",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "언약궤는 무슨 나무로 만들었나요?",
+      "choices": [
+        "고페르 나무",
+        "조각목",
+        "감람나무",
+        "백향목"
+      ],
+      "answer": "조각목",
+      "ref": "출애굽기 25:10"
+    },
+    {
+      "id": "EXO2-116",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "대제사장의 흉패 안에 넣은 것은?",
+      "choices": [
+        "돌판",
+        "지팡이",
+        "만나",
+        "우림과 둠밈"
+      ],
+      "answer": "우림과 둠밈",
+      "ref": "출애굽기 28:30"
+    },
+    {
+      "id": "EXO2-117",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "아론의 네 아들 중 맏아들은?",
+      "choices": [
+        "이다말",
+        "엘르아살",
+        "나답",
+        "아비후"
+      ],
+      "answer": "나답",
+      "ref": "출애굽기 28:1"
+    },
+    {
+      "id": "EXO2-118",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "제사장이 회막에 들어갈 때 손발을 씻은 놋 그릇은?",
+      "choices": [
+        "등잔대",
+        "물두멍",
+        "향단",
+        "번제단"
+      ],
+      "answer": "물두멍",
+      "ref": "출애굽기 30:18-21"
+    },
+    {
+      "id": "EXO2-119",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "브살렐과 함께 성막 만드는 일을 맡은 단 지파 사람은?",
+      "choices": [
+        "훌",
+        "오홀리압",
+        "여호수아",
+        "이드로"
+      ],
+      "answer": "오홀리압",
+      "ref": "출애굽기 31:6"
+    },
+    {
+      "id": "EXO2-120",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "금송아지 일 뒤 \"여호와의 편에 있는 자는 내게로\" 할 때 모인 지파는?",
+      "choices": [
+        "레위",
+        "베냐민",
+        "르우벤",
+        "유다"
+      ],
+      "answer": "레위",
+      "ref": "출애굽기 32:26"
+    },
+    {
+      "id": "EXO2-121",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "성막을 세운 때는?",
+      "choices": [
+        "첫째 해 첫 달 1일",
+        "셋째 해 첫 달 1일",
+        "둘째 해 첫 달 1일",
+        "둘째 해 일곱째 달"
+      ],
+      "answer": "둘째 해 첫 달 1일",
+      "ref": "출애굽기 40:17"
+    },
+    {
+      "id": "EXO2-122",
+      "scope": "exodus",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "모세가 진 밖에 치고 하나님을 만나는 곳으로 삼은 장막 이름은?",
+      "choices": [
+        "벧엘",
+        "회막",
+        "초막",
+        "성전"
+      ],
+      "answer": "회막",
+      "ref": "출애굽기 33:7"
+    }
+  ]
+}

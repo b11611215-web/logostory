@@ -1,0 +1,280 @@
+{
+  "id": "route5",
+  "name": "책 읽는 숲길",
+  "music": "field",
+  "start": {
+    "x": 12,
+    "y": 1,
+    "dir": "down"
+  },
+  "ground": [
+    "TTTTTTTTTTTT:TTTTTTTTTTT",
+    "T...........:..........T",
+    "T.....T.....:S.******T.T",
+    "T...........:..******..T",
+    "T..::::::::::..******..T",
+    "TT.:...........******..T",
+    "T..:....T..............T",
+    "TTT:TTTTTTTTTT_______TTT",
+    "T..:................:..T",
+    "T..:...........T....:..T",
+    "T..::::::::::::::::::..T",
+    "T....********.......:.TT",
+    "T.T..********.......:..T",
+    "T...................:..T",
+    "T^^^^^^^^^^^^^^^^^^^/^^T",
+    "T^^^^^^^^^^^^^^^^^^^/^^T",
+    "T......T............:..T",
+    "T.T..........L..B...:..T",
+    "T....::::::::::::::::..T",
+    "T....:...~~~~~~~......TT",
+    "T....:...~~~~~~~..T....T",
+    "T....:.................T",
+    "TTTTT:TTTTTT_______TTTTT",
+    "T......................T",
+    "T....::::::::::::::.T..T",
+    "T*************....:....T",
+    "T*************.T..:....T",
+    "T*************....:...TT",
+    "Thhhhhhhhhhhhhhhhh:hhhhT",
+    "T..T..............:....T",
+    "T.*******...:::::::....T",
+    "T.*******...:.......T..T",
+    "T.........S.:..T.......T",
+    "TTTTTTTTTTTT:TTTTTTTTTTT"
+  ],
+  "buildings": [],
+  "warps": [
+    {
+      "x": 12,
+      "y": 0,
+      "to": "arboretum",
+      "tx": 16,
+      "ty": 22,
+      "dir": "up"
+    },
+    {
+      "x": 12,
+      "y": 33,
+      "to": "library",
+      "tx": 15,
+      "ty": 1,
+      "dir": "down"
+    }
+  ],
+  "signs": [
+    {
+      "x": 13,
+      "y": 2,
+      "lines": [
+        "책 읽는 숲길",
+        "↑ 국립세종수목원 · 국립세종도서관 ↓"
+      ]
+    },
+    {
+      "x": 10,
+      "y": 32,
+      "lines": [
+        "↓ 국립세종도서관",
+        "사서 하람은 2층 열람실에 있어요."
+      ]
+    }
+  ],
+  "npcs": [
+    {
+      "id": "tr_r5_seo",
+      "look": "jia",
+      "x": 9,
+      "y": 3,
+      "dir": "down",
+      "sight": 1,
+      "lines": [
+        "숲에서 책 읽다가 왔어. 복음서 대결 어때?"
+      ],
+      "battle": {
+        "flag": "beat_tr_r5_seo",
+        "name": "서윤",
+        "title": "독서 모임",
+        "minor": true,
+        "scope": "gospel",
+        "fallback": "genesis",
+        "bg": "garden",
+        "qBoost": 1,
+        "team": [
+          {
+            "id": "lamp1",
+            "level": 17
+          },
+          {
+            "id": "dove2",
+            "level": 17
+          }
+        ],
+        "win": [
+          "와, 말씀을 정말 많이 읽었구나!"
+        ],
+        "reward": {
+          "bread": 1
+        },
+        "beaten": [
+          "나무 줄 왼쪽 틈으로 내려가."
+        ]
+      }
+    },
+    {
+      "id": "tr_r5_hoon",
+      "look": "worker",
+      "x": 21,
+      "y": 13,
+      "dir": "left",
+      "sight": 1,
+      "lines": [
+        "절벽 계단 앞은 내가 지킨다!"
+      ],
+      "battle": {
+        "flag": "beat_tr_r5_hoon",
+        "name": "훈",
+        "title": "등산 동호회",
+        "minor": true,
+        "scope": "wisdom",
+        "fallback": "genesis",
+        "bg": "garden",
+        "qBoost": 1,
+        "team": [
+          {
+            "id": "lion1",
+            "level": 18
+          },
+          {
+            "id": "whale1",
+            "level": 17
+          }
+        ],
+        "win": [
+          "허허, 계단 내려가도 좋네."
+        ],
+        "reward": {
+          "oil": 1
+        },
+        "beaten": [
+          "다니엘은 사자 굴에서도 기도를 멈추지 않았지."
+        ]
+      }
+    },
+    {
+      "id": "tr_r5_eun",
+      "look": "student",
+      "x": 4,
+      "y": 20,
+      "dir": "right",
+      "sight": 1,
+      "lines": [
+        "연못가에서 책 읽는 중이었는데… 대결이다!"
+      ],
+      "battle": {
+        "flag": "beat_tr_r5_eun",
+        "name": "은서",
+        "title": "책벌레",
+        "minor": true,
+        "scope": "gospel",
+        "fallback": "genesis",
+        "bg": "garden",
+        "qBoost": 1,
+        "team": [
+          {
+            "id": "fish1",
+            "level": 18
+          },
+          {
+            "id": "lamp1",
+            "level": 18
+          }
+        ],
+        "win": [
+          "책도 말씀도 다 좋아하는구나!"
+        ],
+        "reward": {
+          "card": 1
+        },
+        "beaten": [
+          "아래쪽 생울타리 문은 바위가 막고 있대."
+        ]
+      }
+    },
+    {
+      "id": "tr_r5_mom",
+      "look": "grandma",
+      "x": 17,
+      "y": 25,
+      "dir": "right",
+      "sight": 0,
+      "lines": [
+        "아이랑 그림책 보러 왔어요. 한 판 할까요?"
+      ],
+      "battle": {
+        "flag": "beat_tr_r5_mom",
+        "name": "엄마 독자",
+        "title": "그림책 엄마",
+        "minor": true,
+        "scope": "gospel",
+        "fallback": "genesis",
+        "bg": "garden",
+        "qBoost": 1,
+        "team": [
+          {
+            "id": "sheep2",
+            "level": 18
+          },
+          {
+            "id": "lily1",
+            "level": 19
+          }
+        ],
+        "win": [
+          "어머, 똑똑하기도 하지!"
+        ],
+        "reward": {
+          "bread": 1
+        },
+        "beaten": [
+          "예수님은 어린아이들이 오는 것을 막지 말라고 하셨어요. (마가복음 10:14)"
+        ]
+      }
+    }
+  ],
+  "obstacles": [
+    {
+      "x": 18,
+      "y": 28,
+      "kind": "rock",
+      "flag": "obs_route5_rock",
+      "scope": "wisdom",
+      "level": 3,
+      "count": 2,
+      "lines": [
+        "생울타리 문을 커다란 바위가 막고 있다.",
+        "{pet|이/가} 바위를 밀어 보려고 힘을 모으고 있다!"
+      ],
+      "solved": [
+        "{pet|이/가} 말씀의 힘으로 바위를 치웠다!",
+        "도서관으로 가는 길이 열렸다!"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "x": 21,
+      "y": 4,
+      "item": "lamp",
+      "n": 1,
+      "flag": "item_route5_1"
+    },
+    {
+      "x": 2,
+      "y": 26,
+      "item": "card",
+      "n": 2,
+      "flag": "item_route5_2"
+    }
+  ]
+}

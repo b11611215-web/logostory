@@ -1,0 +1,193 @@
+{
+  "id": "lib1",
+  "name": "국립세종도서관 1층 · 서가",
+  "music": "church",
+  "start": {
+    "x": 9,
+    "y": 11,
+    "dir": "up"
+  },
+  "ground": [
+    "WWWWWWWWWWWWWWWWWWW",
+    "WuoobbbbbooooobbbbW",
+    "WoooooooooooooooooW",
+    "WbbbbbbbbbbbbbobbbW",
+    "WoooooooooooooooooW",
+    "WoooottooooottooogW",
+    "WoobbbbbbbbbbbbbbbW",
+    "WoooooooooooooooooW",
+    "WgooooooooooooooooW",
+    "WbbbbbbbbbbbbbooobW",
+    "WoooooooooooooooooW",
+    "WgoooottooooottoogW",
+    "WWWWWWWWWmWWWWWWWWW"
+  ],
+  "buildings": [],
+  "warps": [
+    {
+      "x": 9,
+      "y": 12,
+      "to": "library",
+      "tx": 15,
+      "ty": 10,
+      "dir": "down"
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "to": "library_in",
+      "tx": 7,
+      "ty": 9,
+      "dir": "up"
+    }
+  ],
+  "signs": [
+    {
+      "x": 6,
+      "y": 1,
+      "lines": [
+        "(서가) 성경 66권이 차례대로 꽂혀 있다.",
+        "구약 39권, 신약 27권."
+      ]
+    },
+    {
+      "x": 2,
+      "y": 9,
+      "lines": [
+        "(서가) 복음서: 마태복음, 마가복음, 누가복음, 요한복음."
+      ]
+    }
+  ],
+  "npcs": [
+    {
+      "id": "hp_도서관",
+      "look": "helper",
+      "x": 4,
+      "y": 11,
+      "dir": "right",
+      "heal": true,
+      "lines": [
+        "도서관에 온 걸 환영해요!"
+      ],
+      "after": [
+        "해설 봉사자예요. 로고스가 지치면 여기서 쉬어 가요.",
+        "리더는 맨 안쪽에서 기다리고 있어요. 힘내요!"
+      ],
+      "healed": [
+        "{pet|이/가} 기운을 되찾았다!",
+        "말씀으로 힘내요, {name}!"
+      ],
+      "fainted": [
+        "괜찮아요? 여기서 쉬었다 가요.",
+        "틀린 문제는 다시 배우면 돼요!",
+        "{pet|이/가} 기운을 되찾았다!"
+      ]
+    },
+    {
+      "id": "tr_lb_jun",
+      "look": "student",
+      "x": 12,
+      "y": 8,
+      "dir": "right",
+      "sight": 4,
+      "lines": [
+        "쉿… 조용히, 하지만 대결은 뜨겁게!"
+      ],
+      "battle": {
+        "flag": "beat_tr_lb_jun",
+        "name": "준",
+        "title": "독서 동아리",
+        "minor": true,
+        "scope": "gospel",
+        "bg": "indoor",
+        "qBoost": 1,
+        "team": [
+          {
+            "id": "fish1",
+            "level": 18
+          },
+          {
+            "id": "seed2",
+            "level": 18
+          }
+        ],
+        "win": [
+          "(속삭이며) 졌다… 대단하다."
+        ],
+        "reward": {
+          "bread": 1
+        },
+        "beaten": [
+          "열람실은 왼쪽 위 계단으로 올라가."
+        ]
+      }
+    },
+    {
+      "id": "tr_lb_yewon",
+      "look": "jia",
+      "x": 3,
+      "y": 5,
+      "dir": "left",
+      "sight": 2,
+      "lines": [
+        "복음서 읽는 중이었어. 같이 겨뤄 볼래?"
+      ],
+      "battle": {
+        "flag": "beat_tr_lb_yewon",
+        "name": "예원",
+        "title": "독서 동아리",
+        "minor": true,
+        "scope": "gospel",
+        "bg": "indoor",
+        "qBoost": 1,
+        "team": [
+          {
+            "id": "lamp1",
+            "level": 18
+          },
+          {
+            "id": "dove2",
+            "level": 19
+          }
+        ],
+        "win": [
+          "역시! 말씀을 많이 읽었구나."
+        ],
+        "reward": {
+          "oil": 1
+        },
+        "beaten": [
+          "예수님은 세상의 빛이라고 하셨어. (요한복음 8:12)"
+        ]
+      }
+    }
+  ],
+  "obstacles": [
+    {
+      "x": 14,
+      "y": 3,
+      "kind": "gate",
+      "flag": "obs_lib1_gate",
+      "scope": "gospel",
+      "level": 3,
+      "count": 3,
+      "lines": [
+        "두꺼운 나무 문이 닫혀 있다.",
+        "문 가운데 펼친 성경이 새겨져 있다. 「말씀 문」"
+      ],
+      "solved": [
+        "말씀 문이 삐걱 소리를 내며 열렸다!",
+        "리더가 있는 곳으로 가는 길이 보인다."
+      ]
+    }
+  ],
+  "items": [
+    {
+      "x": 17,
+      "y": 2,
+      "item": "lamp",
+      "n": 1,
+      "flag": "item_lib1_1"
+    }
+  ]
+}

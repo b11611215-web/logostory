@@ -1,21 +1,20 @@
-// 퀴즈 전투: 정답 → 상대에게 데미지(+연속 정답 보너스), 오답 → 내 로고스가 데미지 + 정답·근거 보여 주기
+// 퀴즈 전투: 정답 → 상대에게 데미지, 오답·시간 초과 → 내 로고스가 데미지 + 정답·근거 보여 주기
+// 데미지는 레벨과 레벨 차이로 정해짐 (연속 정답 보너스 없음). 문제마다 10초 제한
 import { WIDTH } from '../config.js';
 import { Controls } from '../systems/controls.js';
 import { DialogBox } from '../systems/dialog.js';
 import { addText, drawPanel } from '../systems/ui.js';
 import { state, markSeen } from '../systems/state.js';
 import { josa } from '../systems/text.js';
-import { pickQuestion, scopeLabel, answerText } from '../systems/quiz.js';
-import { maxHp, attack, wildMaxHp, wildAttack, DIFF_MUL, comboMul, petHp, jitter,
+import { pickQuestion, scopeLabel, answerText, DIFF, STARS, QUIZ_SECONDS } from '../systems/quiz.js';
+import { maxHp, attack, wildMaxHp, wildAttack, gapAttack, gapDefend, DIFF_MUL, petHp, jitter,
   firstAlive, battleExp, gainExp, expToNext, evolveTarget, evolve, addFriend, MAX_LEVEL } from '../systems/party.js';
 import { count, takeItem, useBread, useOil, addItem, ITEMS } from '../systems/items.js';
 import { TOUCH } from '../systems/touch.js';
 import { resolveSpecies } from '../systems/story.js';
 import { playMusic, stopMusic, playJingle, sfx } from '../systems/audio.js';
-import { SETTINGS } from '../systems/settings.js';
 
 const MENU = ['퀴즈 풀기', '가방', '초대하기', '도망가기'];
-const STARS = { 1: '★', 2: '★★', 3: '★★★' };
 const BTN = { w: 154, h: 22, x: [4, 162], y: [190, 213] };
 const FOE_MOVES = ['통통 부딪쳐 왔다!', '빙글빙글 돌며 달려들었다!', '깜짝 놀라게 했다!', '데굴데굴 굴러 왔다!'];
 
@@ -49,7 +48,7 @@ export class BattleScene extends Phaser.Scene {
     this.mode = 'busy';
 
     this.drawBackground(o.bg);
-    playMusic(this.trainer ? 'leader' : 'battle');
+    playMusic(this.trainer && !this.trainer.minor ? 'leader' : 'battle'); // 길 위의 상대(minor)는 보통 전투 음악
 
     // 로고스들 (전투에서는 16px 그림을 3배로 크게)
     this.foeSpr = this.add.sprite(WIDTH + 40, 74, 'pet_' + this.foe.id, 0).setOrigin(0.5, 1).setScale(3);
@@ -104,7 +103,11 @@ export class BattleScene extends Phaser.Scene {
     if (!state.flags.battleTutorial) {
       state.flags.battleTutorial = true;
       intro.push('(퀴즈를 맞히면 상대에게, 틀리면 내 로고스에게 데미지가 가요.)',
-        TOUCH ? '(연속으로 맞히면 공격이 점점 세져요! 답 칸을 손가락으로 바로 눌러도 돼요.)' : '(연속으로 맞히면 공격이 점점 세져요! 숫자 키 1~4나 마우스로도 답할 수 있어요.)');
+        TOUCH ? '(답 칸을 손가락으로 바로 눌러도 돼요.)' : '(숫자 키 1~4나 마우스로도 답할 수 있어요.)');
+    }
+    if (!state.flags.timerTutorial) {   // 예전 저장으로 하던 사람도 한 번은 보게
+      state.flags.timerTutorial = true;
+      intro.push(`(문제마다 ${QUIZ_SECONDS}초 안에 답해야 해요. 시간이 지나면 틀린 것으로 쳐서 HP가 깎여요!)`);
     }
     this.time.delayedCall(550, () => this.say(intro, () => this.openMenu()));
   }
@@ -269,14 +272,13 @@ export class BattleScene extends Phaser.Scene {
 
   showQuestion() {
     // 리더와의 대결은 조금 더 어려운 문제가 나옴
-    const qLevel = this.foe.level + (this.trainer ? (this.trainer.qBoost ?? 3) : 0);
-    const q = pickQuestion(this.opts.scope, this.used, qLevel, this.opts.fallback);
+    const q = pickQuestion(this.opts.scope, this.used, this.difficulty(), this.opts.fallback);
     if (!q) { this.say(['퀴즈 문항을 찾지 못했어요. 퀴즈 파일을 확인해 주세요.'], () => this.end('run')); return; }
     this.q = q;
     this.cursor = 0;
     const typeName = { choice: '4지선다', ox: 'OX', blank: '빈칸' }[q.type];
-    this.qTag.setText(`${scopeLabel(q.scope)} · ${STARS[q.difficulty]} · ${typeName}`);
-    this.qCombo.setText(this.streak >= 1 ? `연속 ${this.streak}` : '');
+    this.qTag.setText(`${scopeLabel(q.scope)} · ${STARS(q.difficulty)} · ${typeName}`);
+    this.qCombo.setText(`${QUIZ_SECONDS}초`).setColor('#3a8a50');
     this.qText.setText(q.question);
 
     const ox = q.type === 'ox';
@@ -302,18 +304,28 @@ export class BattleScene extends Phaser.Scene {
     }
     this.qUi.setVisible(true);
     this.mode = 'question';
-    this.timeLeft = SETTINGS.timer > 0 ? SETTINGS.timer * 1000 : 0;
+    // 실제 시계로 잼: 다른 창(검색·AI)으로 넘어가면 게임은 멈춰도 시간은 계속 흐름
+    this.deadline = performance.now() + QUIZ_SECONDS * 1000;
+    this.timeLeft = QUIZ_SECONDS * 1000;
     this.lastTick = 0;
     this.drawTimeBar();
     this.paintChoices();
+  }
+
+  // 이 전투의 문제 난이도 (★1~5, src/systems/quiz.js 표 참고)
+  //   관장 ★5, 길 위의 상대·라이벌·관장 도우미 ★4, 야생은 레벨로 ★1~3
+  //   맵 파일의 대결에 "difficulty": 숫자 를 적으면 그 대결만 따로 정할 수 있음
+  difficulty() {
+    const t = this.trainer;
+    if (t) return t.difficulty ?? (t.badge ? DIFF.veryHard : DIFF.hard);
+    return this.opts.diff ?? DIFF.veryEasy;
   }
 
   // 제한 시간 막대: 초록 → 노랑 → 빨강
   drawTimeBar() {
     const g = this.qTimeBar;
     g.clear();
-    if (!SETTINGS.timer) return;
-    const k = Math.max(0, this.timeLeft / (SETTINGS.timer * 1000));
+    const k = Math.max(0, this.timeLeft / (QUIZ_SECONDS * 1000));
     const col = k > 0.5 ? 0x58c070 : k > 0.25 ? 0xf0c040 : 0xe05050;
     g.fillStyle(0xd8d8e4).fillRect(10, 182, WIDTH - 20, 3);
     g.fillStyle(col).fillRect(10, 182, Math.round((WIDTH - 20) * k), 3);
@@ -354,12 +366,11 @@ export class BattleScene extends Phaser.Scene {
     this.score.bonus += q.difficulty * 2;
     this.streak++;
     this.bestStreak = Math.max(this.bestStreak, this.streak);
-    const mul = comboMul(this.streak);
-    const dmg = Math.max(1, Math.round(attack(this.pet.level) * DIFF_MUL[q.difficulty] * mul * jitter()));
+    const gap = this.pet.level - this.foe.level;
+    const dmg = Math.max(1, Math.round(attack(this.pet.level) * DIFF_MUL[q.difficulty] * gapAttack(gap) * jitter()));
     const lines = [`딩동댕! 정답이에요! (${q.ref})`];
     this.say(lines, () => {
       this.mode = 'busy';
-      if (this.streak >= 2) { this.popText(this.streak >= 4 ? '말씀 콤보!' : `${this.streak}연속 정답!`, 240, 20, '#e07a30', 16); sfx('combo'); }
       this.tweens.add({ targets: this.petSpr, x: 96, y: 108, duration: 120, yoyo: true, ease: 'Quad.out' });
       this.time.delayedCall(140, () => {
         sfx('hit');
@@ -368,7 +379,8 @@ export class BattleScene extends Phaser.Scene {
         this.foe.hp = Math.max(0, this.foe.hp - dmg);
         this.tweenHp('foe', this.foe.hp, () => {
           const msg = [`${this.petName}의 말씀 공격! ${j(this.foe.name, '에게')} ${dmg} 데미지!`];
-          if (this.streak >= 2) msg.push(`${this.streak}연속 정답이라 힘이 ×${mul} 세졌다!`);
+          if (gap >= 5 && this.foe.hp > 0) msg.push('레벨 차이가 커서 아주 잘 통했다!');
+          else if (gap <= -5 && this.foe.hp > 0) msg.push('상대 레벨이 훨씬 높아서 잘 안 통한다…');
           this.say(msg, () => (this.foe.hp <= 0 ? this.win() : this.openMenu()));
         });
       });
@@ -377,15 +389,13 @@ export class BattleScene extends Phaser.Scene {
 
   onWrong(q) {
     this.score.wrong++;
-    const lostStreak = this.streak;
     this.streak = 0;
     const ans = answerText(q);
     const lines = [`${this.timeUp ? '시간이 다 됐어요! ' : '아쉬워요! '}정답은 「${ans}」${josa(ans, '이에요/예요')}.`];
     lines.push(q.explain ? `${q.explain} (${q.ref})` : `근거 말씀: ${q.ref}`);
-    if (lostStreak >= 2) lines.push('연속 정답이 끊어졌다…');
     this.say(lines, () => {
       this.mode = 'busy';
-      const dmg = Math.max(1, Math.round(wildAttack(this.foe.level) * jitter()));
+      const dmg = Math.max(1, Math.round(wildAttack(this.foe.level) * gapDefend(this.pet.level - this.foe.level) * jitter()));
       this.tweens.add({ targets: this.foeSpr, x: 222, y: 80, duration: 120, yoyo: true, ease: 'Quad.out' });
       this.time.delayedCall(140, () => {
         sfx('hit');
@@ -797,13 +807,15 @@ export class BattleScene extends Phaser.Scene {
       }
       if (c.justA) { this.answer(this.cursor); return; }
       // 제한 시간
-      if (this.timeLeft > 0) {
-        this.timeLeft -= delta;
-        const sec = Math.ceil(this.timeLeft / 1000);
-        if (sec <= 5 && sec !== this.lastTick && this.timeLeft > 0) { this.lastTick = sec; sfx('cursor'); }
-        this.drawTimeBar();
-        if (this.timeLeft <= 0) this.answer(-1);
+      this.timeLeft = this.deadline - performance.now();
+      const sec = Math.max(0, Math.ceil(this.timeLeft / 1000));
+      if (sec !== this.lastTick) {
+        this.lastTick = sec;
+        this.qCombo.setText(`${sec}초`).setColor(sec <= 3 ? '#d04848' : sec <= 5 ? '#d08a20' : '#3a8a50');
+        if (sec <= 5 && sec > 0) sfx('cursor');
       }
+      this.drawTimeBar();
+      if (this.timeLeft <= 0) this.answer(-1);
     }
   }
 }

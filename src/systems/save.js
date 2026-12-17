@@ -11,7 +11,7 @@ export function hasSave() {
 export function saveGame(pos) {
   const data = {
     v: 1, savedAt: Date.now(), pos,
-    name: state.name, party: state.party, box: state.box, bag: state.bag, dex: state.dex, flags: state.flags,
+    name: state.name, gender: state.gender, party: state.party, box: state.box, bag: state.bag, dex: state.dex, flags: state.flags,
   };
   try { localStorage.setItem(KEY, JSON.stringify(data)); return true; }
   catch (e) { console.error('저장 실패', e); return false; }
@@ -32,6 +32,7 @@ export function loadSave() {
   const mons = window.GAME_DATA.monsters;
   const ok = (p) => p && mons[p.species];
   state.name = d.name || '';
+  state.gender = d.gender === 'f' ? 'f' : 'm';   // 예전 저장에는 없음 → 남자
   state.party = (d.party || []).filter(ok);
   state.box = (d.box || []).filter(ok);
   state.bag = d.bag || {};

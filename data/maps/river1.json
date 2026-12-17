@@ -1,0 +1,175 @@
+{
+  "id": "river1",
+  "name": "금강 카누 체험관 1층 · 광야길",
+  "music": "church",
+  "start": {
+    "x": 8,
+    "y": 11,
+    "dir": "up"
+  },
+  "ground": [
+    "WWWWWWWWWWWWWWWWW",
+    "WuyyyyyyyyyyyNyyW",
+    "WyyyyyyyyyyyyyyyW",
+    "WZZZZZZZZZZyyZZZW",
+    "WyyyyyNyyyyyyyyyW",
+    "WyyyyyyyyyyyyyyyW",
+    "WyZZZZZZZZZZZZZZW",
+    "WyyyyyyyyyyyyyyyW",
+    "Wyyy~~~yyyyNyyyyW",
+    "Wyyy~~~yyyyyyyyyW",
+    "WNyyyyyyyyyyyyNyW",
+    "WyyyyyyyyyyyyyyyW",
+    "WWWWWWWWmWWWWWWWW"
+  ],
+  "buildings": [],
+  "warps": [
+    {
+      "x": 8,
+      "y": 12,
+      "to": "geumgang",
+      "tx": 15,
+      "ty": 4,
+      "dir": "down"
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "to": "river2",
+      "tx": 2,
+      "ty": 11,
+      "dir": "right"
+    }
+  ],
+  "signs": [
+    {
+      "x": 4,
+      "y": 8,
+      "lines": [
+        "(작은 샘) 쓴 물이 단물로 바뀐 마라의 샘을 본떴어요.",
+        "(출애굽기 15:25)"
+      ]
+    },
+    {
+      "x": 13,
+      "y": 1,
+      "lines": [
+        "(천막 전시) 이스라엘 백성은 광야에서 천막을 치고 살았어요.",
+        "구름기둥과 불기둥이 길을 알려 주었대요. (출애굽기 13:21)"
+      ]
+    }
+  ],
+  "npcs": [
+    {
+      "id": "hp_카누 체험관",
+      "look": "helper",
+      "x": 10,
+      "y": 11,
+      "dir": "left",
+      "heal": true,
+      "lines": [
+        "카누 체험관에 온 걸 환영해요!"
+      ],
+      "after": [
+        "해설 봉사자예요. 로고스가 지치면 여기서 쉬어 가요.",
+        "리더는 맨 안쪽에서 기다리고 있어요. 힘내요!"
+      ],
+      "healed": [
+        "{pet|이/가} 기운을 되찾았다!",
+        "말씀으로 힘내요, {name}!"
+      ],
+      "fainted": [
+        "괜찮아요? 여기서 쉬었다 가요.",
+        "틀린 문제는 다시 배우면 돼요!",
+        "{pet|이/가} 기운을 되찾았다!"
+      ]
+    },
+    {
+      "id": "tr_rv_minho",
+      "look": "student",
+      "x": 3,
+      "y": 5,
+      "dir": "left",
+      "sight": 2,
+      "lines": [
+        "광야길은 내가 지킨다! 출애굽기로 덤벼!"
+      ],
+      "battle": {
+        "flag": "beat_tr_rv_minho",
+        "name": "민호",
+        "title": "카누부",
+        "minor": true,
+        "scope": "exodus",
+        "bg": "river",
+        "qBoost": 1,
+        "team": [
+          {
+            "id": "wave1",
+            "level": 9
+          },
+          {
+            "id": "sheep1",
+            "level": 9
+          }
+        ],
+        "win": [
+          "으, 졌다! 광야에서도 만나를 주신 하나님처럼 너도 든든하네."
+        ],
+        "reward": {
+          "bread": 1
+        },
+        "beaten": [
+          "2층은 바다 위 길이야. 도윤 코치님이 끝에 계셔."
+        ]
+      }
+    },
+    {
+      "id": "tr_rv_ara",
+      "look": "jia",
+      "x": 10,
+      "y": 1,
+      "dir": "down",
+      "sight": 1,
+      "lines": [
+        "계단으로 가려면 나를 지나가야 해!"
+      ],
+      "battle": {
+        "flag": "beat_tr_rv_ara",
+        "name": "아라",
+        "title": "카누부",
+        "minor": true,
+        "scope": "exodus",
+        "bg": "river",
+        "qBoost": 1,
+        "team": [
+          {
+            "id": "manna1",
+            "level": 10
+          },
+          {
+            "id": "dove1",
+            "level": 10
+          }
+        ],
+        "win": [
+          "대단해! 계단으로 올라가 봐."
+        ],
+        "reward": {
+          "oil": 1
+        },
+        "beaten": [
+          "홍해 길에 말씀 문이 있어. 출애굽기 문제를 준비해!"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "x": 15,
+      "y": 9,
+      "item": "card",
+      "n": 2,
+      "flag": "item_river1_1"
+    }
+  ]
+}

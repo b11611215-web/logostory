@@ -1,0 +1,268 @@
+{
+  "id": "route4",
+  "name": "세종중앙공원길",
+  "music": "field",
+  "start": {
+    "x": 1,
+    "y": 6,
+    "dir": "right"
+  },
+  "ground": [
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+    "T.*****...........h...........*******..T",
+    "T.*****....******.h.*******...*******..T",
+    "T.*****....******.h.*******...*******..T",
+    "T..........******.h.*******............T",
+    "T.S...............h....................T",
+    "::::::::::::::::::::::::::::::::::::::::",
+    "T.......:.T.......h.........:........S.T",
+    "T.......:.....T...h.....T...:......T...T",
+    "T^^^^^^^/^^^^^^^^^^^^^^^^^^^/^^^^^^^^^^T",
+    "T^^^^^^^/^^^^^^^^^^^^^^^^^^^/^^^^^^^^^^T",
+    "T.......:....ffff..L......T..........T.T",
+    "T..T....:::::::::::::::::::::::::::....T",
+    "T....T.....L.....B...ffff......T..:....T",
+    "T.........________________........:....T",
+    "T^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^/^^^^T",
+    "T^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^/^^^^T",
+    "T...........*******************........T",
+    "T.T.........*******************........T",
+    "T..::::::::::::::::::::::::::::::::.T..T",
+    "T.......T................T.............T",
+    "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT"
+  ],
+  "buildings": [],
+  "warps": [
+    {
+      "x": 0,
+      "y": 6,
+      "to": "govcomplex",
+      "tx": 32,
+      "ty": 6,
+      "dir": "left"
+    },
+    {
+      "x": 39,
+      "y": 6,
+      "to": "arboretum",
+      "tx": 1,
+      "ty": 6,
+      "dir": "right"
+    }
+  ],
+  "signs": [
+    {
+      "x": 2,
+      "y": 5,
+      "lines": [
+        "세종중앙공원길",
+        "← 정부세종청사 · 국립세종수목원 →"
+      ]
+    },
+    {
+      "x": 37,
+      "y": 7,
+      "lines": [
+        "곧 국립세종수목원이에요.",
+        "수목원 사계절 온실에는 정원사 솔이 있어요."
+      ]
+    }
+  ],
+  "npcs": [
+    {
+      "id": "tr_r4_yeon",
+      "look": "jia",
+      "x": 5,
+      "y": 4,
+      "dir": "down",
+      "sight": 2,
+      "lines": [
+        "산책길에서 만났으니 인사 대신 대결!"
+      ],
+      "battle": {
+        "flag": "beat_tr_r4_yeon",
+        "name": "연우",
+        "title": "공원 산책",
+        "minor": true,
+        "scope": "wisdom",
+        "fallback": "genesis",
+        "bg": "garden",
+        "qBoost": 1,
+        "team": [
+          {
+            "id": "lily1",
+            "level": 13
+          },
+          {
+            "id": "dove1",
+            "level": 13
+          }
+        ],
+        "win": [
+          "와, 진짜 잘한다!"
+        ],
+        "reward": {
+          "bread": 1
+        },
+        "beaten": [
+          "생울타리가 길을 막고 있어. 쓰러진 나무 쪽은 말씀으로 치울 수 있대."
+        ]
+      }
+    },
+    {
+      "id": "tr_r4_coach",
+      "look": "guard",
+      "x": 29,
+      "y": 7,
+      "dir": "left",
+      "sight": 1,
+      "lines": [
+        "계단 다 올라왔네? 마지막 관문은 나야!"
+      ],
+      "battle": {
+        "flag": "beat_tr_r4_coach",
+        "name": "강 코치",
+        "title": "축구 코치",
+        "minor": true,
+        "scope": "all",
+        "fallback": "genesis",
+        "bg": "garden",
+        "qBoost": 1,
+        "team": [
+          {
+            "id": "lion1",
+            "level": 14
+          },
+          {
+            "id": "horn1",
+            "level": 14
+          }
+        ],
+        "win": [
+          "좋은 경기였다! 수목원까지 쭉 가!"
+        ],
+        "reward": {
+          "card": 1
+        },
+        "beaten": [
+          "시편 23편 한 번 읽어 보고 가렴."
+        ]
+      }
+    },
+    {
+      "id": "tr_r4_hana",
+      "look": "kid",
+      "x": 21,
+      "y": 11,
+      "dir": "down",
+      "sight": 0,
+      "lines": [
+        "돗자리 펴 놨는데 같이 놀래? 대결로!"
+      ],
+      "battle": {
+        "flag": "beat_tr_r4_hana",
+        "name": "하나",
+        "title": "피크닉 소녀",
+        "minor": true,
+        "scope": "all",
+        "fallback": "genesis",
+        "bg": "garden",
+        "qBoost": 1,
+        "team": [
+          {
+            "id": "fig1",
+            "level": 14
+          },
+          {
+            "id": "sheep2",
+            "level": 14
+          }
+        ],
+        "win": [
+          "재밌었다! 도시락 냄새 나지?"
+        ],
+        "reward": {
+          "bread": 1
+        },
+        "beaten": [
+          "아래쪽 턱으로 뛰어내리면 숨은 길이 있어."
+        ]
+      }
+    },
+    {
+      "id": "tr_r4_min",
+      "look": "student",
+      "x": 22,
+      "y": 19,
+      "dir": "left",
+      "sight": 4,
+      "lines": [
+        "줄넘기 백 개 하고 왔어! 이번엔 말씀 대결!"
+      ],
+      "battle": {
+        "flag": "beat_tr_r4_min",
+        "name": "민혁",
+        "title": "줄넘기 선수",
+        "minor": true,
+        "scope": "wisdom",
+        "fallback": "genesis",
+        "bg": "garden",
+        "qBoost": 1,
+        "team": [
+          {
+            "id": "whale1",
+            "level": 15
+          },
+          {
+            "id": "star2",
+            "level": 14
+          }
+        ],
+        "win": [
+          "헉, 졌어! 말씀은 줄넘기보다 어렵네."
+        ],
+        "reward": {
+          "oil": 1
+        },
+        "beaten": [
+          "요나는 큰 물고기 배 속에서 사흘을 있었대. (요나 1:17)"
+        ]
+      }
+    }
+  ],
+  "obstacles": [
+    {
+      "x": 18,
+      "y": 6,
+      "kind": "log",
+      "flag": "obs_route4_log",
+      "scope": "history",
+      "level": 3,
+      "count": 2,
+      "lines": [
+        "쓰러진 나무가 생울타리 틈을 막고 있다.",
+        "{pet|이/가} 나무를 밀어 보려고 힘을 모으고 있다!"
+      ],
+      "solved": [
+        "{pet|이/가} 말씀의 힘으로 나무를 번쩍 들어 옮겼다!",
+        "청사 쪽으로 가는 지름길이 열렸다!"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "x": 3,
+      "y": 20,
+      "item": "lamp",
+      "n": 1,
+      "flag": "item_route4_1"
+    },
+    {
+      "x": 37,
+      "y": 2,
+      "item": "card",
+      "n": 2,
+      "flag": "item_route4_2"
+    }
+  ]
+}
