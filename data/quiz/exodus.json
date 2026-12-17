@@ -60,7 +60,7 @@
       "id": "EXO2-005",
       "scope": "exodus",
       "type": "choice",
-      "difficulty": 1,
+      "difficulty": 2,
       "question": "하나님이 모세를 부르실 때 모세는 무엇을 하고 있었나요?",
       "choices": [
         "성 쌓기",
@@ -154,7 +154,7 @@
       "id": "EXO2-012",
       "scope": "exodus",
       "type": "choice",
-      "difficulty": 1,
+      "difficulty": 2,
       "question": "광야에서 저녁에 하나님이 보내 주신 새는?",
       "choices": [
         "비둘기",
@@ -244,7 +244,7 @@
       "id": "EXO2-020",
       "scope": "exodus",
       "type": "choice",
-      "difficulty": 1,
+      "difficulty": 2,
       "question": "하나님이 백성 가운데 머무시려고 만들게 하신 장막은?",
       "choices": [
         "궁전",
@@ -259,7 +259,7 @@
       "id": "EXO2-021",
       "scope": "exodus",
       "type": "choice",
-      "difficulty": 1,
+      "difficulty": 2,
       "question": "애굽 왕을 성경에서는 무엇이라고 부르나요?",
       "choices": [
         "가이사",
@@ -292,7 +292,7 @@
       "id": "EXO2-024",
       "scope": "exodus",
       "type": "ox",
-      "difficulty": 2,
+      "difficulty": 3,
       "question": "모세의 어머니는 아기 모세를 석 달 동안 숨겨 키웠다.",
       "answer": "O",
       "ref": "출애굽기 2:2"
@@ -341,7 +341,7 @@
       "id": "EXO2-028",
       "scope": "exodus",
       "type": "choice",
-      "difficulty": 2,
+      "difficulty": 3,
       "question": "열 가지 재앙 중 하늘에서 떨어진 것은?",
       "choices": [
         "만나",
@@ -410,7 +410,7 @@
       "id": "EXO2-033",
       "scope": "exodus",
       "type": "choice",
-      "difficulty": 2,
+      "difficulty": 3,
       "question": "아말렉과 싸울 때 군대를 이끌고 나가 싸운 사람은?",
       "choices": [
         "갈렙",
@@ -473,7 +473,7 @@
       "id": "EXO2-038",
       "scope": "exodus",
       "type": "choice",
-      "difficulty": 2,
+      "difficulty": 3,
       "question": "모세의 장인 이드로는 어디의 제사장이었나요?",
       "choices": [
         "모압",
@@ -518,7 +518,7 @@
       "id": "EXO2-041",
       "scope": "exodus",
       "type": "choice",
-      "difficulty": 2,
+      "difficulty": 3,
       "question": "모세와 아론의 누이로 소고를 잡고 노래한 사람은?",
       "choices": [
         "십보라",
@@ -543,7 +543,7 @@
       "id": "EXO2-043",
       "scope": "exodus",
       "type": "choice",
-      "difficulty": 2,
+      "difficulty": 3,
       "question": "처음 난 것들이 죽는 재앙이 일어난 때는?",
       "choices": [
         "정오",
@@ -582,7 +582,7 @@
       "id": "EXO2-046",
       "scope": "exodus",
       "type": "choice",
-      "difficulty": 3,
+      "difficulty": 4,
       "question": "모세가 미디안에서 결혼한 아내는?",
       "choices": [
         "라헬",
@@ -699,7 +699,7 @@
       "id": "EXO2-055",
       "scope": "exodus",
       "type": "choice",
-      "difficulty": 3,
+      "difficulty": 4,
       "question": "만나는 어떤 맛이었나요?",
       "choices": [
         "쓴 나물",
@@ -753,7 +753,7 @@
       "id": "EXO2-059",
       "scope": "exodus",
       "type": "choice",
-      "difficulty": 3,
+      "difficulty": 4,
       "question": "'네 부모를 공경하라'는 계명에 붙은 약속은?",
       "choices": [
         "땅에서 오래 삶",
@@ -798,7 +798,7 @@
       "id": "EXO2-062",
       "scope": "exodus",
       "type": "choice",
-      "difficulty": 3,
+      "difficulty": 4,
       "question": "성막 안의 등잔대는 무엇으로 만들었나요?",
       "choices": [
         "놋",

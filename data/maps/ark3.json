@@ -93,6 +93,7 @@
       ],
       "battle": {
         "flag": "beat_hanbyeol",
+        "difficulty": 2,
         "name": "한별",
         "title": "리더",
         "scope": "genesis",
@@ -101,11 +102,11 @@
         "team": [
           {
             "id": "star1",
-            "level": 7
+            "level": 8
           },
           {
             "id": "ark1",
-            "level": 8
+            "level": 9
           }
         ],
         "badge": "creation",

@@ -39,7 +39,7 @@
       "id": "HIS2-004",
       "scope": "history",
       "type": "choice",
-      "difficulty": 1,
+      "difficulty": 2,
       "question": "사사 삼손이 싸운 사람들은?",
       "choices": [
         "블레셋 사람",
@@ -165,7 +165,7 @@
       "id": "HIS2-014",
       "scope": "history",
       "type": "blank",
-      "difficulty": 1,
+      "difficulty": 2,
       "question": "하나님은 사람의 외모가 아니라 ____을 보신다고 하셨다.",
       "choices": [
         "중심",
@@ -180,7 +180,7 @@
       "id": "HIS2-015",
       "scope": "history",
       "type": "choice",
-      "difficulty": 1,
+      "difficulty": 2,
       "question": "골리앗은 어느 나라 장수였나요?",
       "choices": [
         "모압",
@@ -267,7 +267,7 @@
       "id": "HIS2-022",
       "scope": "history",
       "type": "ox",
-      "difficulty": 1,
+      "difficulty": 2,
       "question": "엘리야는 회오리바람으로 하늘에 올라갔다.",
       "answer": "O",
       "ref": "열왕기하 2:11"
@@ -276,7 +276,7 @@
       "id": "HIS2-023",
       "scope": "history",
       "type": "ox",
-      "difficulty": 1,
+      "difficulty": 2,
       "question": "나아만은 요단 강에 몸을 씻고 나병이 나았다.",
       "answer": "O",
       "ref": "열왕기하 5:14"
@@ -294,7 +294,7 @@
       "id": "HIS2-025",
       "scope": "history",
       "type": "choice",
-      "difficulty": 1,
+      "difficulty": 2,
       "question": "룻이 보아스의 밭에서 한 일은?",
       "choices": [
         "양 치기",
@@ -318,7 +318,7 @@
       "id": "HIS2-027",
       "scope": "history",
       "type": "choice",
-      "difficulty": 2,
+      "difficulty": 3,
       "question": "여리고 성을 엿새 동안은 하루에 몇 번씩 돌았나요?",
       "choices": [
         "일곱 번",
@@ -450,7 +450,7 @@
       "id": "HIS2-037",
       "scope": "history",
       "type": "choice",
-      "difficulty": 2,
+      "difficulty": 3,
       "question": "다윗 왕의 아들로 아버지께 반역한 사람은?",
       "choices": [
         "나단",
@@ -540,7 +540,7 @@
       "id": "HIS2-043",
       "scope": "history",
       "type": "choice",
-      "difficulty": 2,
+      "difficulty": 3,
       "question": "엘리사는 엘리야의 영감이 몇 배나 있기를 구했나요?",
       "choices": [
         "열 배",
@@ -564,7 +564,7 @@
       "id": "HIS2-045",
       "scope": "history",
       "type": "choice",
-      "difficulty": 2,
+      "difficulty": 3,
       "question": "나오미의 가족이 흉년 때 옮겨 가 살던 곳은?",
       "choices": [
         "블레셋",
@@ -579,7 +579,7 @@
       "id": "HIS2-046",
       "scope": "history",
       "type": "choice",
-      "difficulty": 2,
+      "difficulty": 4,
       "question": "한나가 하나님께 기도한 곳은?",
       "choices": [
         "실로",
@@ -594,7 +594,7 @@
       "id": "HIS2-047",
       "scope": "history",
       "type": "choice",
-      "difficulty": 2,
+      "difficulty": 3,
       "question": "엘리 제사장은 기도하는 한나를 보고 어떻게 오해했나요?",
       "choices": [
         "화났다",
@@ -609,7 +609,7 @@
       "id": "HIS2-048",
       "scope": "history",
       "type": "choice",
-      "difficulty": 2,
+      "difficulty": 3,
       "question": "하나님께 지혜를 구할 때 솔로몬은 무엇을 통해 하나님을 만났나요?",
       "choices": [
         "천사",
@@ -624,7 +624,7 @@
       "id": "HIS2-049",
       "scope": "history",
       "type": "choice",
-      "difficulty": 2,
+      "difficulty": 3,
       "question": "예루살렘을 무너뜨리고 백성을 끌고 간 바벨론 왕은?",
       "choices": [
         "느부갓네살",
@@ -639,7 +639,7 @@
       "id": "HIS2-050",
       "scope": "history",
       "type": "choice",
-      "difficulty": 2,
+      "difficulty": 3,
       "question": "솔로몬의 어머니는?",
       "choices": [
         "하깃",
@@ -723,7 +723,7 @@
       "id": "HIS2-056",
       "scope": "history",
       "type": "choice",
-      "difficulty": 3,
+      "difficulty": 4,
       "question": "모압에 남기로 하고 나오미에게 입 맞추고 떠난 며느리는?",
       "choices": [
         "룻",
@@ -738,7 +738,7 @@
       "id": "HIS2-057",
       "scope": "history",
       "type": "choice",
-      "difficulty": 3,
+      "difficulty": 4,
       "question": "하나님이 어린 사무엘을 부르신 횟수는(마지막에 대답)?",
       "choices": [
         "한 번",
@@ -783,7 +783,7 @@
       "id": "HIS2-060",
       "scope": "history",
       "type": "choice",
-      "difficulty": 3,
+      "difficulty": 4,
       "question": "사울의 딸로 다윗의 아내가 된 사람은?",
       "choices": [
         "아비가일",
@@ -813,7 +813,7 @@
       "id": "HIS2-062",
       "scope": "history",
       "type": "choice",
-      "difficulty": 3,
+      "difficulty": 4,
       "question": "압살롬이 노새를 타고 가다 머리털이 걸린 나무는?",
       "choices": [
         "상수리나무",
@@ -948,7 +948,7 @@
       "id": "HIS2-071",
       "scope": "history",
       "type": "choice",
-      "difficulty": 3,
+      "difficulty": 4,
       "question": "나아만은 어느 나라 군대 장관이었나요?",
       "choices": [
         "아람",
@@ -1002,7 +1002,7 @@
       "id": "HIS2-075",
       "scope": "history",
       "type": "choice",
-      "difficulty": 3,
+      "difficulty": 4,
       "question": "병든 히스기야 왕이 기도하자 하나님이 더해 주신 생명은 몇 년?",
       "choices": [
         "7년",
@@ -1032,7 +1032,7 @@
       "id": "HIS2-077",
       "scope": "history",
       "type": "choice",
-      "difficulty": 3,
+      "difficulty": 4,
       "question": "다윗이 왕으로 다스린 기간은?",
       "choices": [
         "30년",
@@ -1152,7 +1152,7 @@
       "id": "HIS2-085",
       "scope": "history",
       "type": "choice",
-      "difficulty": 4,
+      "difficulty": 5,
       "question": "나오미의 남편 이름은?",
       "choices": [
         "오벳",
@@ -1227,7 +1227,7 @@
       "id": "HIS2-090",
       "scope": "history",
       "type": "choice",
-      "difficulty": 4,
+      "difficulty": 5,
       "question": "사울 왕이 블레셋과 싸우다 죽은 산은?",
       "choices": [
         "길보아 산",

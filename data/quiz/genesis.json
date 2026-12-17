@@ -6,7 +6,7 @@
       "id": "GEN2-001",
       "scope": "genesis",
       "type": "choice",
-      "difficulty": 1,
+      "difficulty": 2,
       "question": "하나님이 셋째 날 땅에서 자라게 하신 것은?",
       "choices": [
         "땅의 짐승",
@@ -22,7 +22,7 @@
       "id": "GEN2-002",
       "scope": "genesis",
       "type": "choice",
-      "difficulty": 1,
+      "difficulty": 2,
       "question": "하나님이 다섯째 날 만드신 것은?",
       "choices": [
         "해와 달",
@@ -47,7 +47,7 @@
       "id": "GEN2-004",
       "scope": "genesis",
       "type": "choice",
-      "difficulty": 1,
+      "difficulty": 2,
       "question": "하나님은 사람을 누구의 형상대로 만드셨나요?",
       "choices": [
         "짐승의 모양",
@@ -125,7 +125,7 @@
       "id": "GEN2-010",
       "scope": "genesis",
       "type": "choice",
-      "difficulty": 1,
+      "difficulty": 2,
       "question": "열매를 먹은 아담과 하와가 무화과나무 잎으로 만든 것은?",
       "choices": [
         "신발",
@@ -297,7 +297,7 @@
       "id": "GEN2-025",
       "scope": "genesis",
       "type": "choice",
-      "difficulty": 1,
+      "difficulty": 2,
       "question": "형들이 요셉을 처음에 던져 넣은 곳은?",
       "choices": [
         "강물",
@@ -352,7 +352,7 @@
       "id": "GEN2-029",
       "scope": "genesis",
       "type": "ox",
-      "difficulty": 1,
+      "difficulty": 2,
       "question": "요셉은 형들을 다시 만났을 때 처음부터 자기가 요셉이라고 밝혔다.",
       "answer": "X",
       "ref": "창세기 42:7-8",
@@ -377,7 +377,7 @@
       "id": "GEN2-031",
       "scope": "genesis",
       "type": "choice",
-      "difficulty": 2,
+      "difficulty": 3,
       "question": "하나님이 둘째 날 만드신 것은?",
       "choices": [
         "해와 달",
@@ -392,7 +392,7 @@
       "id": "GEN2-032",
       "scope": "genesis",
       "type": "choice",
-      "difficulty": 2,
+      "difficulty": 3,
       "question": "하나님이 흙으로 지은 사람의 어디에 생기를 불어넣으셨나요?",
       "choices": [
         "코",
@@ -446,7 +446,7 @@
       "id": "GEN2-036",
       "scope": "genesis",
       "type": "choice",
-      "difficulty": 2,
+      "difficulty": 3,
       "question": "하나님이 뱀에게 평생 무엇을 먹으리라고 하셨나요?",
       "choices": [
         "고기",
@@ -612,7 +612,7 @@
       "id": "GEN2-049",
       "scope": "genesis",
       "type": "ox",
-      "difficulty": 2,
+      "difficulty": 3,
       "question": "리브가는 아브라함의 종뿐 아니라 그의 낙타들에게도 물을 길어 주었다.",
       "answer": "O",
       "ref": "창세기 24:19-20"
@@ -699,7 +699,7 @@
       "id": "GEN2-056",
       "scope": "genesis",
       "type": "choice",
-      "difficulty": 2,
+      "difficulty": 3,
       "question": "형들이 요셉의 옷에 묻혀 아버지에게 보인 것은?",
       "choices": [
         "양의 털",
@@ -847,7 +847,7 @@
       "id": "GEN2-067",
       "scope": "genesis",
       "type": "choice",
-      "difficulty": 3,
+      "difficulty": 4,
       "question": "홍수 뒤 노아가 심은 것은?",
       "choices": [
         "종려나무",
@@ -871,7 +871,7 @@
       "id": "GEN2-069",
       "scope": "genesis",
       "type": "choice",
-      "difficulty": 3,
+      "difficulty": 4,
       "question": "롯이 아브람과 헤어질 때 고른 땅은?",
       "choices": [
         "가나안 산지",
@@ -955,7 +955,7 @@
       "id": "GEN2-075",
       "scope": "genesis",
       "type": "choice",
-      "difficulty": 3,
+      "difficulty": 4,
       "question": "이삭이 태어날 때 아브라함은 몇 살이었나요?",
       "choices": [
         "75세",
@@ -1039,7 +1039,7 @@
       "id": "GEN2-081",
       "scope": "genesis",
       "type": "choice",
-      "difficulty": 3,
+      "difficulty": 4,
       "question": "이삭이 축복하기 전에 에서에게 만들어 오라고 한 것은?",
       "choices": [
         "별미",
@@ -1117,7 +1117,7 @@
       "id": "GEN2-087",
       "scope": "genesis",
       "type": "choice",
-      "difficulty": 3,
+      "difficulty": 4,
       "question": "요셉이 꿈에서 본, 자기에게 절한 별은 몇 개였나요?",
       "choices": [
         "열두 개",
@@ -1132,7 +1132,7 @@
       "id": "GEN2-088",
       "scope": "genesis",
       "type": "choice",
-      "difficulty": 3,
+      "difficulty": 4,
       "question": "형들에게서 요셉을 사서 애굽으로 데려간 사람들은?",
       "choices": [
         "블레셋 사람들",
@@ -1298,7 +1298,7 @@
       "id": "GEN2-101",
       "scope": "genesis",
       "type": "choice",
-      "difficulty": 4,
+      "difficulty": 5,
       "question": "노아의 방주는 무슨 나무로 만들었나요?",
       "choices": [
         "종려나무",
@@ -1337,7 +1337,7 @@
       "id": "GEN2-104",
       "scope": "genesis",
       "type": "choice",
-      "difficulty": 4,
+      "difficulty": 3,
       "question": "하나님이 가인을 아무도 죽이지 못하게 하려고 주신 것은?",
       "choices": [
         "표",
@@ -1367,7 +1367,7 @@
       "id": "GEN2-106",
       "scope": "genesis",
       "type": "choice",
-      "difficulty": 4,
+      "difficulty": 5,
       "question": "바벨탑을 쌓은 땅은?",
       "choices": [
         "가나안",
@@ -1427,7 +1427,7 @@
       "id": "GEN2-110",
       "scope": "genesis",
       "type": "choice",
-      "difficulty": 4,
+      "difficulty": 5,
       "question": "아브라함과 아비멜렉이 우물을 두고 맹세한 곳은?",
       "choices": [
         "헤브론",
@@ -1442,7 +1442,7 @@
       "id": "GEN2-111",
       "scope": "genesis",
       "type": "choice",
-      "difficulty": 4,
+      "difficulty": 5,
       "question": "아브라함이 사라를 장사하려고 산 굴은?",
       "choices": [
         "막벨라 굴",
@@ -1533,7 +1533,7 @@
       "id": "GEN2-117",
       "scope": "genesis",
       "type": "choice",
-      "difficulty": 4,
+      "difficulty": 5,
       "question": "야곱의 딸 이름은?",
       "choices": [
         "미갈",
@@ -1708,7 +1708,7 @@
       "id": "GEN2-129",
       "scope": "genesis",
       "type": "choice",
-      "difficulty": 4,
+      "difficulty": 5,
       "question": "이삭이 판 우물을 두고 그랄 목자들과 다툰 뒤, 다툼이 없던 우물 이름은?",
       "choices": [
         "브엘",

@@ -186,7 +186,7 @@
       "id": "GOS2-015",
       "scope": "gospel",
       "type": "blank",
-      "difficulty": 1,
+      "difficulty": 2,
       "question": "예수님은 \"나는 ____의 떡이니\"라고 말씀하셨다.",
       "choices": [
         "하늘",
@@ -303,7 +303,7 @@
       "id": "GOS2-024",
       "scope": "gospel",
       "type": "choice",
-      "difficulty": 1,
+      "difficulty": 2,
       "question": "예수님 비유에서 아주 작은 씨가 큰 나무가 되는 것은?",
       "choices": [
         "보리",
@@ -351,7 +351,7 @@
       "id": "GOS2-028",
       "scope": "gospel",
       "type": "blank",
-      "difficulty": 1,
+      "difficulty": 2,
       "question": "\"하나님이 세상을 이처럼 사랑하사 ____를 주셨으니\"",
       "choices": [
         "성전",
@@ -381,7 +381,7 @@
       "id": "GOS2-030",
       "scope": "gospel",
       "type": "choice",
-      "difficulty": 1,
+      "difficulty": 2,
       "question": "감옥에 갇힌 베드로를 깨워 데리고 나간 것은?",
       "choices": [
         "천사",
@@ -411,7 +411,7 @@
       "id": "GOS2-032",
       "scope": "gospel",
       "type": "choice",
-      "difficulty": 2,
+      "difficulty": 3,
       "question": "요셉과 마리아가 아기 예수님을 데리고 피한 나라는?",
       "choices": [
         "바벨론",
@@ -501,7 +501,7 @@
       "id": "GOS2-038",
       "scope": "gospel",
       "type": "choice",
-      "difficulty": 2,
+      "difficulty": 3,
       "question": "세리였다가 예수님의 제자가 된 사람은?",
       "choices": [
         "빌립",
@@ -576,7 +576,7 @@
       "id": "GOS2-043",
       "scope": "gospel",
       "type": "choice",
-      "difficulty": 2,
+      "difficulty": 3,
       "question": "예수님 비유에서 등불은 어디에 두라고 하셨나요?",
       "choices": [
         "등경 위",
@@ -645,7 +645,7 @@
       "id": "GOS2-048",
       "scope": "gospel",
       "type": "choice",
-      "difficulty": 2,
+      "difficulty": 3,
       "question": "예루살렘에 들어가시는 예수님을 맞으며 사람들이 길에 편 것은?",
       "choices": [
         "양탄자",
@@ -690,7 +690,7 @@
       "id": "GOS2-051",
       "scope": "gospel",
       "type": "choice",
-      "difficulty": 2,
+      "difficulty": 3,
       "question": "예수님이 잡히시기 전 기도하신 곳은?",
       "choices": [
         "갈릴리",
@@ -750,7 +750,7 @@
       "id": "GOS2-055",
       "scope": "gospel",
       "type": "choice",
-      "difficulty": 2,
+      "difficulty": 3,
       "question": "돌에 맞아 순교한 첫 사람은?",
       "choices": [
         "빌립",
@@ -828,7 +828,7 @@
       "id": "GOS2-061",
       "scope": "gospel",
       "type": "choice",
-      "difficulty": 3,
+      "difficulty": 4,
       "question": "세례 요한의 아버지는?",
       "choices": [
         "엘리",
@@ -843,7 +843,7 @@
       "id": "GOS2-062",
       "scope": "gospel",
       "type": "choice",
-      "difficulty": 3,
+      "difficulty": 4,
       "question": "천사의 말을 믿지 않아 한동안 말을 못 하게 된 사람은?",
       "choices": [
         "시므온",
@@ -888,7 +888,7 @@
       "id": "GOS2-065",
       "scope": "gospel",
       "type": "choice",
-      "difficulty": 3,
+      "difficulty": 4,
       "question": "\"온유한 자는 복이 있나니 그들이 ____을 기업으로 받을 것임이요\"",
       "choices": [
         "성",
@@ -918,7 +918,7 @@
       "id": "GOS2-067",
       "scope": "gospel",
       "type": "choice",
-      "difficulty": 3,
+      "difficulty": 4,
       "question": "오천 명을 먹이고 남은 조각을 거둔 바구니는 몇 개였나요?",
       "choices": [
         "열두",
@@ -1023,7 +1023,7 @@
       "id": "GOS2-074",
       "scope": "gospel",
       "type": "choice",
-      "difficulty": 3,
+      "difficulty": 4,
       "question": "예수님은 부활하신 뒤 며칠 동안 제자들에게 보이셨나요?",
       "choices": [
         "사십 일",
@@ -1452,7 +1452,7 @@
       "id": "GOS2-103",
       "scope": "gospel",
       "type": "choice",
-      "difficulty": 4,
+      "difficulty": 3,
       "question": "세례 요한이 광야에서 먹은 음식은?",
       "choices": [
         "메뚜기와 석청",
@@ -1602,7 +1602,7 @@
       "id": "GOS2-113",
       "scope": "gospel",
       "type": "choice",
-      "difficulty": 4,
+      "difficulty": 5,
       "question": "베데스다 못가에서 고침받은 사람은 몇 년 동안 병들어 있었나요?",
       "choices": [
         "40년",
@@ -1722,7 +1722,7 @@
       "id": "GOS2-121",
       "scope": "gospel",
       "type": "choice",
-      "difficulty": 4,
+      "difficulty": 5,
       "question": "예수님을 심문한 대제사장은?",
       "choices": [
         "빌라도",
@@ -2241,7 +2241,7 @@
       "id": "GOS2-156",
       "scope": "gospel",
       "type": "choice",
-      "difficulty": 5,
+      "difficulty": 4,
       "question": "예수님이 하늘로 올라가신 산은?",
       "choices": [
         "모리아 산",

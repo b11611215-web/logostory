@@ -206,6 +206,7 @@
       ],
       "battle": {
         "flag": "beat_sol",
+        "difficulty": 4,
         "name": "솔",
         "title": "리더",
         "scope": "wisdom",
@@ -252,7 +253,7 @@
       "kind": "gate",
       "flag": "obs_green_gate",
       "scope": "wisdom",
-      "level": 3,
+      "difficulty": 3,
       "count": 3,
       "lines": [
         "두꺼운 나무 문이 닫혀 있다.",

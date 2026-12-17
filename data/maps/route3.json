@@ -237,7 +237,7 @@
       "kind": "rock",
       "flag": "obs_route3_rock",
       "scope": "exodus",
-      "level": 3,
+      "difficulty": 2,
       "count": 2,
       "lines": [
         "다리 위에 커다란 바위가 떨어져 있다.",

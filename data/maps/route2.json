@@ -240,7 +240,7 @@
       "kind": "rock",
       "flag": "obs_route2_rock",
       "scope": "genesis",
-      "level": 3,
+      "difficulty": 1,
       "count": 2,
       "lines": [
         "커다란 바위가 길을 막고 있다.",

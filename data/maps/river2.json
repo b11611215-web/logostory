@@ -130,6 +130,7 @@
       ],
       "battle": {
         "flag": "beat_doyun",
+        "difficulty": 3,
         "name": "도윤",
         "title": "리더",
         "scope": "exodus",
@@ -138,15 +139,15 @@
         "team": [
           {
             "id": "wave1",
-            "level": 11
+            "level": 12
           },
           {
             "id": "manna1",
-            "level": 11
+            "level": 12
           },
           {
             "id": "bush1",
-            "level": 12
+            "level": 13
           }
         ],
         "badge": "exodus",
@@ -176,7 +177,7 @@
       "kind": "gate",
       "flag": "obs_river2_gate",
       "scope": "exodus",
-      "level": 3,
+      "difficulty": 2,
       "count": 3,
       "lines": [
         "두꺼운 나무 문이 닫혀 있다.",

@@ -237,7 +237,7 @@
       "kind": "log",
       "flag": "obs_route1_log",
       "scope": "genesis",
-      "level": 3,
+      "difficulty": 1,
       "count": 2,
       "lines": [
         "커다란 나무가 쓰러져 길을 막고 있다.",

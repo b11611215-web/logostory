@@ -6,7 +6,7 @@ import { DialogBox } from '../systems/dialog.js';
 import { addText, drawPanel } from '../systems/ui.js';
 import { state, markSeen } from '../systems/state.js';
 import { josa } from '../systems/text.js';
-import { pickQuestion, scopeLabel, answerText, DIFF, STARS, QUIZ_SECONDS } from '../systems/quiz.js';
+import { pickQuestion, scopeLabel, answerText, levelDifficulty, STARS, QUIZ_SECONDS } from '../systems/quiz.js';
 import { maxHp, attack, wildMaxHp, wildAttack, gapAttack, gapDefend, DIFF_MUL, petHp, jitter,
   firstAlive, battleExp, gainExp, expToNext, evolveTarget, evolve, addFriend, MAX_LEVEL } from '../systems/party.js';
 import { count, takeItem, useBread, useOil, addItem, ITEMS } from '../systems/items.js';
@@ -313,12 +313,12 @@ export class BattleScene extends Phaser.Scene {
   }
 
   // 이 전투의 문제 난이도 (★1~5, src/systems/quiz.js 표 참고)
-  //   관장 ★5, 길 위의 상대·라이벌·관장 도우미 ★4, 야생은 레벨로 ★1~3
-  //   맵 파일의 대결에 "difficulty": 숫자 를 적으면 그 대결만 따로 정할 수 있음
+  //   지금 나와 있는 상대 로고스의 레벨로 정함. 관장처럼 맵 파일의 대결에
+  //   "difficulty": 숫자 가 적혀 있으면 그 숫자를 씀
   difficulty() {
     const t = this.trainer;
-    if (t) return t.difficulty ?? (t.badge ? DIFF.veryHard : DIFF.hard);
-    return this.opts.diff ?? DIFF.veryEasy;
+    if (t && t.difficulty) return t.difficulty;
+    return levelDifficulty(this.foe.level);
   }
 
   // 제한 시간 막대: 초록 → 노랑 → 빨강

@@ -237,7 +237,7 @@
       "kind": "log",
       "flag": "obs_route4_log",
       "scope": "history",
-      "level": 3,
+      "difficulty": 3,
       "count": 2,
       "lines": [
         "쓰러진 나무가 생울타리 틈을 막고 있다.",

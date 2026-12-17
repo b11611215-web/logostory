@@ -38,7 +38,7 @@
       "id": "BK-GEN-03",
       "scope": "genesis",
       "type": "blank",
-      "difficulty": 3,
+      "difficulty": 4,
       "question": "에덴에서 흘러나온 강은 갈라져 ____ 근원이 되었다.",
       "choices": [
         "네",
@@ -138,7 +138,7 @@
       "id": "BK-GEN-10",
       "scope": "genesis",
       "type": "choice",
-      "difficulty": 3,
+      "difficulty": 4,
       "question": "홍수가 줄어든 뒤 방주가 머문 산은?",
       "choices": [
         "아라랏 산",
@@ -218,7 +218,7 @@
       "id": "BK-GEN-15",
       "scope": "genesis",
       "type": "choice",
-      "difficulty": 2,
+      "difficulty": 3,
       "question": "형 에서를 피해 떠난 야곱이 찾아간 외삼촌은?",
       "choices": [
         "라반",
@@ -250,7 +250,7 @@
       "id": "BK-GEN-17",
       "scope": "genesis",
       "type": "choice",
-      "difficulty": 2,
+      "difficulty": 3,
       "question": "요셉과 같은 어머니 라헬에게서 태어난 동생은?",
       "choices": [
         "베냐민",
@@ -292,7 +292,7 @@
       "id": "BK-GEN-20",
       "scope": "genesis",
       "type": "choice",
-      "difficulty": 3,
+      "difficulty": 4,
       "question": "야곱의 가족이 애굽에 내려가 살게 된 땅은?",
       "choices": [
         "고센",
@@ -334,7 +334,7 @@
       "id": "BK-EXO-03",
       "scope": "exodus",
       "type": "ox",
-      "difficulty": 4,
+      "difficulty": 3,
       "question": "아론의 지팡이는 애굽 요술사들의 지팡이를 삼켰다.",
       "answer": "O",
       "ref": "출애굽기 7:11-12",
@@ -344,7 +344,7 @@
       "id": "BK-EXO-04",
       "scope": "exodus",
       "type": "choice",
-      "difficulty": 3,
+      "difficulty": 4,
       "question": "애굽에 내린 두 번째 재앙은?",
       "choices": [
         "개구리",
@@ -376,7 +376,7 @@
       "id": "BK-EXO-06",
       "scope": "exodus",
       "type": "choice",
-      "difficulty": 3,
+      "difficulty": 4,
       "question": "유월절 밤에 어린양 고기와 함께 먹은 떡은?",
       "choices": [
         "무교병",
@@ -508,7 +508,7 @@
       "id": "BK-EXO-15",
       "scope": "exodus",
       "type": "ox",
-      "difficulty": 2,
+      "difficulty": 3,
       "question": "하나님과 말하고 산에서 내려온 모세의 얼굴에서 광채가 났다.",
       "answer": "O",
       "ref": "출애굽기 34:29-30",
@@ -534,7 +534,7 @@
       "id": "BK-HIS-01",
       "scope": "history",
       "type": "choice",
-      "difficulty": 2,
+      "difficulty": 3,
       "question": "요단 강을 건널 때 가장 먼저 물에 발을 담근 사람들은?",
       "choices": [
         "언약궤 멘 제사장들",
@@ -566,7 +566,7 @@
       "id": "BK-HIS-03",
       "scope": "history",
       "type": "choice",
-      "difficulty": 2,
+      "difficulty": 3,
       "question": "라합이 구원의 표시로 창문에 맨 것은?",
       "choices": [
         "붉은 줄",
@@ -618,7 +618,7 @@
       "id": "BK-HIS-07",
       "scope": "history",
       "type": "choice",
-      "difficulty": 3,
+      "difficulty": 4,
       "question": "드보라의 말을 듣고 군대를 이끌고 나간 장수는?",
       "choices": [
         "바락",
@@ -634,7 +634,7 @@
       "id": "BK-HIS-08",
       "scope": "history",
       "type": "choice",
-      "difficulty": 4,
+      "difficulty": 5,
       "question": "가나안 군대 장관 시스라를 물리친 여인은?",
       "choices": [
         "야엘",
@@ -676,7 +676,7 @@
       "id": "BK-HIS-11",
       "scope": "history",
       "type": "choice",
-      "difficulty": 1,
+      "difficulty": 2,
       "question": "삼손에게서 힘의 비밀을 알아내려 한 여인은?",
       "choices": [
         "들릴라",
@@ -708,7 +708,7 @@
       "id": "BK-HIS-13",
       "scope": "history",
       "type": "choice",
-      "difficulty": 1,
+      "difficulty": 2,
       "question": "룻이 이삭을 주우러 간 밭의 주인은?",
       "choices": [
         "보아스",
@@ -788,7 +788,7 @@
       "id": "BK-HIS-18",
       "scope": "history",
       "type": "choice",
-      "difficulty": 4,
+      "difficulty": 5,
       "question": "블레셋 사람들이 빼앗은 언약궤를 둔 신전은 어느 신의 신전?",
       "choices": [
         "다곤",
@@ -820,7 +820,7 @@
       "id": "BK-HIS-20",
       "scope": "history",
       "type": "choice",
-      "difficulty": 3,
+      "difficulty": 4,
       "question": "이스라엘의 첫 왕 사울은 어느 지파 사람이었나요?",
       "choices": [
         "베냐민",
@@ -836,7 +836,7 @@
       "id": "BK-HIS-21",
       "scope": "history",
       "type": "ox",
-      "difficulty": 1,
+      "difficulty": 2,
       "question": "사울은 다른 사람보다 어깨 위만큼 키가 컸다.",
       "answer": "O",
       "ref": "사무엘상 9:2",
@@ -872,7 +872,7 @@
       "id": "BK-HIS-24",
       "scope": "history",
       "type": "blank",
-      "difficulty": 1,
+      "difficulty": 3,
       "question": "다윗은 골리앗에게 가기 전 시냇가에서 매끄러운 돌 ____ 개를 골랐다.",
       "choices": [
         "다섯",
@@ -888,7 +888,7 @@
       "id": "BK-HIS-25",
       "scope": "history",
       "type": "choice",
-      "difficulty": 2,
+      "difficulty": 3,
       "question": "다윗이 사울 왕 앞에서 연주한 악기는?",
       "choices": [
         "수금",
@@ -1052,7 +1052,7 @@
       "id": "BK-WIS-02",
       "scope": "wisdom",
       "type": "blank",
-      "difficulty": 3,
+      "difficulty": 4,
       "question": "다니엘은 채소와 물을 먹는 시험을 ____ 동안 해 보자고 했다.",
       "choices": [
         "열흘",
@@ -1220,7 +1220,7 @@
       "id": "BK-WIS-14",
       "scope": "wisdom",
       "type": "blank",
-      "difficulty": 3,
+      "difficulty": 4,
       "question": "니느웨는 다 둘러보려면 ____ 동안 걸어야 할 만큼 큰 성이었다.",
       "choices": [
         "사흘",
@@ -1236,7 +1236,7 @@
       "id": "BK-WIS-15",
       "scope": "wisdom",
       "type": "choice",
-      "difficulty": 3,
+      "difficulty": 4,
       "question": "요나는 며칠이 지나면 니느웨가 무너진다고 외쳤나요?",
       "choices": [
         "사십 일",
@@ -1700,7 +1700,7 @@
       "id": "BK-GOS-25",
       "scope": "gospel",
       "type": "choice",
-      "difficulty": 3,
+      "difficulty": 4,
       "question": "오순절 베드로의 설교를 듣고 세례를 받은 사람은 약 몇 명?",
       "choices": [
         "삼천 명",
@@ -1748,7 +1748,7 @@
       "id": "BK-GOS-28",
       "scope": "gospel",
       "type": "choice",
-      "difficulty": 3,
+      "difficulty": 4,
       "question": "사도들이 요셉에게 붙여 준 이름 '바나바'의 뜻은?",
       "choices": [
         "위로의 아들",
@@ -1800,7 +1800,7 @@
       "id": "BK-GOS-32",
       "scope": "gospel",
       "type": "ox",
-      "difficulty": 3,
+      "difficulty": 4,
       "question": "제자들이 처음으로 '그리스도인'이라 불린 곳은 안디옥이다.",
       "answer": "O",
       "ref": "사도행전 11:26",

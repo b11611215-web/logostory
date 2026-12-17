@@ -490,7 +490,7 @@ export class FieldScene extends Phaser.Scene {
     this.dialog.show([...(o.lines || []), `(성경 문제 ${n}개를 모두 맞히면 길이 열려요.)`], () => {
       this.pendingObstacle = o;
       this.locked = true;
-      this.scene.launch('Quiz', { scope: o.scope || 'all', diff: o.difficulty || 3, count: n, fallback: o.fallback || 'genesis' });
+      this.scene.launch('Quiz', { scope: o.scope || 'all', diff: o.difficulty || 2, count: n, fallback: o.fallback || 'genesis' });
       this.scene.pause();
     });
   }

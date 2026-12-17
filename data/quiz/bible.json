@@ -287,7 +287,7 @@
       "id": "GEN-20",
       "scope": "genesis",
       "type": "choice",
-      "difficulty": 4,
+      "difficulty": 5,
       "question": "아벨이 죽은 뒤 아담과 하와가 낳은 아들의 이름은?",
       "choices": [
         "셋",
@@ -435,7 +435,7 @@
       "id": "EXO-10",
       "scope": "exodus",
       "type": "choice",
-      "difficulty": 3,
+      "difficulty": 4,
       "question": "모세가 양을 칠 때 그 양 떼의 주인이었던 장인의 이름은?",
       "choices": [
         "이드로",
@@ -477,7 +477,7 @@
       "id": "EXO-13",
       "scope": "exodus",
       "type": "choice",
-      "difficulty": 3,
+      "difficulty": 4,
       "question": "마라의 쓴 물을 달게 하려고 모세가 물에 던진 것은?",
       "choices": [
         "한 나무",
@@ -519,7 +519,7 @@
       "id": "EXO-16",
       "scope": "exodus",
       "type": "choice",
-      "difficulty": 3,
+      "difficulty": 4,
       "question": "아말렉과 싸울 때 모세의 팔을 붙들어 준 두 사람은?",
       "choices": [
         "아론과 훌",
@@ -551,7 +551,7 @@
       "id": "EXO-18",
       "scope": "exodus",
       "type": "choice",
-      "difficulty": 4,
+      "difficulty": 3,
       "question": "홍해를 건넌 뒤 소고를 잡고 춤추며 찬양한 아론의 누이는?",
       "choices": [
         "미리암",
@@ -567,7 +567,7 @@
       "id": "EXO-19",
       "scope": "exodus",
       "type": "ox",
-      "difficulty": 4,
+      "difficulty": 2,
       "question": "하나님이 계명을 써 주신 증거판은 돌판 두 개였다.",
       "answer": "O",
       "ref": "출애굽기 31:18; 34:1",
@@ -577,7 +577,7 @@
       "id": "EXO-20",
       "scope": "exodus",
       "type": "blank",
-      "difficulty": 4,
+      "difficulty": 3,
       "question": "하나님은 ____ 동안 일하고 일곱째 날은 안식하라고 하셨다.",
       "choices": [
         "엿새",
@@ -651,7 +651,7 @@
       "id": "HIS-05",
       "scope": "history",
       "type": "choice",
-      "difficulty": 2,
+      "difficulty": 3,
       "question": "어린 사무엘이 밤에 부르는 소리를 듣고 처음 달려간 사람은?",
       "choices": [
         "엘리",
@@ -783,7 +783,7 @@
       "id": "HIS-14",
       "scope": "history",
       "type": "choice",
-      "difficulty": 2,
+      "difficulty": 3,
       "question": "그릿 시냇가에 숨은 엘리야에게 떡과 고기를 날라 준 새는?",
       "choices": [
         "까마귀",
@@ -809,7 +809,7 @@
       "id": "HIS-16",
       "scope": "history",
       "type": "choice",
-      "difficulty": 4,
+      "difficulty": 3,
       "question": "엘리야가 하늘로 올라간 뒤 그의 겉옷을 주워 든 사람은?",
       "choices": [
         "엘리사",
@@ -857,7 +857,7 @@
       "id": "HIS-19",
       "scope": "history",
       "type": "ox",
-      "difficulty": 4,
+      "difficulty": 3,
       "question": "드보라는 이스라엘의 사사이자 여선지자였다.",
       "answer": "O",
       "ref": "사사기 4:4-5",
@@ -999,7 +999,7 @@
       "id": "WIS-09",
       "scope": "wisdom",
       "type": "choice",
-      "difficulty": 2,
+      "difficulty": 3,
       "question": "금지령이 내려진 뒤에도 다니엘은 하루에 몇 번 기도했을까요?",
       "choices": [
         "세 번",
@@ -1041,7 +1041,7 @@
       "id": "WIS-12",
       "scope": "wisdom",
       "type": "choice",
-      "difficulty": 4,
+      "difficulty": 5,
       "question": "다음 중 다니엘의 세 친구의 이름이 아닌 것은?",
       "choices": [
         "벨드사살",
@@ -1057,7 +1057,7 @@
       "id": "WIS-13",
       "scope": "wisdom",
       "type": "choice",
-      "difficulty": 4,
+      "difficulty": 3,
       "question": "요나의 외침을 들은 니느웨 사람들은 어떻게 했을까요?",
       "choices": [
         "금식하며 회개함",
@@ -1089,7 +1089,7 @@
       "id": "WIS-15",
       "scope": "wisdom",
       "type": "ox",
-      "difficulty": 4,
+      "difficulty": 2,
       "question": "다니엘은 왕의 음식 대신 채소와 물을 먹겠다고 했다.",
       "answer": "O",
       "ref": "다니엘 1:8-15",
@@ -1363,7 +1363,7 @@
       "id": "GOS-19",
       "scope": "gospel",
       "type": "choice",
-      "difficulty": 4,
+      "difficulty": 3,
       "question": "밤에 예수님을 찾아와 거듭남에 대해 들은 바리새인은?",
       "choices": [
         "니고데모",
@@ -1395,7 +1395,7 @@
       "id": "GOS-21",
       "scope": "gospel",
       "type": "ox",
-      "difficulty": 4,
+      "difficulty": 3,
       "question": "수가 성 우물가에서 예수님과 이야기한 여인은 사마리아 사람이었다.",
       "answer": "O",
       "ref": "요한복음 4:5-9",
@@ -1405,7 +1405,7 @@
       "id": "GOS-22",
       "scope": "gospel",
       "type": "choice",
-      "difficulty": 5,
+      "difficulty": 4,
       "question": "빌립이 수레에서 이사야서를 읽던 내시에게 복음을 전했다. 그는 어느 나라 사람?",
       "choices": [
         "에디오피아",
@@ -1421,7 +1421,7 @@
       "id": "GOS-23",
       "scope": "gospel",
       "type": "choice",
-      "difficulty": 4,
+      "difficulty": 3,
       "question": "바울과 실라가 감옥에서 한밤중에 기도하고 찬송할 때 일어난 일은?",
       "choices": [
         "큰 지진",
@@ -1437,7 +1437,7 @@
       "id": "GOS-24",
       "scope": "gospel",
       "type": "choice",
-      "difficulty": 4,
+      "difficulty": 3,
       "question": "열두 살 예수님을 잃어버린 부모가 사흘 뒤 찾은 곳은?",
       "choices": [
         "성전",
@@ -1453,7 +1453,7 @@
       "id": "GOS-25",
       "scope": "gospel",
       "type": "ox",
-      "difficulty": 4,
+      "difficulty": 5,
       "question": "빌립보에서 바울의 말을 듣고 믿은 루디아는 자색 옷감 장사였다.",
       "answer": "O",
       "ref": "사도행전 16:14-15",
@@ -1505,7 +1505,7 @@
       "id": "GEN-24",
       "scope": "genesis",
       "type": "choice",
-      "difficulty": 2,
+      "difficulty": 3,
       "question": "홍수 때 방주에 들어간 사람은 모두 몇 명이었나요?",
       "choices": [
         "8명",
@@ -1663,7 +1663,7 @@
       "id": "EXO-27",
       "scope": "exodus",
       "type": "choice",
-      "difficulty": 3,
+      "difficulty": 4,
       "question": "하나님 말씀대로 모세가 손을 품에 넣었다 빼니 어떻게 되었나요?",
       "choices": [
         "눈처럼 하얗게 나병이 생겼다",
@@ -1711,7 +1711,7 @@
       "id": "EXO-30",
       "scope": "exodus",
       "type": "ox",
-      "difficulty": 4,
+      "difficulty": 2,
       "question": "금송아지를 보고 화가 난 모세는 돌판을 산 아래로 던져 깨뜨렸다.",
       "answer": "O",
       "ref": "출애굽기 32:19",
@@ -1721,7 +1721,7 @@
       "id": "EXO-31",
       "scope": "exodus",
       "type": "choice",
-      "difficulty": 3,
+      "difficulty": 4,
       "question": "유월절 밤, 이스라엘 백성은 어떤 모습으로 음식을 먹으라고 했나요?",
       "choices": [
         "허리에 띠를 띠고 신을 신고 지팡이를 잡고",
@@ -1747,7 +1747,7 @@
       "id": "HIS-21",
       "scope": "history",
       "type": "choice",
-      "difficulty": 2,
+      "difficulty": 3,
       "question": "여리고 성을 돌 때 제사장들이 분 것은?",
       "choices": [
         "양각 나팔",
@@ -1805,7 +1805,7 @@
       "id": "HIS-25",
       "scope": "history",
       "type": "choice",
-      "difficulty": 4,
+      "difficulty": 3,
       "question": "다윗이 예루살렘으로 옮겨 오며 기뻐서 힘껏 춤춘 것은 무엇 때문인가요?",
       "choices": [
         "언약궤",
@@ -1879,7 +1879,7 @@
       "id": "WIS-17",
       "scope": "wisdom",
       "type": "choice",
-      "difficulty": 3,
+      "difficulty": 4,
       "question": "시편은 모두 몇 편일까요?",
       "choices": [
         "150편",
@@ -1895,7 +1895,7 @@
       "id": "WIS-18",
       "scope": "wisdom",
       "type": "choice",
-      "difficulty": 2,
+      "difficulty": 4,
       "question": "요나가 하나님을 피해 타려고 한 배는 어디로 가는 배였나요?",
       "choices": [
         "다시스",
@@ -1937,7 +1937,7 @@
       "id": "WIS-21",
       "scope": "wisdom",
       "type": "choice",
-      "difficulty": 3,
+      "difficulty": 2,
       "question": "잠언은 누구의 잠언이라고 소개하며 시작하나요?",
       "choices": [
         "솔로몬",
@@ -1953,7 +1953,7 @@
       "id": "WIS-22",
       "scope": "wisdom",
       "type": "choice",
-      "difficulty": 3,
+      "difficulty": 4,
       "question": "\"여호와는 나의 빛이요 나의 ____이시니 내가 누구를 두려워하리요\"",
       "choices": [
         "구원",
@@ -2011,7 +2011,7 @@
       "id": "WIS-26",
       "scope": "wisdom",
       "type": "choice",
-      "difficulty": 4,
+      "difficulty": 3,
       "question": "풀무불에서 살아 나온 세 친구를 본 느부갓네살 왕은 어떻게 했나요?",
       "choices": [
         "그들의 하나님을 찬송했다",

@@ -52,20 +52,25 @@ export function countScope(scope) {
   return QUIZ.questions.filter((q) => scope === 'all' || q.scope === scope).length;
 }
 
-// 난이도 ★1~5. 섞지 않고 상대에 따라 딱 정해서 냄
-//   ★     아주 쉬움   야생 로고스 Lv.1~6
-//   ★★    쉬움        야생 로고스 Lv.7~12
-//   ★★★   보통        야생 로고스 Lv.13 이상, 말씀 문
-//   ★★★★  어려움      길 위의 상대·라이벌·관장 도우미
-//   ★★★★★ 아주 어려움 관장(리더)·마지막 대결
+// 난이도 ★1~5: 상대 로고스 레벨이 높을수록 별이 많아짐 (야생·길 위의 상대·관장 도우미 모두 같은 표)
+//   ★     아주 쉬움   Lv.1~7    다정동·1번 길·호수공원·방주 전시관
+//   ★★    쉬움        Lv.8~11   2·3번 길·금강·강가
+//   ★★★   보통        Lv.12~15  정부청사·4번 길·수목원
+//   ★★★★  어려움      Lv.16~19  5번 길·도서관
+//   ★★★★★ 아주 어려움 Lv.20~    도서관 리더·마지막 대결
+//   관장(리더)은 로고스 레벨을 그 지역보다 높여 두고, 맵 파일의 "difficulty"로 별을 정해 둠
+//   (방주 한별 ★2, 강가 도윤 ★3, 정부청사 정 ★4, 수목원 솔 ★4, 도서관 하람 ★5)
 export const DIFF_MAX = 5;
 export const DIFF = { veryEasy: 1, easy: 2, normal: 3, hard: 4, veryHard: 5 };
 export const STARS = (d) => '★'.repeat(d);
 export const DIFF_NAMES = { 1: '아주 쉬움', 2: '쉬움', 3: '보통', 4: '어려움', 5: '아주 어려움' };
 export const QUIZ_SECONDS = 10;   // 문제마다 제한 시간 (검색·AI로 찾아볼 틈 없이)
-export function wildDifficulty(level) {
-  return level <= 6 ? DIFF.veryEasy : level <= 12 ? DIFF.easy : DIFF.normal;
+export const LEVEL_BANDS = [7, 11, 15, 19];   // 이 레벨까지가 ★1, ★2, ★3, ★4 (그 위는 ★5)
+export function levelDifficulty(level) {
+  const i = LEVEL_BANDS.findIndex((top) => level <= top);
+  return i < 0 ? DIFF.veryHard : i + 1;
 }
+export const wildDifficulty = levelDifficulty;
 
 // 최근에 낸 문제는 되도록 다시 내지 않음 (전투가 바뀌어도)
 const recent = [];

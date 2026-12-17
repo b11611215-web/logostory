@@ -36,6 +36,7 @@
       ],
       "battle": {
         "flag": "beat_haram",
+        "difficulty": 5,
         "name": "하람",
         "title": "리더",
         "scope": "gospel",

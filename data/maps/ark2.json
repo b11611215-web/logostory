@@ -147,7 +147,7 @@
       "kind": "gate",
       "flag": "obs_ark2_gate",
       "scope": "genesis",
-      "level": 3,
+      "difficulty": 1,
       "count": 3,
       "lines": [
         "두꺼운 나무 문이 닫혀 있다.",

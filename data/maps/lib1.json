@@ -169,7 +169,7 @@
       "kind": "gate",
       "flag": "obs_lib1_gate",
       "scope": "gospel",
-      "level": 3,
+      "difficulty": 4,
       "count": 3,
       "lines": [
         "두꺼운 나무 문이 닫혀 있다.",

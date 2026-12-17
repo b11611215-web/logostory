@@ -141,7 +141,7 @@
       "id": "WIS2-012",
       "scope": "wisdom",
       "type": "choice",
-      "difficulty": 1,
+      "difficulty": 2,
       "question": "\"여호와는 나의 목자시니\"로 시작하는 시편은?",
       "choices": [
         "150편",
@@ -183,7 +183,7 @@
       "id": "WIS2-016",
       "scope": "wisdom",
       "type": "choice",
-      "difficulty": 2,
+      "difficulty": 3,
       "question": "금 신상을 만들고 절하라고 명령한 왕은?",
       "choices": [
         "다리오",
@@ -361,7 +361,7 @@
       "id": "WIS2-029",
       "scope": "wisdom",
       "type": "choice",
-      "difficulty": 2,
+      "difficulty": 3,
       "question": "시편 121편에서 나의 도움은 어디에서 온다고 했나요?",
       "choices": [
         "군대에서",
@@ -406,7 +406,7 @@
       "id": "WIS2-032",
       "scope": "wisdom",
       "type": "choice",
-      "difficulty": 2,
+      "difficulty": 3,
       "question": "시편 24편에서 땅과 거기 가득한 것은 누구의 것이라고 했나요?",
       "choices": [
         "사람",
@@ -421,7 +421,7 @@
       "id": "WIS2-033",
       "scope": "wisdom",
       "type": "choice",
-      "difficulty": 3,
+      "difficulty": 4,
       "question": "다니엘이 하루 세 번 기도할 때 창문을 연 쪽은?",
       "choices": [
         "바벨론 쪽",
@@ -481,7 +481,7 @@
       "id": "WIS2-037",
       "scope": "wisdom",
       "type": "choice",
-      "difficulty": 3,
+      "difficulty": 4,
       "question": "회개한 니느웨 왕이 입은 옷은?",
       "choices": [
         "왕복",
@@ -511,7 +511,7 @@
       "id": "WIS2-039",
       "scope": "wisdom",
       "type": "choice",
-      "difficulty": 3,
+      "difficulty": 4,
       "question": "시편 1편에서 악인은 무엇과 같다고 했나요?",
       "choices": [
         "반석",
@@ -610,7 +610,7 @@
       "id": "WIS2-046",
       "scope": "wisdom",
       "type": "choice",
-      "difficulty": 3,
+      "difficulty": 4,
       "question": "시편 100편은 온 땅이 여호와께 무엇을 하라고 하나요?",
       "choices": [
         "즐거운 찬송",
@@ -679,7 +679,7 @@
       "id": "WIS2-051",
       "scope": "wisdom",
       "type": "choice",
-      "difficulty": 3,
+      "difficulty": 4,
       "question": "시편 136편에서 계속 반복되는 말은?",
       "choices": [
         "인자하심이 영원함",
@@ -709,7 +709,7 @@
       "id": "WIS2-053",
       "scope": "wisdom",
       "type": "choice",
-      "difficulty": 3,
+      "difficulty": 4,
       "question": "잠언은 마음의 즐거움이 무엇이라고 하나요?",
       "choices": [
         "짐",
@@ -859,7 +859,7 @@
       "id": "WIS2-063",
       "scope": "wisdom",
       "type": "choice",
-      "difficulty": 4,
+      "difficulty": 3,
       "question": "다니엘서에 나오는 천사로 다니엘에게 환상을 깨닫게 한 이는?",
       "choices": [
         "가브리엘",
@@ -907,7 +907,7 @@
       "id": "WIS2-067",
       "scope": "wisdom",
       "type": "choice",
-      "difficulty": 4,
+      "difficulty": 5,
       "question": "\"내가 산을 향하여 눈을 들리라\"로 시작하는 시편은?",
       "choices": [
         "1편",

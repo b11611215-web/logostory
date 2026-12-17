@@ -249,7 +249,7 @@
       "kind": "rock",
       "flag": "obs_route5_rock",
       "scope": "wisdom",
-      "level": 3,
+      "difficulty": 4,
       "count": 2,
       "lines": [
         "생울타리 문을 커다란 바위가 막고 있다.",

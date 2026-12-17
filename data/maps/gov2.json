@@ -139,6 +139,7 @@
       ],
       "battle": {
         "flag": "beat_jung",
+        "difficulty": 4,
         "name": "정 주무관",
         "title": "리더",
         "scope": "history",
@@ -147,15 +148,15 @@
         "team": [
           {
             "id": "horn1",
-            "level": 14
+            "level": 16
           },
           {
             "id": "crow1",
-            "level": 14
+            "level": 16
           },
           {
             "id": "ark2",
-            "level": 15
+            "level": 17
           }
         ],
         "badge": "kingdom",
@@ -186,7 +187,7 @@
       "kind": "gate",
       "flag": "obs_gov2_gate",
       "scope": "history",
-      "level": 3,
+      "difficulty": 3,
       "count": 3,
       "lines": [
         "두꺼운 나무 문이 닫혀 있다.",
